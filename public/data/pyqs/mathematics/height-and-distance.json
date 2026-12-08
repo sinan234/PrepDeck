@@ -1,0 +1,1042 @@
+[
+  {
+    "id": "pyq-1lh22i34s",
+    "chapterId": "height-and-distance",
+    "chapterTitle": "Height And Distance",
+    "subject": "mathematics",
+    "topicId": "height-and-distance",
+    "topicName": "Height And Distance",
+    "type": "mcq",
+    "question": "From the top $$\\mathrm{A}$$ of a vertical wall $$\\mathrm{AB}$$ of height $$30 \\mathrm{~m}$$, the angles of depression of the top $$\\mathrm{P}$$ and bottom $$\\mathrm{Q}$$ of a vertical tower $$\\mathrm{PQ}$$ are $$15^{\\circ}$$ and $$60^{\\circ}$$ respectively, $$\\mathrm{B}$$ and $$\\mathrm{Q}$$ are on the same horizontal level. If $$\\mathrm{C}$$ is a point on $$\\mathrm{AB}$$ such that $$\\mathrm{CB}=\\mathrm{PQ}$$, then the area (in $$\\mathrm{m}^{2}$$ ) of the quadrilateral $$\\mathrm{BCPQ}$$ is equal to :",
+    "options": [
+      "$$200(3-\\sqrt{3})$$",
+      "$$300(\\sqrt{3}-1)$$",
+      "$$300(\\sqrt{3}+1)$$",
+      "$$600(\\sqrt{3}-1)$$"
+    ],
+    "correctOptionIndex": 3,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "Given, $A B$ be a vertical wall of height $30 \\mathrm{~m}$ and $P Q$ be a vertical tower.\n\n\nSuch that $\\angle B Q A=\\angle T A Q=60^{\\circ}$ (Alternate angles)\n\n\nand $\\angle C P A=\\angle T A P=15^{\\circ}$\n\n\n<img src=\"https://app-content.cdn.examgoal.net/image/6y3zli1lnoi86a2/300ca189-bd8f-4def-ab5a-3cd9c710ee8f/aee81b90-69b8-11ee-a65f-213955fd9d72/file-6y3zli1lnoi86a3.png\" data-orsrc=\"https://app-content.cdn.examgoal.net/image/6y3zli1lnoi86a2/300ca189-bd8f-4def-ab5a-3cd9c710ee8f/aee81b90-69b8-11ee-a65f-213955fd9d72/file-6y3zli1lnoi86a3.png\" loading=\"lazy\" style=\"max-width: 100%; height: auto; display: block; margin: 0px auto; max-height: 40vh; vertical-align: baseline;\" alt=\"JEE Main 2023 (Online) 6th April Morning Shift Mathematics - Height and Distance Question 1 English Explanation\">\n\n\nNow, $\\tan 60^{\\circ}=\\frac{A B}{B Q}=\\frac{30}{B Q}$\n\n\n$$\n\\begin{array}{ll}\n&\\Rightarrow  \\sqrt{3}=\\frac{30}{B Q} \\\\\\\\\n&\\Rightarrow  B Q=\\frac{30}{\\sqrt{3}}=10 \\sqrt{3}\n\\end{array}\n$$\n\n\n$$\n\\begin{aligned}\n& \\text { and } \\tan 15^{\\circ}=\\frac{A C}{P C} \\\\\\\\\n& \\Rightarrow 2-\\sqrt{3}=\\frac{A C}{10 \\sqrt{3}} (\\because P C=B Q) \\\\\\\\\n& \\Rightarrow A C=10 \\sqrt{3}(2-\\sqrt{3})=20 \\sqrt{3}-30 \\\\\\\\\n& \\therefore B C=A B-A C=30-(20 \\sqrt{3}-30)=60-20 \\sqrt{3}\n\\end{aligned}\n$$\n\n\n$\\therefore$ Area of quadrilateral $B C P Q$\n\n\n$$\n\\begin{aligned}\n& =B Q \\times B C=10 \\sqrt{3} \\times(60-20 \\sqrt{3}) \\\\\\\\\n& =10(60 \\sqrt{3}-60) \\\\\\\\\n& =600(\\sqrt{3}-1) \\mathrm{m}^2\n\\end{aligned}\n$$",
+    "keyConcept": "Application of Height And Distance",
+    "difficulty": "medium",
+    "exam": {
+      "year": 2023,
+      "session": "Session 2",
+      "date": "6th April 2023",
+      "shift": "Shift 1",
+      "formattedExam": "2023 • Session 2 (2023 6th April Morning Shift)"
+    }
+  },
+  {
+    "id": "pyq-1lgsvy5it",
+    "chapterId": "height-and-distance",
+    "chapterTitle": "Height And Distance",
+    "subject": "mathematics",
+    "topicId": "height-and-distance",
+    "topicName": "Height And Distance",
+    "type": "mcq",
+    "question": "The angle of elevation of the top $$\\mathrm{P}$$ of a tower from the feet of one person standing due South of the tower is $$45^{\\circ}$$ and from the feet of another person standing due west of the tower is $$30^{\\circ}$$. If the height of the tower is 5 meters, then the distance (in meters) between the two persons is equal to",
+    "options": [
+      "10",
+      "$$\\frac{5}{2} \\sqrt{5}$$",
+      "$$5 \\sqrt{5}$$",
+      "5"
+    ],
+    "correctOptionIndex": 0,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "Let's denote the person standing due south as S and the one standing due west as W. Also, let the tower be at point T.\n\n\n\nFrom person S's perspective, we have a right triangle $\\triangle SPT$. The height of the tower PT is given as 5m, which is the opposite side for angle S. The angle at S is $45^\\circ$. From the tangent trigonometric ratio, we have :\n\n\n\n$\n\\tan{45^\\circ} = \\frac{PT}{ST} = \\frac{5}{ST}\n$\n\n\n\nSince $\\tan{45^\\circ}=1$, we get $ST = 5$m.\n\n\n\nSimilarly, from person W's perspective, we have a right triangle $\\triangle WPT$. The angle at W is $30^\\circ$. From the tangent trigonometric ratio, we have:\n\n\n\n\n$\\tan{30^\\circ} = \\frac{PT}{WT} = \\frac{5}{WT}$\n\n\n\n\nSince $\\tan{30^\\circ}=\\frac{1}{\\sqrt{3}}$, we get $WT = 5\\sqrt{3}$m.\n\n\n\nSince S and W are perpendicular to each other (one is due south and the other is due west), $\\triangle SWT$ forms a right triangle. \n\n\n\nWe can find $SW$ (the distance between the two people) using the Pythagorean theorem:\n\n\n\n$\nSW^2 = ST^2 + WT^2 = 5^2 + (5\\sqrt{3})^2 = 25 + 75 = 100\n$\n\n\n\nSo, $SW = \\sqrt{100} = 10$m. \n\n\n\nHence, the correct answer is 10 meters, which corresponds to Option A.",
+    "keyConcept": "Application of Height And Distance",
+    "difficulty": "easy",
+    "exam": {
+      "year": 2023,
+      "session": "Session 2",
+      "date": "11th April 2023",
+      "shift": "Shift 2",
+      "formattedExam": "2023 • Session 2 (2023 11th April Evening Shift)"
+    }
+  },
+  {
+    "id": "pyq-1l54tdyii",
+    "chapterId": "height-and-distance",
+    "chapterTitle": "Height And Distance",
+    "subject": "mathematics",
+    "topicId": "height-and-distance",
+    "topicName": "Height And Distance",
+    "type": "mcq",
+    "question": "From the base of a pole of height 20 meter, the angle of elevation of the top of a tower is 60$$^\\circ$$. The pole subtends an angle 30$$^\\circ$$ at the top of the tower. Then the height of the tower is :",
+    "options": [
+      "$$15\\sqrt 3 $$",
+      "$$20\\sqrt 3 $$",
+      "20 + $$10\\sqrt 3 $$",
+      "30"
+    ],
+    "correctOptionIndex": 3,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "<img src=\"https://app-content.cdn.examgoal.net/image/1l5flljg6/71a3df8b-f1e7-4fa5-9624-d4e70f01a8df/eb523e50-0076-11ed-bd71-b57b399a7926/file-1l5flljg7.png\" data-orsrc=\"https://app-content.cdn.examgoal.net/image/1l5flljg6/71a3df8b-f1e7-4fa5-9624-d4e70f01a8df/eb523e50-0076-11ed-bd71-b57b399a7926/file-1l5flljg7.png\" loading=\"lazy\" style=\"max-width: 100%; height: auto; display: block; margin: 0px auto; max-height: 40vh;\" alt=\"JEE Main 2022 (Online) 29th June Evening Shift Mathematics - Height and Distance Question 10 English Explanation\">\n\nHere AB is a tower and CD is a pole.\n\nIn triangle ABC,\n\n$$\\tan 60^\\circ  = \\frac{AB}{AC} = {{20 + h} \\over x}$$ ...... (1)\n\nIn triangle BED,\n\n$$\\tan 30^\\circ  = \\frac{h }{x}$$ ...... (2)\n\nDivide equation (1) by equation (2), we get\n\n$$\\frac{\\tan 60^\\circ }{\\tan 30^\\circ } = {{20 + h} \\over x} \\times \\frac{x }{h}$$\n\n$$ \\Rightarrow {{\\sqrt 3 } \\over {{1 \\over {\\sqrt 3 }}}} = {{20 + h} \\over h}$$\n\n$$ \\Rightarrow 3 = {{20 + h} \\over h}$$\n\n$$ \\Rightarrow 3h = 20 + h$$\n\n$$ \\Rightarrow h = 10\\,m$$\n\n$$\\therefore$$ Height of tower $$ = 20 + 10 = 30\\,m$$",
+    "keyConcept": "Application of Height And Distance",
+    "difficulty": "medium",
+    "exam": {
+      "year": 2022,
+      "session": "Session 2",
+      "date": "29th June 2022",
+      "shift": "Shift 2",
+      "formattedExam": "2022 • Session 2 (2022 29th June Evening Shift)"
+    }
+  },
+  {
+    "id": "pyq-1l6p25qly",
+    "chapterId": "height-and-distance",
+    "chapterTitle": "Height And Distance",
+    "subject": "mathematics",
+    "topicId": "height-and-distance",
+    "topicName": "Height And Distance",
+    "type": "mcq",
+    "question": "The angle of elevation of the top of a tower from a point A due north of it is $$\\alpha$$ and from a point B at a distance of 9 units due west of A is $$\\cos ^{-1}\\left(\\frac{3}{\\sqrt{13}}\\right)$$. If the distance of the point B from the tower is 15 units, then $$\\cot \\alpha$$ is equal to :",
+    "options": [
+      "$$\\frac{6}{5}$$",
+      "$$\\frac{9}{5}$$",
+      "$$\\frac{4}{3}$$",
+      "$$\\frac{7}{3}$$"
+    ],
+    "correctOptionIndex": 0,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "<img src=\"https://app-content.cdn.examgoal.net/image/1l7ssh0oh/2868d3c3-c2c7-439f-b463-f42683b289b7/6cb0f920-2f50-11ed-88f3-17ddb055f60b/file-1l7ssh0oi.png\" data-orsrc=\"https://app-content.cdn.examgoal.net/image/1l7ssh0oh/2868d3c3-c2c7-439f-b463-f42683b289b7/6cb0f920-2f50-11ed-88f3-17ddb055f60b/file-1l7ssh0oi.png\" loading=\"lazy\" style=\"max-width: 100%; height: auto; display: block; margin: 0px auto; max-height: 40vh;\" alt=\"JEE Main 2022 (Online) 29th July Morning Shift Mathematics - Height and Distance Question 4 English Explanation\">\n\n$$NA = \\sqrt {{{15}^2} - {9^2}}  = 12$$\n\n$${h \\over {15}} = \\tan \\theta  = \\frac{2 }{3}$$\n\n$$h = 10$$ units\n\n$$\\cot \\alpha  = \\frac{12}{10} = \\frac{6 }{5}$$",
+    "keyConcept": "Application of Height And Distance",
+    "difficulty": "medium",
+    "exam": {
+      "year": 2022,
+      "session": "Session 2",
+      "date": "29th July 2022",
+      "shift": "Shift 1",
+      "formattedExam": "2022 • Session 2 (2022 29th July Morning Shift)"
+    }
+  },
+  {
+    "id": "pyq-1l567bggg",
+    "chapterId": "height-and-distance",
+    "chapterTitle": "Height And Distance",
+    "subject": "mathematics",
+    "topicId": "height-and-distance",
+    "topicName": "Height And Distance",
+    "type": "mcq",
+    "question": "Let AB and PQ be two vertical poles, 160 m apart from each other. Let C be the middle point of B and Q, which are feet of these two poles. Let $$\\frac{\\pi  }{8}$$ and $$\\theta$$ be the angles of elevation from C to P and A, respectively. If the height of pole PQ is twice the height of pole AB, then tan<sup>2</sup>$$\\theta$$ is equal to",
+    "options": [
+      "$${{3 - 2\\sqrt 2 } \\over 2}$$",
+      "$${{3 + \\sqrt 2 } \\over 2}$$",
+      "$${{3 - 2\\sqrt 2 } \\over 4}$$",
+      "$${{3 - \\sqrt 2 } \\over 4}$$"
+    ],
+    "correctOptionIndex": 2,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "<img src=\"https://app-content.cdn.examgoal.net/image/1l5oc0rd9/9c4c842e-b702-4002-a405-e2ab09551342/852123d0-0544-11ed-987f-3938cfc0f7f1/file-1l5oc0rda.png\" data-orsrc=\"https://app-content.cdn.examgoal.net/image/1l5oc0rd9/9c4c842e-b702-4002-a405-e2ab09551342/852123d0-0544-11ed-987f-3938cfc0f7f1/file-1l5oc0rda.png\" loading=\"lazy\" style=\"max-width: 100%; height: auto; display: block; margin: 0px auto; max-height: 40vh;\" alt=\"JEE Main 2022 (Online) 28th June Morning Shift Mathematics - Height and Distance Question 9 English Explanation\">\n\n$${l \\over {80}} = \\tan \\theta $$ ..... (i)\n\n$$\\frac{2l}{80} = \\tan \\frac{\\pi  }{8}$$ ..... (ii)\n\nFrom (i) and (ii)\n\n$$\\frac{1 }{2} = {{\\tan \\theta } \\over {\\tan \\frac{\\pi  }{8}}} \\Rightarrow {\\tan ^2}\\theta  = \\frac{1 }{4}{\\tan ^2}\\frac{\\pi  }{8}$$\n\n$$ \\Rightarrow {\\tan ^2}\\theta  = \\frac{\\sqrt 2  - 1}{4(\\sqrt 2  + 1)} = {{3 - 2\\sqrt 2 } \\over 4}$$",
+    "keyConcept": "Application of Height And Distance",
+    "difficulty": "medium",
+    "exam": {
+      "year": 2022,
+      "session": "Session 2",
+      "date": "28th June 2022",
+      "shift": "Shift 1",
+      "formattedExam": "2022 • Session 2 (2022 28th June Morning Shift)"
+    }
+  },
+  {
+    "id": "pyq-1l6nnwt7m",
+    "chapterId": "height-and-distance",
+    "chapterTitle": "Height And Distance",
+    "subject": "mathematics",
+    "topicId": "height-and-distance",
+    "topicName": "Height And Distance",
+    "type": "mcq",
+    "question": "A horizontal park is in the shape of a triangle $$\\mathrm{OAB}$$ with $$\\mathrm{AB}=16$$. A vertical lamp post $$\\mathrm{OP}$$ is erected at the point $$\\mathrm{O}$$ such that $$\\angle \\mathrm{PAO}=\\angle \\mathrm{PBO}=15^{\\circ}$$ and $$\\angle \\mathrm{PCO}=45^{\\circ}$$, where $$\\mathrm{C}$$ is the midpoint of $$\\mathrm{AB}$$. Then $$(\\mathrm{OP})^{2}$$ is equal to :",
+    "options": [
+      "$$\\frac{32}{\\sqrt{3}}(\\sqrt{3}-1)$$",
+      "$$\\frac{32}{\\sqrt{3}}(2-\\sqrt{3})$$",
+      "$$\\frac{16}{\\sqrt{3}}(\\sqrt{3}-1)$$",
+      "$$\\frac{16}{\\sqrt{3}}(2-\\sqrt{3})$$"
+    ],
+    "correctOptionIndex": 1,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "<img src=\"https://app-content.cdn.examgoal.net/image/1l7rri7rq/1c703de6-5ecf-4544-826f-2ec23ff8478d/dc32c760-2ebf-11ed-b92e-01f1dabc9173/file-1l7rri7rr.png\" data-orsrc=\"https://app-content.cdn.examgoal.net/image/1l7rri7rq/1c703de6-5ecf-4544-826f-2ec23ff8478d/dc32c760-2ebf-11ed-b92e-01f1dabc9173/file-1l7rri7rr.png\" loading=\"lazy\" style=\"max-width: 100%; height: auto; display: block; margin: 0px auto; max-height: 40vh;\" alt=\"JEE Main 2022 (Online) 28th July Evening Shift Mathematics - Height and Distance Question 5 English Explanation\">\n\n$$OP = OA\\tan 15 = OB\\tan 15$$ ...... (i)\n\n$$OP = OC\\tan 45 \\Rightarrow OP = OC$$ ...... (ii)\n\n$$OA = OB$$ ....... (iii)\n\n$$O{C^2} + {8^2} = O{A^2}$$\n\n$$O{P^2} + 64 = O{P^2}{\\left( {\\frac{\\sqrt 3  + 1}{\\sqrt 3  - 1}} \\right)^2}$$\n\n$$64 = O{P^2}\\left[ {{{{{\\left( {\\sqrt 3  + 1} \\right)}^2} - {{\\left( {\\sqrt {3 - 1} } \\right)}^2}} \\over {{{\\left( {\\sqrt 3  - 1} \\right)}^2}}}} \\right]$$\n\n$$ = O{P^2}\\left( {{{4\\sqrt 3 } \\over {{{\\left( {\\sqrt 3  - 1} \\right)}^2}}}} \\right)$$\n\n$$O{P^2} = {{64{{\\left( {\\sqrt 3  - 1} \\right)}^2}} \\over {4\\sqrt 3 }} = \\frac{32}{\\sqrt 3 }\\left( {2 - \\sqrt 3 } \\right)$$",
+    "keyConcept": "Application of Height And Distance",
+    "difficulty": "medium",
+    "exam": {
+      "year": 2022,
+      "session": "Session 2",
+      "date": "28th July 2022",
+      "shift": "Shift 2",
+      "formattedExam": "2022 • Session 2 (2022 28th July Evening Shift)"
+    }
+  },
+  {
+    "id": "pyq-1l6jcbdiq",
+    "chapterId": "height-and-distance",
+    "chapterTitle": "Height And Distance",
+    "subject": "mathematics",
+    "topicId": "height-and-distance",
+    "topicName": "Height And Distance",
+    "type": "mcq",
+    "question": "Let a vertical tower $$A B$$ of height $$2 h$$ stands on a horizontal ground. Let from a point $$P%$$ on the ground a man can see upto height $$h$$ of the tower with an angle of elevation $$2 \\alpha$$. When from $$P$$, he moves a distance $$d$$ in the direction of $$\\overrightarrow{A P}$$, he can see the top $$B$$ of the tower with an angle of elevation $$\\alpha$$.  If $$d=\\sqrt{7} h$$, then $$\\tan \\alpha$$ is equal to",
+    "options": [
+      "$$\\sqrt{5}-2$$",
+      "$$\\sqrt{3}-1$$",
+      "$$ \\sqrt{7}-2$$",
+      "$$\\sqrt{7}-\\sqrt{3}$$"
+    ],
+    "correctOptionIndex": 2,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "<img src=\"https://app-content.cdn.examgoal.net/image/1l7psamcq/756ef252-1665-43d7-bc8f-4dd4bf8b8c96/60d220a0-2da9-11ed-8542-f96181a425b5/file-1l7psamcr.png\" data-orsrc=\"https://app-content.cdn.examgoal.net/image/1l7psamcq/756ef252-1665-43d7-bc8f-4dd4bf8b8c96/60d220a0-2da9-11ed-8542-f96181a425b5/file-1l7psamcr.png\" loading=\"lazy\" style=\"max-width: 100%; height: auto; display: block; margin: 0px auto; max-height: 40vh;\" alt=\"JEE Main 2022 (Online) 27th July Morning Shift Mathematics - Height and Distance Question 7 English Explanation\">\n\n$$\\Delta{APM}$$ gives\n\n$$\\tan 2\\alpha  = \\frac{h }{x}$$ ..... (i)\n\n$$\\Delta{AQB}$$ gives\n\n$$\\tan 2\\alpha  = \\frac{2h}{x + d} = \\frac{2h}{x + h\\sqrt 7 }$$ ...... (ii)\n\nFrom (i) and (ii)\n\n$$\\tan 2\\alpha  = \\frac{2\\,.\\,\\tan 2\\alpha }{1 + \\sqrt 7 \\,.\\,\\tan 2\\alpha }$$\n\nLet $$t = \\tan \\alpha $$\n\n$$ \\Rightarrow t = {{2{{2t} \\over {1 - {t^2}}}} \\over {1 + \\sqrt 7 \\,.\\,{{2t} \\over {1 - {t^2}}}}}$$\n\n$$ \\Rightarrow {t^2} - 2\\sqrt 7 t + 3 = 0$$\n\n$$t = \\sqrt 7  - 2$$",
+    "keyConcept": "Application of Height And Distance",
+    "difficulty": "medium",
+    "exam": {
+      "year": 2022,
+      "session": "Session 2",
+      "date": "27th July 2022",
+      "shift": "Shift 1",
+      "formattedExam": "2022 • Session 2 (2022 27th July Morning Shift)"
+    }
+  },
+  {
+    "id": "pyq-1l6kkz98e",
+    "chapterId": "height-and-distance",
+    "chapterTitle": "Height And Distance",
+    "subject": "mathematics",
+    "topicId": "height-and-distance",
+    "topicName": "Height And Distance",
+    "type": "mcq",
+    "question": "The angle of elevation of the top P of a vertical tower PQ of height 10 from a point A on the horizontal ground is $$45^{\\circ}$$. Let R be a point on AQ and from a point B, vertically above $$\\mathrm{R}$$, the angle of elevation of $$\\mathrm{P}$$ is $$60^{\\circ}$$. If $$\\angle \\mathrm{BAQ}=30^{\\circ}, \\mathrm{AB}=\\mathrm{d}$$ and the area of the trapezium $$\\mathrm{PQRB}$$ is $$\\alpha$$, then the ordered pair $$(\\mathrm{d}, \\alpha)$$ is :",
+    "options": [
+      "$$(10(\\sqrt{3}-1), 25)$$",
+      "$$\\left(10(\\sqrt{3}-1), \\frac{25}{2}\\right)$$",
+      "$$(10(\\sqrt{3}+1), 25)$$",
+      "$$\\left(10(\\sqrt{3}+1), \\frac{25}{2}\\right)$$"
+    ],
+    "correctOptionIndex": 0,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "Let $$BR = x$$\n\n<img src=\"https://app-content.cdn.examgoal.net/image/1l7qafj8i/a7a027fb-787f-4a20-838e-deb7a4fd2b6b/4dc88020-2df0-11ed-a744-1fb8f3709cfa/file-1l7qafj8j.png\" data-orsrc=\"https://app-content.cdn.examgoal.net/image/1l7qafj8i/a7a027fb-787f-4a20-838e-deb7a4fd2b6b/4dc88020-2df0-11ed-a744-1fb8f3709cfa/file-1l7qafj8j.png\" loading=\"lazy\" style=\"max-width: 100%; height: auto; display: block; margin: 0px auto; max-height: 40vh;\" alt=\"JEE Main 2022 (Online) 27th July Evening Shift Mathematics - Height and Distance Question 6 English Explanation\">\n\n$$\\frac{x }{d} = \\frac{1 }{2} \\Rightarrow x = \\frac{d }{2}$$\n\n$$\\frac{10 - x}{10 - x\\sqrt 3 } = \\sqrt 3  \\Rightarrow 10 - x = 10\\sqrt 3  - 3x$$\n\n$$2x = 10(\\sqrt 3  - 1)$$\n\n$$x = 5(\\sqrt 3  - 1)$$\n\n$$d = 2x = 10(\\sqrt 3  - 1)$$\n\n$$\\alpha  = \\frac{1 }{2}(x + 10)(10 - x\\sqrt 3 )=$$ Area (PQRB)\n\n$$ = \\frac{1 }{2}\\left( {5\\sqrt 3  - 5 + 10} \\right)\\left( {10 - 5\\sqrt 3 (\\sqrt 3  - 1)} \\right)$$\n\n$$ = \\frac{1 }{2}\\left( {5\\sqrt 3  + 5} \\right)\\left( {10 - 15 + 5\\sqrt 3 } \\right) - \\frac{1 }{2}(75 - 25) = 25$$",
+    "keyConcept": "Application of Height And Distance",
+    "difficulty": "medium",
+    "exam": {
+      "year": 2022,
+      "session": "Session 2",
+      "date": "27th July 2022",
+      "shift": "Shift 2",
+      "formattedExam": "2022 • Session 2 (2022 27th July Evening Shift)"
+    }
+  },
+  {
+    "id": "pyq-1l6dwt2de",
+    "chapterId": "height-and-distance",
+    "chapterTitle": "Height And Distance",
+    "subject": "mathematics",
+    "topicId": "height-and-distance",
+    "topicName": "Height And Distance",
+    "type": "mcq",
+    "question": "A tower PQ stands on a horizontal ground with base $$Q$$ on the ground. The point $$R$$ divides the tower in two parts such that $$Q R=15 \\mathrm{~m}$$. If from a point $$A$$ on the ground the angle of elevation of $$R$$ is $$60^{\\circ}$$ and the part $$P R$$ of the tower subtends an angle of $$15^{\\circ}$$ at $$A$$, then the height of the tower is :",
+    "options": [
+      "$$5(2 \\sqrt{3}+3) \\,\\mathrm{m}$$",
+      "$$5(\\sqrt{3}+3) \\,\\mathrm{m}$$",
+      "$$10(\\sqrt{3}+1) \\,\\mathrm{m}$$",
+      "$$10(2 \\sqrt{3}+1) \\,\\mathrm{m}$$"
+    ],
+    "correctOptionIndex": 0,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "<img src=\"https://app-content.cdn.examgoal.net/image/1l79fj3e6/3edc2d44-ec0d-4c06-831f-a466d782744d/eb6330e0-24aa-11ed-8d2e-5f0df5271c2d/file-1l79fj3e7.png\" data-orsrc=\"https://app-content.cdn.examgoal.net/image/1l79fj3e6/3edc2d44-ec0d-4c06-831f-a466d782744d/eb6330e0-24aa-11ed-8d2e-5f0df5271c2d/file-1l79fj3e7.png\" loading=\"lazy\" style=\"max-width: 100%; height: auto; display: block; margin: 0px auto; max-height: 40vh;\" alt=\"JEE Main 2022 (Online) 25th July Morning Shift Mathematics - Height and Distance Question 8 English Explanation\">\n\nFor $$\\Delta$$AQR,\n\n$$\\tan 60^\\circ  = {{15} \\over x}$$ ....... (1)\n\nFrom $$\\Delta$$AQP,\n\n$$\\tan 75^\\circ  = \\frac{h }{x}$$\n\n$$ \\Rightarrow \\left( {2 + \\sqrt 3 } \\right) = \\frac{h }{x}$$ [$$\\because$$ $$\\tan 75^\\circ  = 2 + \\sqrt 3 $$]\n\n$$ \\Rightarrow h = \\left( {2 + \\sqrt 3 } \\right)x$$\n\n$$ = \\left( {2 + \\sqrt 3 } \\right)\\frac{15}{\\sqrt 3 }$$ [From (1)]\n\n$$ = \\left( {2 + \\sqrt 3 } \\right) \\times {{15\\sqrt 3 } \\over 3}$$\n\n$$ = \\left( {2 + \\sqrt 3 } \\right) \\times 5\\sqrt 3 $$\n\n$$ = 5\\left( {2\\sqrt 3  + 3} \\right)$$ m",
+    "keyConcept": "Application of Height And Distance",
+    "difficulty": "medium",
+    "exam": {
+      "year": 2022,
+      "session": "Session 2",
+      "date": "25th July 2022",
+      "shift": "Shift 1",
+      "formattedExam": "2022 • Session 2 (2022 25th July Morning Shift)"
+    }
+  },
+  {
+    "id": "pyq-1ktir6j4n",
+    "chapterId": "height-and-distance",
+    "chapterTitle": "Height And Distance",
+    "subject": "mathematics",
+    "topicId": "height-and-distance",
+    "topicName": "Height And Distance",
+    "type": "mcq",
+    "question": "A vertical pole fixed to the horizontal ground is divided in the ratio 3 : 7 by a mark on it with lower part shorter than the upper part. If the two parts subtend equal angles at a point on the ground 18 m away from the base of the pole, then the height of the pole (in meters) is :",
+    "options": [
+      "12$$\\sqrt {15} $$",
+      "12$$\\sqrt {10} $$",
+      "8$$\\sqrt {10} $$",
+      "6$$\\sqrt {10} $$"
+    ],
+    "correctOptionIndex": 1,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "<img src=\"https://imagex.cdn.examgoal.net/1ku8f0l17/832f83b4-ba39-481b-b17a-b1abbd5b604a/501094b0-22bd-11ec-ae4a-1de5bfd9a290/file-1ku8f0l18.png\" style=\"max-width: 100%;height: auto;display: block;margin: 0 auto;\" loading=\"lazy\" alt=\"JEE Main 2021 (Online) 31st August Morning Shift Mathematics - Height and Distance Question 11 English Explanation\">\n\nLet height of pole = 10$$l$$\n\n$$\\tan \\alpha  = \\frac{3l}{18} = \\frac{l }{6}$$\n\n$$\\tan 2\\alpha  = \\frac{10l}{18}$$\n\n$${{2\\tan \\alpha } \\over {1 - {{\\tan }^2}\\alpha }} = \\frac{10l}{18}$$\n\nuse $$\\tan \\alpha  = \\frac{l }{6} \\Rightarrow l = \\sqrt {{{72} \\over 5}} $$\n\nheight of pole = $$10l = 12\\sqrt {10} $$",
+    "keyConcept": "Application of Height And Distance",
+    "difficulty": "medium",
+    "exam": {
+      "year": 2021,
+      "session": "Session 2",
+      "date": "31st August 2021",
+      "shift": "Shift 1",
+      "formattedExam": "2021 • Session 2 (2021 31st August Morning Shift)"
+    }
+  },
+  {
+    "id": "pyq-1ktg351uo",
+    "chapterId": "height-and-distance",
+    "chapterTitle": "Height And Distance",
+    "subject": "mathematics",
+    "topicId": "height-and-distance",
+    "topicName": "Height And Distance",
+    "type": "mcq",
+    "question": "Two poles, AB of length a metres and CD of length a + b (b $$\\ne$$ a) metres are erected at the same horizontal level with bases at B and D. If BD = x and tan$$\\angle$$ACB = $$\\frac{1 }{2}$$, then :",
+    "options": [
+      "x<sup>2</sup> + 2(a + 2b)x $$-$$ b(a + b) = 0",
+      "x<sup>2</sup> + 2(a + 2b)x + a(a + b) = 0",
+      "x<sup>2</sup> $$-$$ 2ax + b(a + b) = 0",
+      "x<sup>2</sup> $$-$$ 2ax + a(a + b) = 0"
+    ],
+    "correctOptionIndex": 2,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "<img src=\"https://imagex.cdn.examgoal.net/1ktss1o7h/1820b4e5-32d5-4dc2-baf7-2ba709124421/ba9d6ee0-1a23-11ec-a0b7-9b5a0860a9f1/file-1ktss1o7i.jpeg\" style=\"max-width: 100%;height: auto;display: block;margin: 0 auto;\" loading=\"lazy\" alt=\"JEE Main 2021 (Online) 27th August Evening Shift Mathematics - Height and Distance Question 12 English Explanation\"> \n\n$$\\tan \\theta  = \\frac{1 }{2}$$\n\n$$\\tan (\\theta  + \\alpha ) = \\frac{x }{b},\\tan \\alpha  = {x \\over {a + b}}$$\n\n$$ \\Rightarrow {{\\frac{1 }{2} + {x \\over {a + b}}} \\over {1 - \\frac{1 }{2} \\times {x \\over {a + b}}}} = \\frac{x }{b}$$\n\n$$ \\Rightarrow {x^2} - 2ax + ab + {b^2} = 0$$",
+    "keyConcept": "Application of Height And Distance",
+    "difficulty": "medium",
+    "exam": {
+      "year": 2021,
+      "session": "Session 2",
+      "date": "27th August 2021",
+      "shift": "Shift 2",
+      "formattedExam": "2021 • Session 2 (2021 27th August Evening Shift)"
+    }
+  },
+  {
+    "id": "pyq-1ktd24qoa",
+    "chapterId": "height-and-distance",
+    "chapterTitle": "Height And Distance",
+    "subject": "mathematics",
+    "topicId": "height-and-distance",
+    "topicName": "Height And Distance",
+    "type": "mcq",
+    "question": "A 10 inches long pencil AB with mid point C and a small eraser P are placed on the horizontal top of a table such that PC = $$\\sqrt 5 $$ inches and $$\\angle$$PCB = tan<sup>-1</sup>(2). The acute angle through which the pencil must be rotated about C so that the perpendicular distance between eraser and pencil becomes exactly 1 inch is :\n\n<img src=\"https://app-content.cdn.examgoal.net/fly/720/image/1kwlcjmkv/a0efd5bd-4ff0-4401-846e-b0dae951c499/457219f0-5172-11ec-81c8-372e0b624874/file-1kwlcjmkw.jpeg\" loading=\"lazy\" style=\"max-width: 100%; height: auto; display: block; margin: 0px auto; max-height: 40vh;\" alt=\"JEE Main 2021 (Online) 26th August Evening Shift Mathematics - Height and Distance Question 13 English\">",
+    "options": [
+      "$${\\tan ^{ - 1}}\\left( {\\frac{3 }{4}} \\right)$$",
+      "tan<sup>$$-$$1</sup>(1)",
+      "$${\\tan ^{ - 1}}\\left( {\\frac{4 }{3}} \\right)$$",
+      "$${\\tan ^{ - 1}}\\left( {\\frac{1 }{2}} \\right)$$"
+    ],
+    "correctOptionIndex": 0,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "From figure,\n\n$$\\sin \\beta  = {1 \\over {\\sqrt 5 }}$$\n\n$$\\therefore$$ $$\\tan \\beta  = \\frac{1 }{2}$$\n\n$$\\tan (\\alpha  + \\beta ) = 2$$\n\n$$\\frac{\\tan \\alpha  + \\tan \\beta )}{1 - \\tan \\alpha .\\tan \\beta } = 2$$\n\n$${{\\tan \\alpha  + \\frac{1 }{2}} \\over {1 - \\tan \\alpha \\left( {\\frac{1 }{2}} \\right)}} = 2$$\n\n$$\\tan \\alpha  = \\frac{3 }{4}$$\n\n$$\\alpha  = {\\tan ^{ - 1}}\\left( {\\frac{3 }{4}} \\right)$$<img src=\"https://app-content.cdn.examgoal.net/fly/720/image/1kwlcorx4/9da75a96-cc50-45bd-83d1-6ec5874ccc4f/d49e0490-5172-11ec-81c8-372e0b624874/file-1kwlcorx5.png\" loading=\"lazy\" style=\"max-width: 100%; height: auto; display: block; margin: 0px auto; max-height: 40vh;\" alt=\"JEE Main 2021 (Online) 26th August Evening Shift Mathematics - Height and Distance Question 13 English Explanation\">",
+    "keyConcept": "Application of Height And Distance",
+    "difficulty": "medium",
+    "exam": {
+      "year": 2021,
+      "session": "Session 2",
+      "date": "26th August 2021",
+      "shift": "Shift 2",
+      "formattedExam": "2021 • Session 2 (2021 26th August Evening Shift)"
+    }
+  },
+  {
+    "id": "pyq-1krvrqs6v",
+    "chapterId": "height-and-distance",
+    "chapterTitle": "Height And Distance",
+    "subject": "mathematics",
+    "topicId": "height-and-distance",
+    "topicName": "Height And Distance",
+    "type": "mcq",
+    "question": "A spherical gas balloon of radius 16 meter subtends an angle 60$$^\\circ$$ at the eye of the observer A while the angle of elevation of its center from the eye of A is 75$$^\\circ$$. Then the height (in meter) of the top most point of the balloon from the level of the observer's eye is :",
+    "options": [
+      "$$8(2 + 2\\sqrt 3  + \\sqrt 2 )$$",
+      "$$8(\\sqrt 6  + \\sqrt 2  + 2)$$",
+      "$$8(\\sqrt 2  + 2 + \\sqrt 3 )$$",
+      "$$8(\\sqrt 6  - \\sqrt 2  + 2)$$"
+    ],
+    "correctOptionIndex": 1,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "O $$\\to$$ centre of sphere\n\nP, Q $$\\to$$ point of contact of tangents from A\n\nLet T be top most point of balloon & R be foot of perpendicular from O to ground.\n\nFrom triangle OAP, OA = 16cosec30$$^\\circ$$ = 32\n\nFrom triangle ABO, OR = OA sin75$$^\\circ$$ = $$32{{\\left( {\\sqrt 3  + 1} \\right)} \\over {2\\sqrt 2 }}$$\n\nSo level of top most point = OR + OT\n\n$$ = 8\\left( {\\sqrt 6  + \\sqrt 2  + 2} \\right)$$<img src=\"https://app-content.cdn.examgoal.net/fly/720/image/1kwld2tjm/54d13fc9-0216-4da9-b4ee-1d4f67320097/5b332f20-5174-11ec-b1ae-c1b029d25cc4/file-1kwld2tjn.png\" loading=\"lazy\" style=\"max-width: 100%; height: auto; display: block; margin: 0px auto; max-height: 40vh;\" alt=\"JEE Main 2021 (Online) 25th July Morning Shift Mathematics - Height and Distance Question 14 English Explanation\">",
+    "keyConcept": "Application of Height And Distance",
+    "difficulty": "medium",
+    "exam": {
+      "year": 2021,
+      "session": "Session 2",
+      "date": "25th July 2021",
+      "shift": "Shift 1",
+      "formattedExam": "2021 • Session 2 (2021 25th July Morning Shift)"
+    }
+  },
+  {
+    "id": "pyq-7LjqYLBFSIq2nWK5cW1kls4jij6",
+    "chapterId": "height-and-distance",
+    "chapterTitle": "Height And Distance",
+    "subject": "mathematics",
+    "topicId": "height-and-distance",
+    "topicName": "Height And Distance",
+    "type": "mcq",
+    "question": "A man is observing, from the top of a tower, a boat speeding towards the lower from a certain point A, with uniform speed. At that point, angle of depression of the boat with the man's eye is 30$$^\\circ$$ (Ignore man's height). After sailing for 20 seconds, towards the base of the tower (which is at the level of water), the boat has reached a point B, where the angle of depression is 45$$^\\circ$$. Then the time taken (in seconds) by the boat from B to reach the base of the tower is :",
+    "options": [
+      "$$10(\\sqrt 3  + 1)$$",
+      "$$10(\\sqrt 3  - 1)$$",
+      "10",
+      "$$10\\sqrt 3$$"
+    ],
+    "correctOptionIndex": 0,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "<img src=\"https://imagex.cdn.examgoal.net/1kreekoqf/903bd302-0989-4b70-ac0b-ecfa02fe9253/a3bca470-eaa3-11eb-a7ea-ab6bba998c7f/file-1kreekoqg.png\" style=\"max-width: 100%;height: auto;display: block;margin: 0 auto;\" loading=\"lazy\" alt=\"JEE Main 2021 (Online) 25th February Morning Shift Mathematics - Height and Distance Question 17 English Explanation\">\n\n$${h \\over {x + y}} = \\tan 30^\\circ $$\n\n$$x + y = \\sqrt 3 h$$ ...... (1)\n\nAlso, \n\n$$\\frac{h }{y} = \\tan 45^\\circ $$\n\n$$h = y$$ ..... (2)\n\nput in (1)\n\n$$x + y = \\sqrt 3 y$$\n\n$$x = \\left( {\\sqrt 3  - 1} \\right)y$$\n\n$${x \\over {20}} = 'v'$$ speed\n\n$$ \\therefore $$ time taken to reach Foot from B\n\n$$ = \\frac{y }{V}$$\n\n$$ = {x \\over {\\left( {\\sqrt 3  - 1} \\right).x}} \\times 20$$\n\n$$ = 10\\left( {\\sqrt 3  + 1} \\right)$$",
+    "keyConcept": "Application of Height And Distance",
+    "difficulty": "medium",
+    "exam": {
+      "year": 2021,
+      "session": "Session 1",
+      "date": "25th February 2021",
+      "shift": "Shift 1",
+      "formattedExam": "2021 • Session 1 (2021 25th February Morning Shift)"
+    }
+  },
+  {
+    "id": "pyq-MxCfgJ8IDqtwtaRJnP1klrga9a8",
+    "chapterId": "height-and-distance",
+    "chapterTitle": "Height And Distance",
+    "subject": "mathematics",
+    "topicId": "height-and-distance",
+    "topicName": "Height And Distance",
+    "type": "mcq",
+    "question": "Two vertical poles are 150 m apart and the height of one is three times that of the other. If\nfrom the middle point of the line joining their feet, an observer finds the angles of elevation of\ntheir tops to be complementary, then the height of the shorter pole (in meters) is :",
+    "options": [
+      "30",
+      "25",
+      "20$$\\sqrt 3 $$",
+      "25$$\\sqrt 3 $$"
+    ],
+    "correctOptionIndex": 3,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "<source media=\"(max-width: 320px)\" srcset=\"https://imagex.cdn.examgoal.net/1klz522ud/46535afd-7a17-44d3-80a3-e2c30e01d30e/9576e150-7f41-11eb-94a8-5d66f740767e/file-1klz522ue-320w.jpeg\"><source media=\"(max-width: 500px)\" srcset=\"https://imagex.cdn.examgoal.net/1klz522ud/46535afd-7a17-44d3-80a3-e2c30e01d30e/9576e150-7f41-11eb-94a8-5d66f740767e/file-1klz522ue-500w.jpeg\"><source media=\"(max-width: 680px)\" srcset=\"https://imagex.cdn.examgoal.net/1klz522ud/46535afd-7a17-44d3-80a3-e2c30e01d30e/9576e150-7f41-11eb-94a8-5d66f740767e/file-1klz522ue-680w.jpeg\"><source media=\"(max-width: 860px)\" srcset=\"https://imagex.cdn.examgoal.net/1klz522ud/46535afd-7a17-44d3-80a3-e2c30e01d30e/9576e150-7f41-11eb-94a8-5d66f740767e/file-1klz522ue-860w.jpeg\"><source media=\"(max-width: 1040px)\" srcset=\"https://imagex.cdn.examgoal.net/1klz522ud/46535afd-7a17-44d3-80a3-e2c30e01d30e/9576e150-7f41-11eb-94a8-5d66f740767e/file-1klz522ue-1040w.jpeg\"><source media=\"(max-width: 1220px)\" srcset=\"https://imagex.cdn.examgoal.net/1klz522ud/46535afd-7a17-44d3-80a3-e2c30e01d30e/9576e150-7f41-11eb-94a8-5d66f740767e/file-1klz522ue-1220w.jpeg\"><img src=\"https://imagex.cdn.examgoal.net/1klz522ud/46535afd-7a17-44d3-80a3-e2c30e01d30e/9576e150-7f41-11eb-94a8-5d66f740767e/file-1klz522ue-1400w.jpeg\" style=\"max-width: 100%;height: auto;display: block;margin: 0 auto;\" loading=\"lazy\" alt=\"JEE Main 2021 (Online) 24th February Morning Shift Mathematics - Height and Distance Question 19 English Explanation\"></picture>\n\n$$ \\therefore $$ $$\\tan (90 - \\theta ) = {x \\over {75}}$$\n\nand $$\\tan \\theta  = \\frac{3x}{75}$$\n\nAs $$\\cot \\theta .\\tan \\theta  = 1$$\n\n$$ \\therefore $$ $${x \\over {75}}.\\frac{3x}{75} = 1$$\n\n$$ \\Rightarrow x = 25\\sqrt 3 $$",
+    "keyConcept": "Application of Height And Distance",
+    "difficulty": "medium",
+    "exam": {
+      "year": 2021,
+      "session": "Session 1",
+      "date": "24th February 2021",
+      "shift": "Shift 1",
+      "formattedExam": "2021 • Session 1 (2021 24th February Morning Shift)"
+    }
+  },
+  {
+    "id": "pyq-cMNUUY1RfRfxsUTd461klrlwmtk",
+    "chapterId": "height-and-distance",
+    "chapterTitle": "Height And Distance",
+    "subject": "mathematics",
+    "topicId": "height-and-distance",
+    "topicName": "Height And Distance",
+    "type": "mcq",
+    "question": "The angle of elevation of a jet plane from a point A on the ground is 60$$^\\circ$$. After a flight of 20 seconds at the speed of 432 km/hour, the angle of elevation changes to 30$$^\\circ$$. If the jet plane is flying at a constant height, then its height is :",
+    "options": [
+      "$$3600\\sqrt 3 $$ m",
+      "$$1200\\sqrt 3 $$ m",
+      "$$1800\\sqrt 3 $$ m",
+      "$$2400\\sqrt 3 $$ m"
+    ],
+    "correctOptionIndex": 1,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "<img src=\"https://imagex.cdn.examgoal.net/1krh650y6/6c960f3f-5f8f-4c0f-8ad8-ffa1cea4db64/012469f0-ec29-11eb-a11d-51ef7b2852da/file-1krh650y7.png\" style=\"max-width: 100%;height: auto;display: block;margin: 0 auto;\" loading=\"lazy\" alt=\"JEE Main 2021 (Online) 24th February Evening Shift Mathematics - Height and Distance Question 18 English Explanation\">\n\n$$v = 432 \\times \\frac{1000}{60 \\times 60}$$ m/sec = 120 m/sec\n\nDistance AB = v $$\\times$$ 20 = 2400 meter\n\nIn $$\\Delta$$PAC\n\n$$\\tan 60^\\circ  = {h \\over {PC}} \\Rightarrow PC = {h \\over {\\sqrt 3 }}$$\n\nIn $$\\Delta$$PBD\n\n$$\\tan 30^\\circ  = {h \\over {PD}} \\Rightarrow PD = \\sqrt 3 h$$\n\nPD = PC + CD\n\n$$\\sqrt 3 h = {h \\over {\\sqrt 3 }} + 2400 \\Rightarrow \\frac{2h}{\\sqrt 3 } = 2400$$\n\n$$h = 1200\\sqrt 3 $$ meter",
+    "keyConcept": "Application of Height And Distance",
+    "difficulty": "medium",
+    "exam": {
+      "year": 2021,
+      "session": "Session 1",
+      "date": "24th February 2021",
+      "shift": "Shift 2",
+      "formattedExam": "2021 • Session 1 (2021 24th February Evening Shift)"
+    }
+  },
+  {
+    "id": "pyq-1krrso0hb",
+    "chapterId": "height-and-distance",
+    "chapterTitle": "Height And Distance",
+    "subject": "mathematics",
+    "topicId": "height-and-distance",
+    "topicName": "Height And Distance",
+    "type": "mcq",
+    "question": "Let in a right angled triangle, the smallest angle be $$\\theta$$. If a triangle formed by taking the reciprocal of its sides is also a right angled triangle, then sin$$\\theta$$ is equal to :",
+    "options": [
+      "$${{\\sqrt 5  + 1} \\over 4}$$",
+      "$${{\\sqrt 5  - 1} \\over 2}$$",
+      "$${{\\sqrt 2  - 1} \\over 2}$$",
+      "$${{\\sqrt 5  - 1} \\over 4}$$"
+    ],
+    "correctOptionIndex": 1,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "Let a $$\\Delta$$ABC having C = 90$$^\\circ$$ and A = $$\\theta$$\n\n$${{\\sin \\theta } \\over a} = {{\\cos \\theta } \\over b} = \\frac{1 }{c}$$ ..... (i)\n\nAlso for triangle of reciprocals\n\n$$\\cos A = {{{{\\left( {\\frac{1 }{c}} \\right)}^2} + {{\\left( {\\frac{1 }{b}} \\right)}^2} - {{\\left( {\\frac{1 }{a}} \\right)}^2}} \\over {2\\left( {\\frac{1 }{c}} \\right)\\left( {\\frac{1 }{b}} \\right)}}$$\n\n$${1 \\over {{c^2}}} + {1 \\over {{{(c\\cos \\theta )}^2}}} = {1 \\over {{{(c\\sin \\theta )}^2}}}$$\n\n$$ \\Rightarrow 1 + {\\sec ^2}\\theta  = \\cos e{c^2}\\theta $$\n\n$$ \\Rightarrow \\frac{1 }{4} = {{{{\\cos }^2}\\theta } \\over {4{{\\sin }^2}\\theta {{\\cos }^2}\\theta }}$$\n\n$$ \\Rightarrow \\frac{1 }{4} = {{{{\\cos }^2}\\theta } \\over {{{\\sin }^2}2\\theta }}$$\n\n$$ \\Rightarrow 1 - {\\cos ^2}2\\theta  = 4\\cos 2\\theta $$\n\n$${\\cos ^2}2\\theta  + 4\\cos 2\\theta  - 1 = 0$$\n\n$$\\cos 2\\theta  = {{ - 4 \\pm \\sqrt {16 + 4} } \\over 2}$$\n\n$$\\cos 2\\theta  =  - 2 \\pm \\sqrt 5 $$\n\n$$\\cos 2\\theta  = \\sqrt 5  - 2 = 1 - 2{\\sin ^2}\\theta $$\n\n$$ \\Rightarrow 2{\\sin ^2}\\theta  = 3 - \\sqrt 5 $$\n\n$$ \\Rightarrow {\\sin ^2}\\theta  = {{3 - \\sqrt 5 } \\over 2}$$\n\n$$ \\Rightarrow \\sin \\theta  = {{\\sqrt 5  - 1} \\over 2}$$<img src=\"https://app-content.cdn.examgoal.net/fly/720/image/1kwld6t6g/11cc28b4-5cf0-4c13-9cdb-f2eaaa5c2649/ca276b80-5174-11ec-b1ae-c1b029d25cc4/file-1kwld6t6h.jpeg\" loading=\"lazy\" style=\"max-width: 100%; height: auto; display: block; margin: 0px auto; max-height: 40vh;\" alt=\"JEE Main 2021 (Online) 20th July Evening Shift Mathematics - Height and Distance Question 15 English Explanation\">",
+    "keyConcept": "Application of Height And Distance",
+    "difficulty": "medium",
+    "exam": {
+      "year": 2021,
+      "session": "Session 2",
+      "date": "20th July 2021",
+      "shift": "Shift 2",
+      "formattedExam": "2021 • Session 2 (2021 20th July Evening Shift)"
+    }
+  },
+  {
+    "id": "pyq-y2vesUbzQ1pa4cPPZy1kmm2uv3f",
+    "chapterId": "height-and-distance",
+    "chapterTitle": "Height And Distance",
+    "subject": "mathematics",
+    "topicId": "height-and-distance",
+    "topicName": "Height And Distance",
+    "type": "mcq",
+    "question": "A pole stands vertically inside a triangular park ABC. Let the angle of elevation of the top of the pole from each corner of the park be $$\\frac{\\pi  }{3}$$. If the radius of the circumcircle of $$\\Delta$$ABC is 2, then the height of the pole is equal to :",
+    "options": [
+      "$${{1 \\over {\\sqrt 3 }}}$$",
+      "2$${\\sqrt 3 }$$",
+      "$${\\sqrt 3 }$$",
+      "$${{{2\\sqrt 3 } \\over 3}}$$"
+    ],
+    "correctOptionIndex": 1,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "<source media=\"(max-width: 1221px)\" srcset=\"https://imagex.cdn.examgoal.net/1kmth13wa/dd4cf3ad-230a-4049-b365-ab0bda2958e8/eb806cb0-8fef-11eb-8dc2-2d770738b30d/file-1kmth13wb.jpeg\"><source media=\"(max-width: 320px)\" srcset=\"https://imagex.cdn.examgoal.net/1kmth13wa/dd4cf3ad-230a-4049-b365-ab0bda2958e8/eb806cb0-8fef-11eb-8dc2-2d770738b30d/file-1kmth13wb-320w.jpeg\"><source media=\"(max-width: 500px)\" srcset=\"https://imagex.cdn.examgoal.net/1kmth13wa/dd4cf3ad-230a-4049-b365-ab0bda2958e8/eb806cb0-8fef-11eb-8dc2-2d770738b30d/file-1kmth13wb-500w.jpeg\"><source media=\"(max-width: 680px)\" srcset=\"https://imagex.cdn.examgoal.net/1kmth13wa/dd4cf3ad-230a-4049-b365-ab0bda2958e8/eb806cb0-8fef-11eb-8dc2-2d770738b30d/file-1kmth13wb-680w.jpeg\"><source media=\"(max-width: 860px)\" srcset=\"https://imagex.cdn.examgoal.net/1kmth13wa/dd4cf3ad-230a-4049-b365-ab0bda2958e8/eb806cb0-8fef-11eb-8dc2-2d770738b30d/file-1kmth13wb-860w.jpeg\"><img src=\"https://imagex.cdn.examgoal.net/1kmth13wa/dd4cf3ad-230a-4049-b365-ab0bda2958e8/eb806cb0-8fef-11eb-8dc2-2d770738b30d/file-1kmth13wb-1040w.jpeg\" style=\"max-width: 100%;height: auto;display: block;margin: 0 auto;\" loading=\"lazy\" alt=\"JEE Main 2021 (Online) 18th March Evening Shift Mathematics - Height and Distance Question 16 English Explanation\"></picture>\n\nLet PD = h, R = 2\n\nAs angle of elevation of top of pole from A, B, C are equal. So D must be circumcentre of $$\\Delta$$ABC\n\n$$\\tan \\left( {\\frac{\\pi  }{3}} \\right) = {{PD} \\over R} = \\frac{h }{R}$$\n\n$$h = R\\tan \\left( {\\frac{\\pi  }{3}} \\right) = 2\\sqrt 3 $$",
+    "keyConcept": "Application of Height And Distance",
+    "difficulty": "easy",
+    "exam": {
+      "year": 2021,
+      "session": "Session 1",
+      "date": "18th March 2021",
+      "shift": "Shift 2",
+      "formattedExam": "2021 • Session 1 (2021 18th March Evening Shift)"
+    }
+  },
+  {
+    "id": "pyq-pxH6cut2HzLmnMIUy0jgy2xukg0cyxoq",
+    "chapterId": "height-and-distance",
+    "chapterTitle": "Height And Distance",
+    "subject": "mathematics",
+    "topicId": "height-and-distance",
+    "topicName": "Height And Distance",
+    "type": "mcq",
+    "question": "The angle of elevation of the summit of a\nmountain from a point on the ground is 45°.\nAfter climbing up one km towards the summit\nat an inclination of 30° from the ground, the\nangle of elevation of the summit is found to be\n60°. Then the height (in km) of the summit from\nthe ground is :",
+    "options": [
+      "$${1 \\over {\\sqrt 3  - 1}}$$",
+      "$$\\frac{\\sqrt 3  + 1}{\\sqrt 3  - 1}$$",
+      "$${1 \\over {\\sqrt 3  + 1}}$$",
+      "$$\\frac{\\sqrt 3  - 1}{\\sqrt 3  + 1}$$"
+    ],
+    "correctOptionIndex": 0,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "<img src=\"https://imagex.cdn.examgoal.net/jgy2xukg93t5kw/2bfe894c-d559-41b1-985d-3af26d3c9d67/3e634800-0df3-11eb-8293-3b6cc591631c/file-jgy2xukg93t5kx-311w.png\" style=\"max-width: 100%;height: auto;display: block;margin: 0 auto;\" loading=\"lazy\" alt=\"JEE Main 2020 (Online) 6th September Evening Slot Mathematics - Height and Distance Question 20 English Explanation\">\n\n\nIn $$\\Delta $$CDF\n\n\nsin 30<sup>o</sup> = $$\\frac{z }{1}$$\n\n\n$$ \\Rightarrow $$ z = $$\\frac{1 }{2}$$ km\n\n\ncos 30<sup>o</sup> = $$\\frac{Y }{1}$$\n\n\n$$ \\Rightarrow $$ Y = $${{\\sqrt 3 } \\over 2}$$ km\n\n\nNow in $$\\Delta $$ABC,\n\n\ntan 45<sup>o</sup> = $${h \\over {X + Y}}$$\n\n\n$$ \\Rightarrow $$ h = X + Y\n\n\n$$ \\Rightarrow $$ X = h - $${{\\sqrt 3 } \\over 2}$$\n\n\nNow in $$\\Delta $$BDE\n\n\ntan 60<sup>o</sup> = $${{h - z} \\over X}$$\n\n\n$$ \\Rightarrow $$ $${\\sqrt 3 }$$X = h - $$\\frac{1 }{2}$$\n\n\n$$ \\Rightarrow $$ $$\\sqrt 3 \\left( {h - {{\\sqrt 3 } \\over 2}} \\right)$$ = h - $$\\frac{1 }{2}$$\n\n\n$$ \\Rightarrow $$ h = $${1 \\over {\\sqrt 3  - 1}}$$ km",
+    "keyConcept": "Application of Height And Distance",
+    "difficulty": "medium",
+    "exam": {
+      "year": 2020,
+      "session": "Session 2",
+      "date": "6th September 2020",
+      "shift": "Shift 2",
+      "formattedExam": "2020 • Session 2 (2020 6th September Evening Slot)"
+    }
+  },
+  {
+    "id": "pyq-g3Go8rysjUigdUl2cnjgy2xukfw17ig0",
+    "chapterId": "height-and-distance",
+    "chapterTitle": "Height And Distance",
+    "subject": "mathematics",
+    "topicId": "height-and-distance",
+    "topicName": "Height And Distance",
+    "type": "numerical",
+    "question": "Let AD and BC be two vertical poles \nat A and B respectively on a horizontal ground. \nIf\nAD = 8 m, BC = 11 m and AB = 10 m; then the distance\n (in meters) of a point M on AB from the point\nA such\n that MD<sup>2</sup> + MC<sup>2</sup> is minimum is ______.",
+    "options": null,
+    "correctOptionIndex": null,
+    "numericalAnswer": 5,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "<img src=\"https://imagex.cdn.examgoal.net/jgy2xukgubsxz1/e565ab88-d57c-4faf-8aec-f3209bd34faf/f72eaad0-199e-11eb-8293-3b6cc591631c/file-jgy2xukgubsxz2-273w.png\" style=\"max-width: 100%;height: auto;display: block;margin: 0 auto;\" loading=\"lazy\" alt=\"JEE Main 2020 (Online) 6th September Morning Slot Mathematics - Height and Distance Question 22 English Explanation\">\n\n\n(MD)<sup>2</sup>\n + (MC)<sup>2</sup>\n = h<sup>2</sup>\n + 64 + (h – 10)<sup>2</sup>\n + 121\n\n\n= 2h<sup>2</sup>\n – 20h + 64 + 100 + 121\n\n\n= 2(h<sup>2</sup>\n– 10h) + 285\n\n\n= 2(h – 5)<sup>2</sup>\n + 235\n\n\nIt is minimum if h = 5.",
+    "keyConcept": "Application of Height And Distance",
+    "difficulty": "easy",
+    "exam": {
+      "year": 2020,
+      "session": "Session 2",
+      "date": "6th September 2020",
+      "shift": "Shift 1",
+      "formattedExam": "2020 • Session 2 (2020 6th September Morning Slot)"
+    }
+  },
+  {
+    "id": "pyq-lewrHJiFB4GaqO5A3fjgy2xukfxgnp8b",
+    "chapterId": "height-and-distance",
+    "chapterTitle": "Height And Distance",
+    "subject": "mathematics",
+    "topicId": "height-and-distance",
+    "topicName": "Height And Distance",
+    "type": "numerical",
+    "question": "The angle of elevation of the top of a hill from a point on the horizontal plane passing through the\nfoot of the hill is found to be 45<sup>o</sup>. After walking a distance of 80 meters towards the top, up a slope\ninclined at an angle of 30<sup>o</sup> to the horizontal plane, the angle of elevation of the top of the hill\nbecomes 75<sup>o</sup>. Then the height of the hill (in meters) is ____________.",
+    "options": null,
+    "correctOptionIndex": null,
+    "numericalAnswer": 80,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "<img src=\"https://imagex.cdn.examgoal.net/jgy2xukguc8hi8/b1ec0b96-f0ff-4de1-abb7-b8c31433d891/a768b110-19a0-11eb-8293-3b6cc591631c/file-jgy2xukguc8hi9-468w.png\" style=\"max-width: 100%;height: auto;display: block;margin: 0 auto;\" loading=\"lazy\" alt=\"JEE Main 2020 (Online) 6th September Morning Slot Mathematics - Height and Distance Question 21 English Explanation\">\n\n\nsin 30<sup>o</sup> = $${x \\over {80}}$$ $$ \\Rightarrow $$ x = 40\n\n\ncos 30<sup>o</sup> = $${y \\over {80}}$$ $$ \\Rightarrow $$ y = $$40\\sqrt 3 $$\n\n\nNow, In $$\\Delta $$AEF\n\n\ntan 75<sup>o</sup> = $$\\frac{h - x}{h - y}$$\n\n\n$$ \\Rightarrow $$ 2 + $$\\sqrt 3 $$ = $$\\frac{h - 40}{h - 40\\sqrt 3 }$$\n\n\n$$ \\Rightarrow $$ $$\\left( {2 + \\sqrt 3 } \\right)\\left( {h - 40\\sqrt 3 } \\right)$$ = h - 40\n\n\n$$ \\Rightarrow $$ 2h - 80$${\\sqrt 3 }$$ + $${\\sqrt 3 }$$h - 120 = h - 40\n\n\n$$ \\Rightarrow $$ h + $${\\sqrt 3 }$$h = 80 + 80$${\\sqrt 3 }$$\n\n\n$$ \\Rightarrow $$ ($${\\sqrt 3 }$$ + 1)h = 80($${\\sqrt 3 }$$ + 1)\n\n\n$$ \\Rightarrow $$ h = 80 m",
+    "keyConcept": "Application of Height And Distance",
+    "difficulty": "medium",
+    "exam": {
+      "year": 2020,
+      "session": "Session 2",
+      "date": "6th September 2020",
+      "shift": "Shift 1",
+      "formattedExam": "2020 • Session 2 (2020 6th September Morning Slot)"
+    }
+  },
+  {
+    "id": "pyq-TYuBguLiKOQljYZ9Bbjgy2xukfakapsn",
+    "chapterId": "height-and-distance",
+    "chapterTitle": "Height And Distance",
+    "subject": "mathematics",
+    "topicId": "height-and-distance",
+    "topicName": "Height And Distance",
+    "type": "mcq",
+    "question": "The angle of elevation of a cloud C from a point P, 200 m above a still lake is 30°. If the angle of depression of the image of C in the lake from the point P is 60°,then PC (in m) is equal to :",
+    "options": [
+      "$$200\\sqrt 3 $$",
+      "400",
+      "100",
+      "$$400\\sqrt 3 $$"
+    ],
+    "correctOptionIndex": 1,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "<source media=\"(max-width: 320px)\" srcset=\"https://imagex.cdn.examgoal.net/1kjef9qj6/34d084e7-6612-40f7-aad9-e7287c4fe43a/a152fe30-4c44-11eb-acd8-e1852d7bc9ac/file-1kjef9qj7-320w.jpg\"><source media=\"(max-width: 500px)\" srcset=\"https://imagex.cdn.examgoal.net/1kjef9qj6/34d084e7-6612-40f7-aad9-e7287c4fe43a/a152fe30-4c44-11eb-acd8-e1852d7bc9ac/file-1kjef9qj7-500w.jpg\"><source media=\"(max-width: 680px)\" srcset=\"https://imagex.cdn.examgoal.net/1kjef9qj6/34d084e7-6612-40f7-aad9-e7287c4fe43a/a152fe30-4c44-11eb-acd8-e1852d7bc9ac/file-1kjef9qj7-680w.jpg\"><source media=\"(max-width: 860px)\" srcset=\"https://imagex.cdn.examgoal.net/1kjef9qj6/34d084e7-6612-40f7-aad9-e7287c4fe43a/a152fe30-4c44-11eb-acd8-e1852d7bc9ac/file-1kjef9qj7-860w.jpg\"><source media=\"(max-width: 1040px)\" srcset=\"https://imagex.cdn.examgoal.net/1kjef9qj6/34d084e7-6612-40f7-aad9-e7287c4fe43a/a152fe30-4c44-11eb-acd8-e1852d7bc9ac/file-1kjef9qj7-1040w.jpg\"><source media=\"(max-width: 1220px)\" srcset=\"https://imagex.cdn.examgoal.net/1kjef9qj6/34d084e7-6612-40f7-aad9-e7287c4fe43a/a152fe30-4c44-11eb-acd8-e1852d7bc9ac/file-1kjef9qj7-1220w.jpg\"><img src=\"https://imagex.cdn.examgoal.net/1kjef9qj6/34d084e7-6612-40f7-aad9-e7287c4fe43a/a152fe30-4c44-11eb-acd8-e1852d7bc9ac/file-1kjef9qj7-1400w.jpg\" style=\"max-width: 100%;height: auto;display: block;margin: 0 auto;\" loading=\"lazy\" alt=\"JEE Main 2020 (Online) 4th September Evening Slot Mathematics - Height and Distance Question 23 English Explanation\"></picture>\n\nLet PA = x\n\nFor $$\\Delta $$APC\n\n$$AC = \\frac{PA}{\\sqrt 3 } = {x \\over {\\sqrt 3 }}$$\n\n$$A{C^1} = AB + B{C^1}$$\n\n$$A{C^1} = 200 + {x \\over {\\sqrt 3 }}$$\n\nFrom $$\\Delta {C^1}PA, $$\n\n\n$$A{C^1} = \\sqrt 3 PA$$\n\n$$ \\Rightarrow \\left( {200 + {x \\over {\\sqrt 3 }}} \\right) = \\sqrt 3 x $$\n\n\n$$\\Rightarrow x = (200)(\\sqrt 3 )$$\n\nFrom $$\\Delta APC, $$\n\n\nsin 30<sup>o</sup> = $${{{x \\over {\\sqrt 3 }}} \\over {PC}}$$\n\n\n$$ \\Rightarrow $$ $$PC = \\frac{2x}{\\sqrt 3 } $$\n\n\n$$\\Rightarrow PC = 400$$",
+    "keyConcept": "Application of Height And Distance",
+    "difficulty": "medium",
+    "exam": {
+      "year": 2020,
+      "session": "Session 2",
+      "date": "4th September 2020",
+      "shift": "Shift 2",
+      "formattedExam": "2020 • Session 2 (2020 4th September Evening Slot)"
+    }
+  },
+  {
+    "id": "pyq-pLTsdMGhjup9oQjoBN18hoxe66ijvwuynvi",
+    "chapterId": "height-and-distance",
+    "chapterTitle": "Height And Distance",
+    "subject": "mathematics",
+    "topicId": "height-and-distance",
+    "topicName": "Height And Distance",
+    "type": "mcq",
+    "question": "Two poles standing on a horizontal ground are of\nheights 5m and 10 m respectively. The line joining\ntheir tops makes an angle of 15º with ground. Then\nthe distance (in m) between the poles, is :-",
+    "options": [
+      "$$5\\left( {2 + \\sqrt 3 } \\right)$$",
+      "$$\\frac{5 }{2}\\left( {2 + \\sqrt 3 } \\right)$$",
+      "$$10\\left( {\\sqrt3  - 1 } \\right)$$",
+      "$$5\\left( {\\sqrt3 + 1 } \\right)$$"
+    ],
+    "correctOptionIndex": 0,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "<img src=\"https://imagex.cdn.examgoal.net/jf76dm0jz80nnlz/d4d545c9-5cf7-4c75-a324-d9ed69fbf249/73fb8570-bcca-11e9-98a9-d9fba6ebbc7e/file-jf76dm0jz80nnm0-320w.jpg\" style=\"max-width: 100%;height: auto;display: block;margin: 0 auto;\" loading=\"lazy\" alt=\"JEE Main 2019 (Online) 9th April Evening Slot Mathematics - Height and Distance Question 26 English Explanation\">\n\n\n$$\\tan {15^o} = \\frac{5 }{d} \\Rightarrow d = {5 \\over {\\tan {{15}^o}}}$$\n\n\n$$ \\Rightarrow {{5\\left( {\\sqrt 3  + 1} \\right)} \\over {\\sqrt 3  - 1}} \\Rightarrow {{5\\left( {4 + 2\\sqrt 3 } \\right)} \\over 2}$$\n\n\n$$ = 5\\left( {2 + \\sqrt 3 } \\right)$$",
+    "keyConcept": "Application of Height And Distance",
+    "difficulty": "medium",
+    "exam": {
+      "year": 2019,
+      "session": "Session 2",
+      "date": "9th April 2019",
+      "shift": "Shift 2",
+      "formattedExam": "2019 • Session 2 (2019 9th April Evening Slot)"
+    }
+  },
+  {
+    "id": "pyq-fNVBNnJtWYO5d0c1AjsBn",
+    "chapterId": "height-and-distance",
+    "chapterTitle": "Height And Distance",
+    "subject": "mathematics",
+    "topicId": "height-and-distance",
+    "topicName": "Height And Distance",
+    "type": "mcq",
+    "question": "Two vertical poles of heights, 20 m and 80 m stand\na part on a horizontal plane. The height (in meters)\nof the point of intersection of the lines joining the\ntop of each pole to the foot of the other, from this\nhorizontal plane is :",
+    "options": [
+      "12",
+      "16",
+      "15",
+      "18"
+    ],
+    "correctOptionIndex": 1,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "<source media=\"(max-width: 320px)\" srcset=\"https://imagex.cdn.examgoal.net/7km5fk0y260u2/ffc8b7cb-6255-4e62-b36d-9467eca6c2a4/f427d1a0-dee8-11e9-acf6-6d09a288f7f2/file-7km5fk0y260u3-320w.jpg\"><img src=\"https://imagex.cdn.examgoal.net/7km5fk0y260u2/ffc8b7cb-6255-4e62-b36d-9467eca6c2a4/f427d1a0-dee8-11e9-acf6-6d09a288f7f2/file-7km5fk0y260u3-500w.jpg\" style=\"max-width: 100%;height: auto;display: block;margin: 0 auto;\" loading=\"lazy\" alt=\"JEE Main 2019 (Online) 8th April Evening Slot Mathematics - Height and Distance Question 27 English Explanation\"></picture>\n\n\nFrom triangle BCD,\n\n\ntan $$\\alpha $$ = $${{80} \\over x}$$\n\n\nand from triangle BFE,\n\n\ntan $$\\alpha $$ = $${{h} \\over y}$$\n\n\n$$ \\therefore $$ $${{80} \\over x}$$ = $${{h} \\over y}$$\n\n\n$$ \\Rightarrow $$ $$y = \\frac{hx}{80}$$ ........ (1)\n\n\nFrom triangle ABC,\n\n\ntan $$\\beta $$ = $${{20} \\over x}$$\n\n\nand from triangle EFC,\n\n\ntan $$\\beta $$ = $$\\frac{h}{x-y}$$\n\n\n$$ \\therefore $$ $${{20} \\over x}$$ = $$\\frac{h}{x-y}$$\n\n\n$$ \\Rightarrow $$ $$x-y = \\frac{hx}{20}$$ ........ (2)\n\n\nBy adding equation (1) and (2) we get,\n\n\nx = $$\\frac{hx}{80}$$ + $$\\frac{hx}{20}$$\n\n\n$$ \\Rightarrow $$ 1 = $$\\frac{h}{80}$$ + $$\\frac{h}{20}$$\n\n\n$$ \\Rightarrow $$ h = 16 m\n\n\n$$ \\therefore $$ Height of intersection point is 16 m",
+    "keyConcept": "Application of Height And Distance",
+    "difficulty": "easy",
+    "exam": {
+      "year": 2019,
+      "session": "Session 2",
+      "date": "8th April 2019",
+      "shift": "Shift 2",
+      "formattedExam": "2019 • Session 2 (2019 8th April Evening Slot)"
+    }
+  },
+  {
+    "id": "pyq-THaZ2h7gD42exiDAfzKuX",
+    "chapterId": "height-and-distance",
+    "chapterTitle": "Height And Distance",
+    "subject": "mathematics",
+    "topicId": "height-and-distance",
+    "topicName": "Height And Distance",
+    "type": "mcq",
+    "question": "If the angle of elevation of a cloud from a point P which is 25 m above a lake be 30<sup>o</sup> and the angle of depression of reflection of the cloud in the lake from P be 60<sup>o</sup>, then the height of the cloud (in meters) from\nthe surface of the lake is :",
+    "options": [
+      "45",
+      "42",
+      "50",
+      "60"
+    ],
+    "correctOptionIndex": 2,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "<img src=\"https://imagex.cdn.examgoal.net/F3MmAq1tgBwe4nfxE/Ar9dHvYNW5eARhnBeOABx8RDEZlyU/VzB2MOfll4eLPE7K01OFl3/image.png\" style=\"max-width: 100%;  height: auto;display: block;margin: 0 auto;\" loading=\"lazy\" alt=\"JEE Main 2019 (Online) 12th January Evening Slot Mathematics - Height and Distance Question 28 English Explanation\">\n\ntan 30<sup>o</sup>  = $$\\frac{x }{y} \\Rightarrow y = \\sqrt 3 x\\,\\,\\,\\,....(i)$$\n\n\ntan 60<sup>o</sup> = $${{25 + x + 25} \\over y}$$\n\n\n$$ \\Rightarrow \\,\\,\\sqrt 3 y = 50 + x$$\n\n\n$$ \\Rightarrow $$  $$3x = 50 + x$$\n\n\n$$ \\Rightarrow $$   x = 25 m\n\n\n$$ \\therefore $$   Height of cloud from surface \n\n\n= 25 + 25 = 50m",
+    "keyConcept": "Application of Height And Distance",
+    "difficulty": "medium",
+    "exam": {
+      "year": 2019,
+      "session": "Session 1",
+      "date": "12th January 2019",
+      "shift": "Shift 2",
+      "formattedExam": "2019 • Session 1 (2019 12th January Evening Slot)"
+    }
+  },
+  {
+    "id": "pyq-FrbvgcqsNWYOAzdb0T3rsa0w2w9jxb41ua0",
+    "chapterId": "height-and-distance",
+    "chapterTitle": "Height And Distance",
+    "subject": "mathematics",
+    "topicId": "height-and-distance",
+    "topicName": "Height And Distance",
+    "type": "mcq",
+    "question": "The angle of elevation of the top of a vertical tower standing on a horizontal plane is observed to be 45<sup>o</sup> from\na point A on the plane. Let B be the point 30 m vertically above the point A. If the angle of elevation of the\ntop of the tower from B be 30<sup>o</sup>, then the distance (in m) of the foot of the tower from the point A is :",
+    "options": [
+      "$$15\\left( {1 + \\sqrt 3 } \\right)$$",
+      "$$15\\left( {3 - \\sqrt 3 } \\right)$$",
+      "$$15\\left( {3 + \\sqrt 3 } \\right)$$",
+      "$$15\\left( {5 - \\sqrt 3 } \\right)$$"
+    ],
+    "correctOptionIndex": 2,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "<img src=\"https://imagex.cdn.examgoal.net/3rsa0w4kejxt0tsfb/87a2714c-4739-46dd-a408-ece4ff55e340/256fc370-a0bf-11e9-a4ff-cd603c22e5ad/file-3rsa0w4kejxt0tsfc.jpg\" style=\"max-width: 100%;  height: auto;display: block;margin: 0 auto;\" loading=\"lazy\" alt=\"JEE Main 2019 (Online) 12th April Evening Slot Mathematics - Height and Distance Question 24 English Explanation\">\n$$\\frac{x }{d} = \\tan {30^o} \\Rightarrow \\frac{x }{d} = {1 \\over {\\sqrt 3 }} \\Rightarrow d = \\sqrt 3 x$$\n\n\n\nand $${{x + 30} \\over d} = \\tan {45^o}$$ $$ \\Rightarrow $$ d = x + 30\n\n\n$$d = {d \\over {\\sqrt 3 }} + 30 \\Rightarrow \\left( {1 - {1 \\over {\\sqrt 3 }}} \\right)d = 30$$\n\n\n$$ \\Rightarrow d = \\frac{30\\sqrt 3 }{\\sqrt 3  - 1} \\Rightarrow d = {{30\\sqrt 3 (\\sqrt 3  + 1)} \\over 2} = 15\\sqrt 3 (\\sqrt 3  + 1)$$\n\n\n$$ \\Rightarrow $$ d = 15 ( 3 + $$\\sqrt 3 $$)",
+    "keyConcept": "Application of Height And Distance",
+    "difficulty": "medium",
+    "exam": {
+      "year": 2019,
+      "session": "Session 2",
+      "date": "12th April 2019",
+      "shift": "Shift 2",
+      "formattedExam": "2019 • Session 2 (2019 12th April Evening Slot)"
+    }
+  },
+  {
+    "id": "pyq-tkQWnPZ6nK5w9g4gfgFcZ",
+    "chapterId": "height-and-distance",
+    "chapterTitle": "Height And Distance",
+    "subject": "mathematics",
+    "topicId": "height-and-distance",
+    "topicName": "Height And Distance",
+    "type": "mcq",
+    "question": "Consider a triangular plot ABC with sides AB = 7m, BC = 5m and CA = 6m. A vertical lamp-post at the mid point D of AC subtends an angle 30<sup>o</sup> at B. The height (in m) of the lamp-post is -",
+    "options": [
+      "$$2\\sqrt {21} $$",
+      "$$\\frac{3 }{2}\\sqrt {21} $$",
+      "$$7\\sqrt {3} $$",
+      "$$\\frac{2 }{3}\\sqrt {21} $$"
+    ],
+    "correctOptionIndex": 3,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "<img src=\"https://imagex.cdn.examgoal.net/HOja6d0Pln7qn9ZfX/cAqmPZSGya7GyZdtK7vPayChMaW2L/i3AouafbLWVhVbMPrgRS7q/image.png\" style=\"max-width: 100%;  height: auto;display: block;margin: 0 auto;\" loading=\"lazy\" alt=\"JEE Main 2019 (Online) 10th January Morning Slot Mathematics - Height and Distance Question 29 English Explanation\">\n\nBD = hcot30<sup>o</sup> = h$$\\sqrt 3 $$\n\n\nSo, 7<sup>2</sup> + 5<sup>2</sup> = 2(h$$\\sqrt 3 $$)<sup>2</sup> + 3<sup>2</sup>)\n\n\n$$ \\Rightarrow $$  37 = 3h<sup>2</sup> + 9\n\n\n$$ \\Rightarrow $$  3h<sup>2</sup> = 28\n\n\n$$ \\Rightarrow $$  h = $$\\sqrt {{{28} \\over 3}}  = \\frac{2 }{3}\\sqrt {21} $$",
+    "keyConcept": "Application of Height And Distance",
+    "difficulty": "medium",
+    "exam": {
+      "year": 2019,
+      "session": "Session 1",
+      "date": "10th January 2019",
+      "shift": "Shift 1",
+      "formattedExam": "2019 • Session 1 (2019 10th January Morning Slot)"
+    }
+  },
+  {
+    "id": "pyq-TRgZU92si7ThZAHGJW3rsa0w2w9jwy1ds9o",
+    "chapterId": "height-and-distance",
+    "chapterTitle": "Height And Distance",
+    "subject": "mathematics",
+    "topicId": "height-and-distance",
+    "topicName": "Height And Distance",
+    "type": "mcq",
+    "question": "ABC is a triangular park with AB = AC = 100 metres. A vertical tower is situated at the mid-point of BC. If\nthe angles of elevation of the top of the tower at A and B are cot<sup>–1</sup>\n (3$$\\sqrt 2 $$ ) and cosec<sup>–1</sup>\n(2$$\\sqrt 2 $$ ) respectively,\nthen the height of the tower (in metres) is :",
+    "options": [
+      "$$\\frac{100}{3\\sqrt 3 }$$",
+      "25",
+      "20",
+      "10$$\\sqrt 5 $$"
+    ],
+    "correctOptionIndex": 2,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "<source media=\"(max-width: 320px)\" srcset=\"https://imagex.cdn.examgoal.net/jf76dm0jz7b8vwk/ac8e6046-f218-4431-a0cb-d81e8bb9389a/15060440-bc67-11e9-98a9-d9fba6ebbc7e/file-jf76dm0jz7b8vwl-320w.jpg\"><source media=\"(max-width: 500px)\" srcset=\"https://imagex.cdn.examgoal.net/jf76dm0jz7b8vwk/ac8e6046-f218-4431-a0cb-d81e8bb9389a/15060440-bc67-11e9-98a9-d9fba6ebbc7e/file-jf76dm0jz7b8vwl-500w.jpg\"><img src=\"https://imagex.cdn.examgoal.net/jf76dm0jz7b8vwk/ac8e6046-f218-4431-a0cb-d81e8bb9389a/15060440-bc67-11e9-98a9-d9fba6ebbc7e/file-jf76dm0jz7b8vwl-680w.jpg\" style=\"max-width: 100%;height: auto;display: block;margin: 0 auto;\" loading=\"lazy\" alt=\"JEE Main 2019 (Online) 10th April Morning Slot Mathematics - Height and Distance Question 25 English Explanation\"></picture>\n$$\\Delta $$APM\n\n\n$${h \\over {AM}} = {1 \\over {3\\sqrt 2 }}$$\n\n\n$$\\Delta $$BPM\n\n\n$${h \\over {BM}} = {1 \\over {\\sqrt 7 }}$$\n\n\n$$\\Delta $$ABM\n\n\nAM<sup>2</sup> + MB<sup>2</sup> = (100)<sup>2</sup>\n\n'\n$$ \\Rightarrow $$ 18h<sup>2</sup> + 7h<sup>2</sup> = 100 × 100\n\n\n$$ \\Rightarrow $$ h<sup>2</sup> = 4 × 100\n\n\n$$ \\Rightarrow $$ h = 20",
+    "keyConcept": "Application of Height And Distance",
+    "difficulty": "medium",
+    "exam": {
+      "year": 2019,
+      "session": "Session 2",
+      "date": "10th April 2019",
+      "shift": "Shift 1",
+      "formattedExam": "2019 • Session 2 (2019 10th April Morning Slot)"
+    }
+  },
+  {
+    "id": "pyq-u9KCmuptWLfgAMh2",
+    "chapterId": "height-and-distance",
+    "chapterTitle": "Height And Distance",
+    "subject": "mathematics",
+    "topicId": "height-and-distance",
+    "topicName": "Height And Distance",
+    "type": "mcq",
+    "question": "PQR is a triangular park with PQ = PR = 200 m. A T.V. tower stands at the mid-point of QR. If the angles\nof elevation of the top of the tower at P, Q and R are respectively 45$$^\\circ $$, 30$$^\\circ $$ and 30$$^\\circ $$, then the height of the tower (in m) is :",
+    "options": [
+      "$$50\\sqrt 2 $$",
+      "100",
+      "50",
+      "$$100\\sqrt 3 $$"
+    ],
+    "correctOptionIndex": 1,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "<img class=\"question-image\" src=\"https://imagex.cdn.examgoal.net/zKNEuwI3tZFdVoW3c/0JdgKSwlNp8Oq4T9irA1L3FhgYCnD/uoeYdZHzyYHRGIdsxVdwNL/image.png\" style=\"max-width:100%;height:auto;max-height:300px;margin: 0 auto\" loading=\"lazy\" alt=\"JEE Main 2018 (Offline) Mathematics - Height and Distance Question 35 English Explanation\"> \n\n\nLet height of tower $$TM = h$$ \n\n\nFrom triangle $$PMT,$$\n\n\n$$\\tan {45^o} = {h \\over {PM}}$$\n\n\n$$ \\Rightarrow \\,\\,\\,PM = h$$\n\n\nFrom triangle $$TRM,$$\n\n\n$$\\tan {30^o} = \\frac{TM}{RM}$$\n\n\n$$ \\Rightarrow \\,\\,\\,RM = \\sqrt3 h$$\n\n\nFrom triangle. $$PMR,$$\n\n\n$$P{M^2} + M{R^2} = {\\left( {200} \\right)^2}$$ \n\n\n$$ \\Rightarrow \\,\\,\\,h{}^2 + {\\left( {\\sqrt 3 h} \\right)^2} = {200^2}$$\n\n\n$$ \\Rightarrow \\,\\,\\,4{h^2} = {200^2}$$ \n\n\n$$ \\Rightarrow \\,\\,\\,{h^2} = {{{{200}^2}} \\over 4}$$ \n\n\n$$ \\Rightarrow \\,\\,\\,h = {{200} \\over 2} = 100\\,m$$\n\n\n$$\\therefore\\,\\,\\,$$ height of tower $$=100$$ $$m.$$",
+    "keyConcept": "Application of Height And Distance",
+    "difficulty": "medium",
+    "exam": {
+      "year": 2018,
+      "session": "Session 1",
+      "date": "2018 • Session 1",
+      "shift": "Shift 1",
+      "formattedExam": "2018 • Session 1 (2018 (Offline))"
+    }
+  },
+  {
+    "id": "pyq-szA1nx6Gyh7SRMBqUuAbX",
+    "chapterId": "height-and-distance",
+    "chapterTitle": "Height And Distance",
+    "subject": "mathematics",
+    "topicId": "height-and-distance",
+    "topicName": "Height And Distance",
+    "type": "mcq",
+    "question": "A man on the top of a vertical tower observes a car moving at a uniform speed towards the tower on a horizontal road. If it takes 18 min. for the angle of depression of the car to change from 30<sup>o</sup> to 45<sup>o</sup> ; then after this, the time taken (in min.) by the car to reach the foot of the tower, is :",
+    "options": [
+      "$$9\\left( {1 + \\sqrt 3 } \\right)$$",
+      "$$18\\left( {1 + \\sqrt 3 } \\right)$$",
+      "$$18\\left( {\\sqrt 3  - 1} \\right)$$",
+      "$$\\frac{9 }{2}\\left( {\\sqrt 3  - 1} \\right)$$"
+    ],
+    "correctOptionIndex": 0,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "<img src=\"https://imagex.cdn.examgoal.net/g8JUUA5xuur8YfORx/P7dN82K3WFerNTvykYvWBuErrKd58/ue9NRxOSQjEKBuTENBKOfA/image.png\" style=\"max-width: 100%;  height: auto;display: block;margin: 0 auto;\" loading=\"lazy\" alt=\"JEE Main 2018 (Online) 16th April Morning Slot Mathematics - Height and Distance Question 31 English Explanation\">\n\n\nAssume height of tower = AB = h\n\n\nFrom $$\\Delta $$ABD,\n\n\ntan45<sup>o</sup> = $$\\frac{AB}{AD}$$\n\n\n$$ \\Rightarrow $$$$\\,\\,\\,$$ $$\\frac{AB}{AD} = 1$$  [ as    tan45<sup>o</sup> = 1]\n\n\n$$ \\Rightarrow $$ $$\\,\\,\\,$$ AB = AD\n\n\n$$\\therefore\\,\\,\\,$$ AD = h\n\n\nFrom $$\\Delta $$BAC,\n\n\ntan30<sup>o</sup> = $$\\frac{AB}{AC}$$ \n\n\n$$ \\Rightarrow $$ $$\\,\\,\\,$$ $${h \\over {AC}} = {1 \\over {\\sqrt 3 }}$$\n\n\n$$ \\Rightarrow $$ $$\\,\\,\\,$$  AC = h $$\\sqrt 3 $$\n\n\nAs,    AC = AD + DC\n\n\n$$ \\Rightarrow $$$$\\,\\,\\,$$ DC = AC $$-$$ AD = $$\\sqrt 3 h$$ $$-$$ h\n\n\nGiven that, time taken to reach from point C to D = 18 min. \n\n\n$$\\therefore\\,\\,\\,$$ Car speed = $$\\frac{distance}{time}$$ = $$\\frac{CD}{18}$$ = $$\\frac{(\\sqrt 3  - 1)h}{18}$$\n\n\n$$\\therefore\\,\\,\\,$$ Time taken to move from D to A\n\n\n= $$\\frac{Distan ce\\,\\,of\\,\\,DA}{speed}$$\n\n\n= $${h \\over {{{\\left( {\\sqrt 3  - 1} \\right)h} \\over {18}}}}$$\n\n\n= $${{18} \\over {\\left( {\\sqrt 3  - 1} \\right)}}$$\n\n\n= $${{18\\left( {\\sqrt 3  + 1} \\right)} \\over {3 - 1}}$$\n\n\n= 9 $$\\left( {\\sqrt 3  + 1} \\right)$$ min.",
+    "keyConcept": "Application of Height And Distance",
+    "difficulty": "medium",
+    "exam": {
+      "year": 2018,
+      "session": "Session 2",
+      "date": "16th April 2018",
+      "shift": "Shift 1",
+      "formattedExam": "2018 • Session 2 (2018 16th April Morning Slot)"
+    }
+  },
+  {
+    "id": "pyq-ZnQ7c1CR8ZKBJ5XWE59SM",
+    "chapterId": "height-and-distance",
+    "chapterTitle": "Height And Distance",
+    "subject": "mathematics",
+    "topicId": "height-and-distance",
+    "topicName": "Height And Distance",
+    "type": "mcq",
+    "question": "An aeroplane flying at a constant speed, parallel to the horizontal ground, $$\\sqrt 3 $$ kmabove it, is obsered at an elevation of  $${60^o}$$ from a point on the ground. If, after five seconds, its elevation from the same point, is $${30^o}$$, then the speed (in km / hr) of the aeroplane, is :",
+    "options": [
+      "1500",
+      "1440",
+      "750",
+      "720"
+    ],
+    "correctOptionIndex": 1,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "For $$\\Delta $$OA, A, OA<sub>1</sub> = $${{\\sqrt 3 } \\over {\\tan {{60}^o}}}$$ = 1 km\n\n\n<img src=\"https://imagex.cdn.examgoal.net/sR872qGg41RSKZfyW/DeCwULT2v5mKngY9QCPoboi2X4QxY/ahu6sPtrztTcIDuIM1fO3S/image.png\" style=\"max-width: 100%;  height: auto;display: block;margin: 0 auto;\" loading=\"lazy\" alt=\"JEE Main 2018 (Online) 15th April Morning Slot Mathematics - Height and Distance Question 33 English Explanation\">\n\n\nFor $$\\Delta $$OB<sub>1</sub>, B, OB<sub>1</sub> = $${{\\sqrt 3 } \\over {\\tan {{30}^o}}}$$ = 3km\n\n\nAs, a distance of 3 $$-$$ 1 = 2 km is convered in 5 seconds.\n\n\nTherefore the speed of the plane is \n\n\n$${{2 \\times 3600} \\over 5}$$ = 1440 km/hr",
+    "keyConcept": "Application of Height And Distance",
+    "difficulty": "medium",
+    "exam": {
+      "year": 2018,
+      "session": "Session 2",
+      "date": "15th April 2018",
+      "shift": "Shift 1",
+      "formattedExam": "2018 • Session 2 (2018 15th April Morning Slot)"
+    }
+  },
+  {
+    "id": "pyq-QXs3r63kN8yLmLW88R12Y",
+    "chapterId": "height-and-distance",
+    "chapterTitle": "Height And Distance",
+    "subject": "mathematics",
+    "topicId": "height-and-distance",
+    "topicName": "Height And Distance",
+    "type": "mcq",
+    "question": "A tower T<sub>1</sub> of height 60 m is located exactly opposite to a tower T<sub>2</sub> of height 80 m on a straight road. Fromthe top of T<sub>1</sub>, if the angle of depression of the foot of T<sub>2</sub> is twice the angle of elevation of the top of T<sub>2</sub>, then the width (in m) of the road between the feetof the towers T<sub>1</sub> and T<sub>2</sub> is :",
+    "options": [
+      "$$10\\sqrt 2 $$",
+      "$$10\\sqrt 3 $$",
+      "$$20\\sqrt 3 $$",
+      "$$20\\sqrt 2 $$"
+    ],
+    "correctOptionIndex": 2,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "Let the distance between  T<sub>1</sub> and T<sub>2</sub> be x \n\n\n<img src=\"https://imagex.cdn.examgoal.net/GozeUOSpc4nucVf5Z/9PYikOK4N7Jvr37Lh8P1xxYvVIk7j/Inb6JInLFXmTbv8GHm2rKi/image.png\" style=\"max-width: 100%;  height: auto;display: block;margin: 0 auto;\" loading=\"lazy\" alt=\"JEE Main 2018 (Online) 15th April Evening Slot Mathematics - Height and Distance Question 32 English Explanation\">\n\n\nFrom the figure \n\n\nEA = 60 m (T<sub>1</sub>) and DB = 80 m (T<sub>2</sub>)\n\n\n$$\\angle DEC = \\theta $$ and $$\\angle BEC = 2\\theta $$\n\n\nNow in $$\\angle DEC$$,\n\n\n$$\\tan \\theta  = \\frac{DC}{AB} = {{20} \\over x}$$\n\n\nand in $$\\Delta BEC$$,\n\n\n$$\\tan 2\\theta  = \\frac{BC}{CE} = {{60} \\over x}$$\n\n\nWe know that\n\n\n$$\\tan 2\\theta  = {{2\\tan \\theta } \\over {1 - {{\\left( {\\tan \\theta } \\right)}^2}}}$$\n\n\n$$ \\Rightarrow $$  $${{60} \\over x} = {{2\\left( {{{20} \\over x}} \\right)} \\over {1 - {{\\left( {{{20} \\over x}} \\right)}^2}}}$$\n\n\n$$ \\Rightarrow $$  $${x^2} = 1200$$  $$ \\Rightarrow $$ $$x = 20\\sqrt 3 $$",
+    "keyConcept": "Application of Height And Distance",
+    "difficulty": "medium",
+    "exam": {
+      "year": 2018,
+      "session": "Session 2",
+      "date": "15th April 2018",
+      "shift": "Shift 2",
+      "formattedExam": "2018 • Session 2 (2018 15th April Evening Slot)"
+    }
+  },
+  {
+    "id": "pyq-DcXLZz7J4dXtDQAC",
+    "chapterId": "height-and-distance",
+    "chapterTitle": "Height And Distance",
+    "subject": "mathematics",
+    "topicId": "height-and-distance",
+    "topicName": "Height And Distance",
+    "type": "mcq",
+    "question": "Let a vertical tower AB have its end A on the level ground. Let C be the mid-point of AB and P be a point\non the ground such that AP = 2AB. If $$\\angle $$BPC = $$\\beta $$, then tan$$\\beta $$ is equal to:",
+    "options": [
+      "$$\\frac{1 }{4}$$",
+      "$$\\frac{2 }{9}$$",
+      "$$\\frac{4 }{9}$$",
+      "$$\\frac{6 }{7}$$"
+    ],
+    "correctOptionIndex": 1,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "<img class=\"question-image\" src=\"https://imagex.cdn.examgoal.net/OtH3JKcT14mDQz7AP/RXmbOblwyXfvsUFIbxPpzNsi2fDqB/QKqFqdRg5KjaWX6GWQl3Sg/image.png\" loading=\"lazy\" alt=\"JEE Main 2017 (Offline) Mathematics - Height and Distance Question 34 English Explanation\"> \n\n\nLet the height of tower $$AB = x$$ and $$LCPA =  \\propto $$\n\n\nFrom the diagram you can see,\n\n\n$$\\tan \\left( { \\propto  + \\beta } \\right) = {x \\over {2x}} = \\frac{1 }{2}$$\n\n\nwe know, \n\n\n$$\\tan \\left( { \\propto  + \\beta } \\right) = \\frac{\\tan  \\propto  + \\tan \\beta }{1 - \\tan  \\propto \\tan \\beta }$$\n\n\n$$\\therefore\\,\\,\\,$$ $$\\frac{\\tan  \\propto  + \\tan \\beta }{1 - \\tan  \\propto \\tan \\beta } = \\frac{1 }{2}....\\left( 1 \\right)$$\n\n\nFrom the diagram, \n\n\n$$\\tan \\widehat  \\propto  = \\frac{x/2}{2x} = \\frac{1 }{4}......\\left( 2 \\right)$$\n\n\nPutting value of $$\\tan  \\propto $$ in eq$$(1)$$,\n\n\n$${{\\frac{1 }{4} + \\tan \\beta } \\over {1 - \\frac{1 }{4}\\tan \\beta }} = \\frac{1 }{2}$$ \n\n\n$$ \\Rightarrow 1 - \\frac{1 }{4}\\tan \\beta $$ $$ = \\frac{1 }{2} + 2\\tan \\beta $$\n\n\n$$ \\Rightarrow {{9\\tan \\beta } \\over 4} = \\frac{1 }{2}$$ \n\n\n$$ \\Rightarrow \\tan \\beta  = \\frac{2 }{9}$$",
+    "keyConcept": "Application of Height And Distance",
+    "difficulty": "medium",
+    "exam": {
+      "year": 2017,
+      "session": "Session 1",
+      "date": "2017 • Session 1",
+      "shift": "Shift 1",
+      "formattedExam": "2017 • Session 1 (2017 (Offline))"
+    }
+  },
+  {
+    "id": "pyq-l87d3ma7",
+    "chapterId": "height-and-distance",
+    "chapterTitle": "Height And Distance",
+    "subject": "mathematics",
+    "topicId": "height-and-distance",
+    "topicName": "Height And Distance",
+    "type": "mcq",
+    "question": "A man is walking towards a vertical pillar in a straight path, at a uniform speed. At a certain point A on the path, he observes that the angle of elevation of the top of the pillar is 30<sup>o</sup>. After walking for 10 minutes from A in the same direction, at a point B, he observes that the angle of elevation of the top of the pillar is 60<sup>o</sup>. Then the time taken (in minutes) by him, from B to reach the pillar, is :",
+    "options": [
+      "6",
+      "10",
+      "20",
+      "5"
+    ],
+    "correctOptionIndex": 3,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "According to given information, we have the following figure\n\n\n<img src=\"https://app-content.cdn.examgoal.net/image/1l87czgsa/9146332a-d177-4510-8b69-14ebf4d88eae/9d5eea90-3753-11ed-9417-1312e45a73c7/file-1l87czgsb.png\" data-orsrc=\"https://app-content.cdn.examgoal.net/image/1l87czgsa/9146332a-d177-4510-8b69-14ebf4d88eae/9d5eea90-3753-11ed-9417-1312e45a73c7/file-1l87czgsb.png\" loading=\"lazy\" style=\"max-width: 100%; height: auto; display: block; margin: 0px auto; max-height: 40vh;\" alt=\"JEE Main 2016 (Offline) Mathematics - Height and Distance Question 3 English Explanation\">\n\nNow, from $\\triangle A C D$ and $\\triangle B C D$, we have\n\n\n$\\tan 30^{\\circ}=\\frac{h}{x+y}$\n\n\nand $\\tan 60^{\\circ}=\\frac{h}{y}$\n\n\n$\\Rightarrow h=\\frac{x+y}{\\sqrt{3}}\\quad...(i)$\n\n\nand $h=\\sqrt{3} y\\quad...(ii)$\n\n\nFrom Eqs. (i) and (ii),\n\n\n$\\frac{x+y}{\\sqrt{3}}=\\sqrt{3} y \\Rightarrow x+y=3 y$\n\n\n$\\Rightarrow x-2 y=0 \\Rightarrow y=\\frac{x}{2}$\n\n $\\because$ Speed is uniform.\n\n\n$\\therefore$ Distance $y$ will be cover in $5 \\mathrm{~min}$.\n\n\n$\\because$ Distance $x$ covered in $10 \\mathrm{~min}$.\n\n\n$\\therefore$ Distance $\\frac{x}{2}$ will be cover in $5 \\mathrm{~min}$.",
+    "keyConcept": "Application of Height And Distance",
+    "difficulty": "medium",
+    "exam": {
+      "year": 2016,
+      "session": "Session 1",
+      "date": "2016 • Session 1",
+      "shift": "Shift 1",
+      "formattedExam": "2016 • Session 1 (2016 (Offline))"
+    }
+  },
+  {
+    "id": "pyq-dkDTQQj1IIHo6pmfr63Q9",
+    "chapterId": "height-and-distance",
+    "chapterTitle": "Height And Distance",
+    "subject": "mathematics",
+    "topicId": "height-and-distance",
+    "topicName": "Height And Distance",
+    "type": "mcq",
+    "question": "The angle of elevation of the top of a vertical tower from a point A, due east of it is 45<sup>o</sup>. The angle of elevation of the top of the same tower from a point B, due south of A is 30<sup>o</sup>. If the distance between A and B is $$54\\sqrt 2 \\,m,$$ then the height of the tower (in metres), is :",
+    "options": [
+      "$$36\\sqrt 3 $$",
+      "54",
+      "$$54\\sqrt 3 $$",
+      "108"
+    ],
+    "correctOptionIndex": 1,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "<img src=\"https://imagex.cdn.examgoal.net/imtG3qf9YGhETVwFq/sM7MFmakcVeOgbcwqeraAXTyEXqan/ergqZAm1NSOyV2F87QgKju/image.png\" style=\"max-width: 100%;  height: auto;display: block;margin: 0 auto;\" loading=\"lazy\" alt=\"JEE Main 2016 (Online) 10th April Morning Slot Mathematics - Height and Distance Question 30 English Explanation\">\n\n\nLet the height of tower = h\n\n\nIn triangle PQA,\n\n\ntan45<sup>o</sup> = $${h \\over {QA}}$$\n\n\n$$ \\Rightarrow $$   h = QA\n\n\nIn triangle  PQB,\n\n\ntan30<sup>0</sup> = $${h \\over {BQ}}$$\n\n\n$$ \\Rightarrow $$   BQ = $$\\sqrt 3 $$h\n\n\nIn triangle BAQ\n\n\n$$\\angle $$ QAB = 90<sup>o</sup>.\n\n\n$$ \\therefore $$    QA<sup>2</sup> + AB<sup>2</sup> = QB<sup>2</sup>\n\n\n$$ \\Rightarrow $$   h<sup>2</sup> + (54$$\\sqrt 2 $$)<sup>2</sup> = ($$\\sqrt 3 $$h)<sup>2</sup>\n\n\n$$ \\Rightarrow $$   2h<sup>2</sup> = (54$$\\sqrt 2 $$)<sup>2</sup>\n\n\n$$ \\Rightarrow $$   $$\\sqrt 2 h$$ = 54$$\\sqrt 2 $$\n\n\n$$ \\Rightarrow $$   h = 54 m",
+    "keyConcept": "Application of Height And Distance",
+    "difficulty": "medium",
+    "exam": {
+      "year": 2016,
+      "session": "Session 2",
+      "date": "10th April 2016",
+      "shift": "Shift 1",
+      "formattedExam": "2016 • Session 2 (2016 10th April Morning Slot)"
+    }
+  }
+]

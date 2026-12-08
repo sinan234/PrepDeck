@@ -1,0 +1,117 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #0b0f19;
+  --foreground: #f8fafc;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Custom sleek scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #090d16;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+/* KaTeX custom overrides for pristine dark mode appearance */
+.katex {
+  font-size: 1.05em !important;
+}
+
+.katex-display {
+  margin: 0.75em 0 !important;
+}
+
+.dark .katex {
+  color: #e2e8f0;
+}
+
+.dark .katex-display .katex {
+  color: #38bdf8;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Dark-mode styling for HTML tables & diagrams inside JEE PYQs */
+.math-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.75rem 0;
+  font-size: 0.875rem;
+  background-color: rgba(15, 23, 42, 0.85);
+  border: 1px solid #334155;
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+.math-content th,
+.math-content td {
+  border: 1px solid #334155;
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+  color: #e2e8f0;
+  vertical-align: middle;
+}
+
+.math-content th {
+  background-color: rgba(30, 41, 59, 0.9);
+  font-weight: 700;
+  color: #38bdf8;
+}
+
+.math-content img {
+  background-color: #ffffff;
+  padding: 0.5rem;
+  border-radius: 0.75rem;
+  margin: 0.75rem auto;
+  border: 1px solid #334155;
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.math-content ol,
+.math-content ul {
+  padding-left: 1.25rem;
+  margin: 0.5rem 0;
+}
+
+.math-content ol {
+  list-style-type: decimal;
+}
+
+.math-content ul {
+  list-style-type: disc;
+}

@@ -1,0 +1,2414 @@
+{
+  "trigonometric-ratio-and-identites": {
+    "chapterSlug": "trigonometric-ratio-and-identites",
+    "subject": "mathematics",
+    "title": "Trigonometric Ratio And Identites",
+    "totalQuestions": 49,
+    "totalQuestions2020Plus": 49,
+    "years": [
+      2016,
+      2017,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Range Of Trigonometric Functions": 5,
+      "Multiple And Sub Multiple Angle Formula": 10,
+      "Transformation Formula": 6,
+      "Addition And Subtraction Formula": 7,
+      "Trigonometric Series": 3,
+      "Fundamental Identities": 7,
+      "Summation Series Problems": 2,
+      "Trigonometric Ratio Of Standard Angles": 7,
+      "Reduction Formula": 1,
+      "Basic Definition Of Trigonometric Function": 1
+    },
+    "jsonPath": "/data/pyqs/mathematics/trigonometric-ratio-and-identites.json"
+  },
+  "matrices-and-determinants": {
+    "chapterSlug": "matrices-and-determinants",
+    "subject": "mathematics",
+    "title": "Matrices And Determinants",
+    "totalQuestions": 309,
+    "totalQuestions2020Plus": 309,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Solutions Of System Of Linear Equations In Two Or Three Variables Using Determinants And Matrices": 110,
+      "Adjoint Of A Matrix": 17,
+      "Expansion Of Determinant": 44,
+      "Inverse Of A Matrix": 18,
+      "Transpose Of A Matrix": 11,
+      "Multiplication Of Matrices": 18,
+      "Operations On Matrices": 30,
+      "Symmetric And Skew Symmetric Matrices": 11,
+      "Properties Of Determinants": 39,
+      "Trace Of A Matrix": 10,
+      "Basic Of Matrix": 1
+    },
+    "jsonPath": "/data/pyqs/mathematics/matrices-and-determinants.json"
+  },
+  "probability": {
+    "chapterSlug": "probability",
+    "subject": "mathematics",
+    "title": "Probability",
+    "totalQuestions": 191,
+    "totalQuestions2020Plus": 191,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Conditional Probability And Multiplication Theorem": 34,
+      "Binomial Distribution": 29,
+      "Permutation And Combination Based Problem": 27,
+      "Classical Defininition Of Probability": 45,
+      "Venn Diagram And Set Theory": 10,
+      "Total Probability Theorem": 4,
+      "Bayes Theorem": 15,
+      "Probability Distribution Of A Random Variable": 27
+    },
+    "jsonPath": "/data/pyqs/mathematics/probability.json"
+  },
+  "logarithm": {
+    "chapterSlug": "logarithm",
+    "subject": "mathematics",
+    "title": "Logarithm",
+    "totalQuestions": 8,
+    "totalQuestions2020Plus": 8,
+    "years": [
+      2020,
+      2021,
+      2023,
+      2025
+    ],
+    "topics": {
+      "Logarithmic Equations": 7,
+      "Logarithm Inequalities": 1
+    },
+    "jsonPath": "/data/pyqs/mathematics/logarithm.json"
+  },
+  "differentiation": {
+    "chapterSlug": "differentiation",
+    "subject": "mathematics",
+    "title": "Differentiation",
+    "totalQuestions": 71,
+    "totalQuestions2020Plus": 71,
+    "years": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Differentiation Of Inverse Trigonometric Function": 11,
+      "Successive Differentiation": 18,
+      "Differentiation Of Implicit Function": 11,
+      "Differentiation Of A Function With Respect To Another Function": 3,
+      "Differentiation Of Composite Function": 6,
+      "Differentiation Of Logarithmic Function": 9,
+      "Differentiation Of Parametric Function": 3,
+      "Methods Of Differentiation": 10
+    },
+    "jsonPath": "/data/pyqs/mathematics/differentiation.json"
+  },
+  "differential-equations": {
+    "chapterSlug": "differential-equations",
+    "subject": "mathematics",
+    "title": "Differential Equations",
+    "totalQuestions": 206,
+    "totalQuestions2020Plus": 206,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Solution Of Differential Equations By Method Of Separation Variables And Homogeneous": 98,
+      "Linear Differential Equations": 91,
+      "Formation Of Differential Equations": 16,
+      "Order And Degree": 1
+    },
+    "jsonPath": "/data/pyqs/mathematics/differential-equations.json"
+  },
+  "straight-lines-and-pair-of-straight-lines": {
+    "chapterSlug": "straight-lines-and-pair-of-straight-lines",
+    "subject": "mathematics",
+    "title": "Straight Lines And Pair Of Straight Lines",
+    "totalQuestions": 133,
+    "totalQuestions2020Plus": 133,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Various Forms Of Straight Line": 30,
+      "Section Formula": 6,
+      "Angle Between Two Lines": 11,
+      "Locus": 11,
+      "Centers Of Triangle": 29,
+      "Distance Of A Point From A Line": 15,
+      "Area Of Triangle And Condition Of Collinearity": 15,
+      "Family Of Straight Line": 1,
+      "Position Of A Point With Respect To A Line": 5,
+      "Pair Of Straight Lines": 2,
+      "Angle Bisector": 4,
+      "Distance Formula": 3,
+      "Condition Of Concurrency": 1
+    },
+    "jsonPath": "/data/pyqs/mathematics/straight-lines-and-pair-of-straight-lines.json"
+  },
+  "vector-algebra": {
+    "chapterSlug": "vector-algebra",
+    "subject": "physics",
+    "title": "Vector Algebra",
+    "totalQuestions": 37,
+    "totalQuestions2020Plus": 37,
+    "years": [
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Dot Product And Cross Product": 12,
+      "Vector Arithmetic": 19,
+      "Vector Projections": 6
+    },
+    "jsonPath": "/data/pyqs/physics/vector-algebra.json"
+  },
+  "height-and-distance": {
+    "chapterSlug": "height-and-distance",
+    "subject": "mathematics",
+    "title": "Height And Distance",
+    "totalQuestions": 35,
+    "totalQuestions2020Plus": 35,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+    ],
+    "topics": {
+      "Height And Distance": 35
+    },
+    "jsonPath": "/data/pyqs/mathematics/height-and-distance.json"
+  },
+  "binomial-theorem": {
+    "chapterSlug": "binomial-theorem",
+    "subject": "mathematics",
+    "title": "Binomial Theorem",
+    "totalQuestions": 210,
+    "totalQuestions2020Plus": 210,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "General Term": 74,
+      "Problems Based On Binomial Co Efficient And Collection Of Binomial Co Efficient": 84,
+      "Divisibility Concept And Remainder Concept": 29,
+      "Integral And Fractional Part Of A Number": 3,
+      "Middle Term": 4,
+      "Multinomial Theorem": 8,
+      "Negative And Fractional Index": 1,
+      "Binomial Theorem For Any Index": 7
+    },
+    "jsonPath": "/data/pyqs/mathematics/binomial-theorem.json"
+  },
+  "indefinite-integrals": {
+    "chapterSlug": "indefinite-integrals",
+    "subject": "mathematics",
+    "title": "Indefinite Integrals",
+    "totalQuestions": 74,
+    "totalQuestions2020Plus": 74,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Integration By Substitution": 50,
+      "Standard Integral": 15,
+      "Integration By Parts": 7,
+      "Integration By Partial Fraction": 2
+    },
+    "jsonPath": "/data/pyqs/mathematics/indefinite-integrals.json"
+  },
+  "functions": {
+    "chapterSlug": "functions",
+    "subject": "mathematics",
+    "title": "Functions",
+    "totalQuestions": 138,
+    "totalQuestions2020Plus": 138,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Composite Functions": 31,
+      "Functional Equations": 37,
+      "Classification Of Functions": 30,
+      "Inverse Functions": 5,
+      "Domain": 17,
+      "Range": 15,
+      "Even And Odd Functions": 2,
+      "Periodic Functions": 1
+    },
+    "jsonPath": "/data/pyqs/mathematics/functions.json"
+  },
+  "parabola": {
+    "chapterSlug": "parabola",
+    "subject": "mathematics",
+    "title": "Parabola",
+    "totalQuestions": 126,
+    "totalQuestions2020Plus": 126,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Normal To Parabola": 15,
+      "Common Tangent": 20,
+      "Tangent To Parabola": 36,
+      "Chord Of Contact": 1,
+      "Chord Of Parabola": 18,
+      "Position Of Point And Chord Joining Of Two Points": 12,
+      "Question Based On Basic Definition And Parametric Representation": 16,
+      "Locus": 7,
+      "Pair Of Tangents": 1
+    },
+    "jsonPath": "/data/pyqs/mathematics/parabola.json"
+  },
+  "definite-integration": {
+    "chapterSlug": "definite-integration",
+    "subject": "mathematics",
+    "title": "Definite Integration",
+    "totalQuestions": 265,
+    "totalQuestions2020Plus": 265,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Definite Integral As A Limit Of Sum": 20,
+      "Newton Lebnitz Rule Of Differentiation": 35,
+      "Properties Of Definite Integration": 209,
+      "Limits Of Algebric Function": 1
+    },
+    "jsonPath": "/data/pyqs/mathematics/definite-integration.json"
+  },
+  "complex-numbers": {
+    "chapterSlug": "complex-numbers",
+    "subject": "mathematics",
+    "title": "Complex Numbers",
+    "totalQuestions": 163,
+    "totalQuestions2020Plus": 163,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Algebra Of Complex Numbers": 42,
+      "Applications Of Complex Numbers In Coordinate Geometry": 46,
+      "Cube Roots Of Unity": 4,
+      "Modulus Of Complex Numbers": 25,
+      "De Moivres Theorem": 14,
+      "Argument Of Complex Numbers": 12,
+      "Conjugate Of Complex Numbers": 13,
+      "Nth Roots Of Unity": 6,
+      "Square Root Of A Complex Number": 1
+    },
+    "jsonPath": "/data/pyqs/mathematics/complex-numbers.json"
+  },
+  "circle": {
+    "chapterSlug": "circle",
+    "subject": "mathematics",
+    "title": "Circle",
+    "totalQuestions": 144,
+    "totalQuestions2020Plus": 144,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Family Of Circle": 12,
+      "Chord With A Given Middle Point": 22,
+      "Tangent And Normal": 32,
+      "Position Of A Point With Respect To Circle": 10,
+      "Basic Theorems Of A Circle": 24,
+      "Intercepts Of A Circle": 14,
+      "Number Of Common Tangents And Position Of Two Circle": 16,
+      "Orthogonality Of Two Circles": 2,
+      "Pair Of Tangents": 2,
+      "Chord Of Contact": 5,
+      "Director Circle": 1,
+      "Radical Axis": 3,
+      "Parametric Form Of A Circle": 1
+    },
+    "jsonPath": "/data/pyqs/mathematics/circle.json"
+  },
+  "ellipse": {
+    "chapterSlug": "ellipse",
+    "subject": "mathematics",
+    "title": "Ellipse",
+    "totalQuestions": 91,
+    "totalQuestions2020Plus": 91,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Tangent To Ellipse": 22,
+      "Normal To Ellipse": 8,
+      "Question Based On Basic Definition And Parametric Representation": 38,
+      "Common Tangent": 4,
+      "Position Of Point And Chord Joining Of Two Points": 6,
+      "Chord Of Ellipse": 10,
+      "Locus": 3
+    },
+    "jsonPath": "/data/pyqs/mathematics/ellipse.json"
+  },
+  "sets-and-relations": {
+    "chapterSlug": "sets-and-relations",
+    "subject": "mathematics",
+    "title": "Sets And Relations",
+    "totalQuestions": 98,
+    "totalQuestions2020Plus": 98,
+    "years": [
+      2016,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Number Of Sets And Relations": 45,
+      "Symmetric Transitive And Reflexive Properties": 41,
+      "Venn Diagram": 12
+    },
+    "jsonPath": "/data/pyqs/mathematics/sets-and-relations.json"
+  },
+  "limits-continuity-and-differentiability": {
+    "chapterSlug": "limits-continuity-and-differentiability",
+    "subject": "mathematics",
+    "title": "Limits Continuity And Differentiability",
+    "totalQuestions": 226,
+    "totalQuestions2020Plus": 226,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Continuity": 55,
+      "Limits Of Trigonometric Functions": 51,
+      "Differentiability": 63,
+      "Limits Of Exponential Functions": 20,
+      "Limits Of Algebric Function": 34,
+      "Existance Of Limits": 2,
+      "Limits Of Logarithmic Functions": 1
+    },
+    "jsonPath": "/data/pyqs/mathematics/limits-continuity-and-differentiability.json"
+  },
+  "inverse-trigonometric-functions": {
+    "chapterSlug": "inverse-trigonometric-functions",
+    "subject": "mathematics",
+    "title": "Inverse Trigonometric Functions",
+    "totalQuestions": 80,
+    "totalQuestions2020Plus": 80,
+    "years": [
+      2017,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Properties Of Inverse Trigonometric Functions": 45,
+      "Principal Value Of Inverse Trigonometric Functions": 16,
+      "Sum Upto N Terms And Infinite Terms Of Inverse Series": 5,
+      "Domain And Range Of Inverse Trigonometric Functions": 14
+    },
+    "jsonPath": "/data/pyqs/mathematics/inverse-trigonometric-functions.json"
+  },
+  "trigonometric-functions-and-equations": {
+    "chapterSlug": "trigonometric-functions-and-equations",
+    "subject": "mathematics",
+    "title": "Trigonometric Functions And Equations",
+    "totalQuestions": 54,
+    "totalQuestions2020Plus": 54,
+    "years": [
+      2016,
+      2018,
+      2019,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Solving Trigonometric Equations": 52,
+      "General Solution And Principal Solution Of The Equation": 2
+    },
+    "jsonPath": "/data/pyqs/mathematics/trigonometric-functions-and-equations.json"
+  },
+  "permutations-and-combinations": {
+    "chapterSlug": "permutations-and-combinations",
+    "subject": "mathematics",
+    "title": "Permutations And Combinations",
+    "totalQuestions": 176,
+    "totalQuestions2020Plus": 176,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Conditional Permutations": 48,
+      "Factorial": 3,
+      "Number Of Combinations": 34,
+      "Number Of Permutations": 35,
+      "Circular Permutations": 3,
+      "Divisibility Of Numbers": 7,
+      "Conditional Combinations": 35,
+      "Application Of Permutations And Combination In Geometry": 8,
+      "Dearrangement": 1,
+      "Sum Of Numbers": 2
+    },
+    "jsonPath": "/data/pyqs/mathematics/permutations-and-combinations.json"
+  },
+  "quadratic-equation-and-inequalities": {
+    "chapterSlug": "quadratic-equation-and-inequalities",
+    "subject": "mathematics",
+    "title": "Quadratic Equation And Inequalities",
+    "totalQuestions": 152,
+    "totalQuestions2020Plus": 152,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Relation Between Roots And Coefficients": 65,
+      "Common Roots": 7,
+      "Range Of Quadratic Expression": 3,
+      "Nature Of Roots": 26,
+      "Modulus Function": 20,
+      "Inequalities": 6,
+      "Location Of Roots": 5,
+      "Greatest Integer And Fractional Part Functions": 6,
+      "Algebraic Equations Of Higher Degree": 14
+    },
+    "jsonPath": "/data/pyqs/mathematics/quadratic-equation-and-inequalities.json"
+  },
+  "hyperbola": {
+    "chapterSlug": "hyperbola",
+    "subject": "mathematics",
+    "title": "Hyperbola",
+    "totalQuestions": 81,
+    "totalQuestions2020Plus": 81,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Question Based On Basic Definition And Parametric Representation": 40,
+      "Tangent To Hyperbola": 15,
+      "Locus": 10,
+      "Normal To Hyperbola": 10,
+      "Common Tangent": 4,
+      "Position Of Point And Chord Joining Of Two Points": 2
+    },
+    "jsonPath": "/data/pyqs/mathematics/hyperbola.json"
+  },
+  "properties-of-triangle": {
+    "chapterSlug": "properties-of-triangle",
+    "subject": "mathematics",
+    "title": "Properties Of Triangle",
+    "totalQuestions": 28,
+    "totalQuestions2020Plus": 28,
+    "years": [
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Circumcenter Incenter And Orthocenter": 7,
+      "Cosine Rule": 6,
+      "Sine Rule": 4,
+      "Mediun And Angle Bisector": 2,
+      "Area Of Triangle": 8,
+      "Half Angle Formulae": 1
+    },
+    "jsonPath": "/data/pyqs/mathematics/properties-of-triangle.json"
+  },
+  "3d-geometry": {
+    "chapterSlug": "3d-geometry",
+    "subject": "mathematics",
+    "title": "3D Geometry",
+    "totalQuestions": 323,
+    "totalQuestions2020Plus": 323,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Lines And Plane": 113,
+      "Direction Cosines And Direction Ratios Of A Line": 14,
+      "Plane In Space": 76,
+      "Lines In Space": 120
+    },
+    "jsonPath": "/data/pyqs/mathematics/3d-geometry.json"
+  },
+  "statistics": {
+    "chapterSlug": "statistics",
+    "subject": "mathematics",
+    "title": "Statistics",
+    "totalQuestions": 116,
+    "totalQuestions2020Plus": 116,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Calculation Of Standard Deviation Variance And Mean Deviation Of Grouped And Ungrouped Data": 104,
+      "Calculation Of Mean Median And Mode Of Grouped And Ungrouped Data": 12
+    },
+    "jsonPath": "/data/pyqs/mathematics/statistics.json"
+  },
+  "sequences-and-series": {
+    "chapterSlug": "sequences-and-series",
+    "subject": "mathematics",
+    "title": "Sequences And Series",
+    "totalQuestions": 250,
+    "totalQuestions2020Plus": 250,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Geometric Progression": 50,
+      "Summation Of Series": 97,
+      "Am Gm And Hm": 17,
+      "Arithmetic Progression": 77,
+      "Harmonic Progression": 2,
+      "Arithmetico Geometric Progression": 7
+    },
+    "jsonPath": "/data/pyqs/mathematics/sequences-and-series.json"
+  },
+  "application-of-derivatives": {
+    "chapterSlug": "application-of-derivatives",
+    "subject": "mathematics",
+    "title": "Application Of Derivatives",
+    "totalQuestions": 185,
+    "totalQuestions2020Plus": 185,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Tangent And Normal": 44,
+      "Maxima And Minima": 83,
+      "Monotonicity": 38,
+      "Rate Of Change Of Quantity": 13,
+      "Mean Value Theorem": 7
+    },
+    "jsonPath": "/data/pyqs/mathematics/application-of-derivatives.json"
+  },
+  "area-under-the-curves": {
+    "chapterSlug": "area-under-the-curves",
+    "subject": "mathematics",
+    "title": "Area Under The Curves",
+    "totalQuestions": 136,
+    "totalQuestions2020Plus": 136,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Area Bounded Between The Curves": 128,
+      "Area Under Simple Curves In Standard Forms": 8
+    },
+    "jsonPath": "/data/pyqs/mathematics/area-under-the-curves.json"
+  },
+  "mathematical-reasoning": {
+    "chapterSlug": "mathematical-reasoning",
+    "subject": "mathematics",
+    "title": "Mathematical Reasoning",
+    "totalQuestions": 113,
+    "totalQuestions2020Plus": 113,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+    ],
+    "topics": {
+      "Logical Connectives": 92,
+      "Logical Statement": 21
+    },
+    "jsonPath": "/data/pyqs/mathematics/mathematical-reasoning.json"
+  },
+  "units-and-measurements": {
+    "chapterSlug": "units-and-measurements",
+    "subject": "physics",
+    "title": "Units And Measurements",
+    "totalQuestions": 184,
+    "totalQuestions2020Plus": 184,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Errors In Measurement": 49,
+      "Screw Gauge": 18,
+      "Dimensions Of Physical Quantities": 82,
+      "Unit Of Physical Quantities": 11,
+      "Vernier Calipers": 24
+    },
+    "jsonPath": "/data/pyqs/physics/units-and-measurements.json"
+  },
+  "geometrical-optics": {
+    "chapterSlug": "geometrical-optics",
+    "subject": "physics",
+    "title": "Geometrical Optics",
+    "totalQuestions": 211,
+    "totalQuestions2020Plus": 211,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Reflection Of Light": 35,
+      "Lenses": 79,
+      "Refraction Tir And Prism": 81,
+      "Optical Instruments": 16
+    },
+    "jsonPath": "/data/pyqs/physics/geometrical-optics.json"
+  },
+  "current-electricity": {
+    "chapterSlug": "current-electricity",
+    "subject": "physics",
+    "title": "Current Electricity",
+    "totalQuestions": 306,
+    "totalQuestions2020Plus": 306,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Galvanometer Voltmeter And Ammeter": 55,
+      "Electric Power And Heating Effect Of Current": 44,
+      "Kirchhoffs Circuit Laws": 38,
+      "Meter Bridge": 16,
+      "Resistance And Resistivity": 30,
+      "Potentiometer": 24,
+      "Combination Of Resistances": 42,
+      "Electric Current Current Density And Drift Velocity": 18,
+      "Color Coding Of Resistance": 4,
+      "Electric Cell Or Battery": 15,
+      "Wheatstone Bridge": 15,
+      "Ohms Law": 5
+    },
+    "jsonPath": "/data/pyqs/physics/current-electricity.json"
+  },
+  "center-of-mass": {
+    "chapterSlug": "center-of-mass",
+    "subject": "physics",
+    "title": "Center Of Mass",
+    "totalQuestions": 108,
+    "totalQuestions2020Plus": 108,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Center Of Mass Of Continuous Mass Distribution": 12,
+      "Collision": 48,
+      "Center Of Mass Of Discrete Particles": 10,
+      "Impulse Momentum Theorem": 31,
+      "Motion Of Center Of Mass": 3,
+      "Cavity Problems": 3,
+      "Spring Mass System": 1
+    },
+    "jsonPath": "/data/pyqs/physics/center-of-mass.json"
+  },
+  "properties-of-matter": {
+    "chapterSlug": "properties-of-matter",
+    "subject": "physics",
+    "title": "Properties Of Matter",
+    "totalQuestions": 254,
+    "totalQuestions2020Plus": 254,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Stress Strain Curve Thermal Stress And Elastic Pe": 12,
+      "Mechanical Properties Of Solids": 83,
+      "Fluid Flow Bernoullis Principle And Viscosity": 60,
+      "Surface Tension Excess Pressure And Capillarity": 54,
+      "Pressure Density Pascals Law And Archimedes Principle": 37,
+      "Newtons Law Of Cooling": 8
+    },
+    "jsonPath": "/data/pyqs/physics/properties-of-matter.json"
+  },
+  "circular-motion": {
+    "chapterSlug": "circular-motion",
+    "subject": "physics",
+    "title": "Circular Motion",
+    "totalQuestions": 64,
+    "totalQuestions2020Plus": 64,
+    "years": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Uniform Circular Motion": 55,
+      "Non Uniform Circular Motion": 9
+    },
+    "jsonPath": "/data/pyqs/physics/circular-motion.json"
+  },
+  "electronic-devices": {
+    "chapterSlug": "electronic-devices",
+    "subject": "physics",
+    "title": "Electronic Devices",
+    "totalQuestions": 191,
+    "totalQuestions2020Plus": 191,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Transistors": 35,
+      "Semiconductor And P N Junction Diode": 94,
+      "Digital Circuits": 62
+    },
+    "jsonPath": "/data/pyqs/physics/electronic-devices.json"
+  },
+  "simple-harmonic-motion": {
+    "chapterSlug": "simple-harmonic-motion",
+    "subject": "physics",
+    "title": "Simple Harmonic Motion",
+    "totalQuestions": 133,
+    "totalQuestions2020Plus": 133,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Simple Harmonic Motion": 78,
+      "Forced Damped Oscillations And Resonance": 7,
+      "Some Systems Of Executing Shm": 48
+    },
+    "jsonPath": "/data/pyqs/physics/simple-harmonic-motion.json"
+  },
+  "electromagnetic-waves": {
+    "chapterSlug": "electromagnetic-waves",
+    "subject": "physics",
+    "title": "Electromagnetic Waves",
+    "totalQuestions": 135,
+    "totalQuestions2020Plus": 135,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Em Spectrum": 16,
+      "Displacement Current And Properties Of Em Waves": 119
+    },
+    "jsonPath": "/data/pyqs/physics/electromagnetic-waves.json"
+  },
+  "work-power-and-energy": {
+    "chapterSlug": "work-power-and-energy",
+    "subject": "physics",
+    "title": "Work Power And Energy",
+    "totalQuestions": 117,
+    "totalQuestions2020Plus": 117,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Power": 20,
+      "Energy": 68,
+      "Work": 29
+    },
+    "jsonPath": "/data/pyqs/physics/work-power-and-energy.json"
+  },
+  "alternating-current": {
+    "chapterSlug": "alternating-current",
+    "subject": "physics",
+    "title": "Alternating Current",
+    "totalQuestions": 157,
+    "totalQuestions2020Plus": 157,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Growth And Decay Of Current": 20,
+      "Ac Circuits And Power In Ac Circuits": 118,
+      "Quality Factor": 5,
+      "Ac Generator And Transformer": 14
+    },
+    "jsonPath": "/data/pyqs/physics/alternating-current.json"
+  },
+  "communication-systems": {
+    "chapterSlug": "communication-systems",
+    "subject": "physics",
+    "title": "Communication Systems",
+    "totalQuestions": 97,
+    "totalQuestions2020Plus": 97,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+    ],
+    "topics": {
+      "Modulation And Demodulation": 57,
+      "Elements Of Communication System And Propagation Of Em Wave": 40
+    },
+    "jsonPath": "/data/pyqs/physics/communication-systems.json"
+  },
+  "atoms-and-nuclei": {
+    "chapterSlug": "atoms-and-nuclei",
+    "subject": "physics",
+    "title": "Atoms And Nuclei",
+    "totalQuestions": 229,
+    "totalQuestions2020Plus": 229,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Bohrs Model And Hydrogen Spectrum": 99,
+      "Nucleus And Radioactivity": 79,
+      "Nuclear Fission And Fusion And Binding Energy": 40,
+      "Alpha Particle Scattering And Rutherford Model Of Atom": 11
+    },
+    "jsonPath": "/data/pyqs/physics/atoms-and-nuclei.json"
+  },
+  "heat-and-thermodynamics": {
+    "chapterSlug": "heat-and-thermodynamics",
+    "subject": "physics",
+    "title": "Heat And Thermodynamics",
+    "totalQuestions": 393,
+    "totalQuestions2020Plus": 393,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Thermometry And Thermal Expansion": 29,
+      "Thermodynamics Process": 87,
+      "Kinetic Theory Of Gases And Gas Laws": 111,
+      "Heat Engine Second Law Of Thermodynamics And Carnot Engine": 40,
+      "Specific Heat Capacity Calorimetry And Change Of State": 35,
+      "Degree Of Freedom And Law Of Equipartition Of Energy": 48,
+      "Heat Transfer": 25,
+      "Zeroth And First Law Of Thermodynamics": 18
+    },
+    "jsonPath": "/data/pyqs/physics/heat-and-thermodynamics.json"
+  },
+  "electrostatics": {
+    "chapterSlug": "electrostatics",
+    "subject": "physics",
+    "title": "Electrostatics",
+    "totalQuestions": 218,
+    "totalQuestions2020Plus": 218,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Electric Flux And Gauss Law": 39,
+      "Electric Potential Energy And Electric Potential": 52,
+      "Electric Dipole": 30,
+      "Electric Charges And Coulombs Law": 36,
+      "Electric Field And Electric Field Intensity": 61
+    },
+    "jsonPath": "/data/pyqs/physics/electrostatics.json"
+  },
+  "motion-in-a-plane": {
+    "chapterSlug": "motion-in-a-plane",
+    "subject": "physics",
+    "title": "Motion In A Plane",
+    "totalQuestions": 76,
+    "totalQuestions2020Plus": 76,
+    "years": [
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Relative Motion In Two Dimension": 16,
+      "Projectile Motion": 52,
+      "River Boat Problems": 6,
+      "Rain Man Problems": 2
+    },
+    "jsonPath": "/data/pyqs/physics/motion-in-a-plane.json"
+  },
+  "motion-in-a-straight-line": {
+    "chapterSlug": "motion-in-a-straight-line",
+    "subject": "physics",
+    "title": "Motion In A Straight Line",
+    "totalQuestions": 99,
+    "totalQuestions2020Plus": 99,
+    "years": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Graph Based Problem": 21,
+      "Relative Motion In One Dimension": 9,
+      "Constant Acceleration Motion": 18,
+      "Variable Acceleration Motion": 11,
+      "Average Acceleration And Instantaneous Acceleration": 5,
+      "Motion Under Gravity": 20,
+      "Average Velocity And Instantaneous Velocity": 8,
+      "Average Speed And Instantaneous Speed": 7
+    },
+    "jsonPath": "/data/pyqs/physics/motion-in-a-straight-line.json"
+  },
+  "dual-nature-of-radiation": {
+    "chapterSlug": "dual-nature-of-radiation",
+    "subject": "physics",
+    "title": "Dual Nature Of Radiation",
+    "totalQuestions": 172,
+    "totalQuestions2020Plus": 172,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Photoelectric Effect": 75,
+      "Particle Nature Of Light The Photon": 23,
+      "Matter Waves Davisson And Germer Experiment": 70,
+      "Davisson And Germer Experiment": 4
+    },
+    "jsonPath": "/data/pyqs/physics/dual-nature-of-radiation.json"
+  },
+  "magnetic-properties-of-matter": {
+    "chapterSlug": "magnetic-properties-of-matter",
+    "subject": "physics",
+    "title": "Magnetic Properties Of Matter",
+    "totalQuestions": 60,
+    "totalQuestions2020Plus": 60,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Magnetic Properties Of Matter": 34,
+      "Earth Magnetism": 13,
+      "Bar Magnet Or Magnetic Dipole": 13
+    },
+    "jsonPath": "/data/pyqs/physics/magnetic-properties-of-matter.json"
+  },
+  "gravitation": {
+    "chapterSlug": "gravitation",
+    "subject": "physics",
+    "title": "Gravitation",
+    "totalQuestions": 177,
+    "totalQuestions2020Plus": 177,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Escape Speed And Motion Of Satellites": 52,
+      "Keplers Law And Universal Law Of Gravitation": 52,
+      "Acceleration Due To Gravity And Its Variation": 52,
+      "Gravitational Potential And Gravitational Potential Energy": 21
+    },
+    "jsonPath": "/data/pyqs/physics/gravitation.json"
+  },
+  "wave-optics": {
+    "chapterSlug": "wave-optics",
+    "subject": "physics",
+    "title": "Wave Optics",
+    "totalQuestions": 137,
+    "totalQuestions2020Plus": 137,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Diffraction And Doppler Effect Of Light": 26,
+      "Huygens Principle And Interference Of Light": 88,
+      "Polarisation": 23
+    },
+    "jsonPath": "/data/pyqs/physics/wave-optics.json"
+  },
+  "capacitor": {
+    "chapterSlug": "capacitor",
+    "subject": "physics",
+    "title": "Capacitor",
+    "totalQuestions": 142,
+    "totalQuestions2020Plus": 142,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Capacitor In Circuit": 26,
+      "Combination Of Capacitors": 25,
+      "Rc Circuit": 14,
+      "Capacitors With Dielectric": 40,
+      "Electric Energy Stored By Capacitor": 14,
+      "Parallel Plate Capacitor": 13,
+      "Capacitance": 10
+    },
+    "jsonPath": "/data/pyqs/physics/capacitor.json"
+  },
+  "waves": {
+    "chapterSlug": "waves",
+    "subject": "physics",
+    "title": "Waves",
+    "totalQuestions": 121,
+    "totalQuestions2020Plus": 121,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Superposition And Reflection Of Waves": 34,
+      "Doppler Effect": 30,
+      "Basic Of Waves And Progressive Waves": 57
+    },
+    "jsonPath": "/data/pyqs/physics/waves.json"
+  },
+  "magnetics": {
+    "chapterSlug": "magnetics",
+    "subject": "physics",
+    "title": "Magnetics",
+    "totalQuestions": 189,
+    "totalQuestions2020Plus": 189,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Biot Savarts Law And Magnetic Field Due To Current Carrying Wire": 62,
+      "Moving Coil Galvanometer": 6,
+      "Force And Torque On Current Carrying Conductor": 40,
+      "Motion Of Charged Particle Inside Magnetic Field": 48,
+      "Magnetic Moment": 20,
+      "Amperes Circuital Law": 9,
+      "Magnetic Field Of Moving Charge": 4
+    },
+    "jsonPath": "/data/pyqs/physics/magnetics.json"
+  },
+  "laws-of-motion": {
+    "chapterSlug": "laws-of-motion",
+    "subject": "physics",
+    "title": "Laws Of Motion",
+    "totalQuestions": 116,
+    "totalQuestions2020Plus": 116,
+    "years": [
+      2016,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Newtons Laws Of Motion": 36,
+      "Friction Force": 36,
+      "Spring Force": 2,
+      "Equilibrium Of A Particle": 16,
+      "Motion Of Connected Bodies": 17,
+      "Motion On An Inclined Plane": 9
+    },
+    "jsonPath": "/data/pyqs/physics/laws-of-motion.json"
+  },
+  "electromagnetic-induction": {
+    "chapterSlug": "electromagnetic-induction",
+    "subject": "physics",
+    "title": "Electromagnetic Induction",
+    "totalQuestions": 113,
+    "totalQuestions2020Plus": 113,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Motional Emf And Eddy Current": 37,
+      "Magnetic Flux Faradays And Lenzs Laws": 44,
+      "Inductance Self And Mutual": 32
+    },
+    "jsonPath": "/data/pyqs/physics/electromagnetic-induction.json"
+  },
+  "rotational-motion": {
+    "chapterSlug": "rotational-motion",
+    "subject": "physics",
+    "title": "Rotational Motion",
+    "totalQuestions": 209,
+    "totalQuestions2020Plus": 209,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Torque": 46,
+      "Angular Momentum": 40,
+      "Combined Translational And Rotational Motion": 48,
+      "Moment Of Inertia": 73,
+      "Rotational Motion About Fixed Axis Of Rigid Body": 1,
+      "Angular Momentum Conservation": 1
+    },
+    "jsonPath": "/data/pyqs/physics/rotational-motion.json"
+  },
+  "gaseous-state": {
+    "chapterSlug": "gaseous-state",
+    "subject": "chemistry",
+    "title": "Gaseous State",
+    "totalQuestions": 53,
+    "totalQuestions2020Plus": 53,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2025
+    ],
+    "topics": {
+      "Real Gas And Van Der Walls Equation": 13,
+      "Maxwells Distribution Of Speed": 3,
+      "Ideal Gas Equation": 20,
+      "Kinetic Theory Of Gases": 1,
+      "Daltons Law Of Partial Pressure": 6,
+      "Gas Laws": 8,
+      "Critical Phenomenon And Liquefaction": 2
+    },
+    "jsonPath": "/data/pyqs/chemistry/gaseous-state.json"
+  },
+  "hydrocarbons": {
+    "chapterSlug": "hydrocarbons",
+    "subject": "chemistry",
+    "title": "Hydrocarbons",
+    "totalQuestions": 133,
+    "totalQuestions2020Plus": 133,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Properties And Preparation Of Alkenes": 16,
+      "Reaction Of Alkenes": 54,
+      "Properties And Preparation Of Alkanes": 7,
+      "Reaction Of Alkanes": 17,
+      "Reaction Of Alkynes": 20,
+      "Properties And Preparation Of Alkynes": 7,
+      "Aromatic Hydrocarbons": 12
+    },
+    "jsonPath": "/data/pyqs/chemistry/hydrocarbons.json"
+  },
+  "coordination-compounds": {
+    "chapterSlug": "coordination-compounds",
+    "subject": "chemistry",
+    "title": "Coordination Compounds",
+    "totalQuestions": 282,
+    "totalQuestions2020Plus": 282,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Warners Theory And Valence Bond Theory": 65,
+      "Coordination Number": 32,
+      "Isomerism Of Coordination Compounds": 42,
+      "Crystal Field Theory Cft": 110,
+      "Application Of Coordination Compound And Organometallic Compounds": 26,
+      "Nomenclature Of Coordination Compounds": 6,
+      "Isomerisom Of Coordination Compounds": 1
+    },
+    "jsonPath": "/data/pyqs/chemistry/coordination-compounds.json"
+  },
+  "ionic-equilibrium": {
+    "chapterSlug": "ionic-equilibrium",
+    "subject": "chemistry",
+    "title": "Ionic Equilibrium",
+    "totalQuestions": 107,
+    "totalQuestions2020Plus": 107,
+    "years": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Ph Buffer And Indicators": 49,
+      "Salt Hydrolysis": 8,
+      "Ostwalds Dilution Law And Concept Of Acid And Base": 13,
+      "Solubility Product And Common Ion Effect": 37
+    },
+    "jsonPath": "/data/pyqs/chemistry/ionic-equilibrium.json"
+  },
+  "structure-of-atom": {
+    "chapterSlug": "structure-of-atom",
+    "subject": "chemistry",
+    "title": "Structure Of Atom",
+    "totalQuestions": 166,
+    "totalQuestions2020Plus": 166,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "De Broglie Hypothesis": 7,
+      "Quantum Numbers And Orbitals": 41,
+      "Electronic Configuration And Nodes": 17,
+      "Hydrogen Spectrum": 19,
+      "Bohrs Model For Hydrogen Atom": 25,
+      "Photoelectric Effect": 25,
+      "Quantum Mechanical Model Of Atom": 21,
+      "Heisenberg Uncertainty Principle": 6,
+      "Thomsons Model And Rutherfords Model": 5
+    },
+    "jsonPath": "/data/pyqs/chemistry/structure-of-atom.json"
+  },
+  "periodic-table-and-periodicity": {
+    "chapterSlug": "periodic-table-and-periodicity",
+    "subject": "chemistry",
+    "title": "Periodic Table And Periodicity",
+    "totalQuestions": 140,
+    "totalQuestions2020Plus": 140,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Periodic Table And Its Features": 37,
+      "Ionization Energy": 39,
+      "Nature Of Oxide": 15,
+      "Electron Gain Enthalpy": 17,
+      "Atomic And Ionic Radius": 22,
+      "Electronegativity": 8,
+      "Effective Nuclear Charge": 2
+    },
+    "jsonPath": "/data/pyqs/chemistry/periodic-table-and-periodicity.json"
+  },
+  "hydrogen": {
+    "chapterSlug": "hydrogen",
+    "subject": "chemistry",
+    "title": "Hydrogen",
+    "totalQuestions": 81,
+    "totalQuestions2020Plus": 81,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+    ],
+    "topics": {
+      "Water And Heavy Water": 11,
+      "Preparation And Properties Of Hydrogen": 25,
+      "Hydrogen Peroxide": 28,
+      "Hard And Soft Water": 12,
+      "Hydrides": 5
+    },
+    "jsonPath": "/data/pyqs/chemistry/hydrogen.json"
+  },
+  "solid-state": {
+    "chapterSlug": "solid-state",
+    "subject": "chemistry",
+    "title": "Solid State",
+    "totalQuestions": 55,
+    "totalQuestions2020Plus": 55,
+    "years": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+    ],
+    "topics": {
+      "Crystal Structure Of Solids": 31,
+      "Defects In Crystal": 7,
+      "Type Of Solids And Their Properties": 5,
+      "Close Packing In Crystals": 8,
+      "Interestitial Voids": 2,
+      "Structure Of Ionic Compounds": 2
+    },
+    "jsonPath": "/data/pyqs/chemistry/solid-state.json"
+  },
+  "haloalkanes-and-haloarenes": {
+    "chapterSlug": "haloalkanes-and-haloarenes",
+    "subject": "chemistry",
+    "title": "Haloalkanes And Haloarenes",
+    "totalQuestions": 153,
+    "totalQuestions2020Plus": 153,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Haloalkanes": 105,
+      "Haloarenes": 47,
+      "Some Important Polyhalogens Compounds": 1
+    },
+    "jsonPath": "/data/pyqs/chemistry/haloalkanes-and-haloarenes.json"
+  },
+  "chemical-kinetics-and-nuclear-chemistry": {
+    "chapterSlug": "chemical-kinetics-and-nuclear-chemistry",
+    "subject": "chemistry",
+    "title": "Chemical Kinetics And Nuclear Chemistry",
+    "totalQuestions": 160,
+    "totalQuestions2020Plus": 160,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Integrated Rate Law Equations": 59,
+      "Rate Laws And Rate Constant": 15,
+      "Arrhenius Equation": 43,
+      "Different Methods To Determine Order Of Reaction": 22,
+      "Rate Of Reaction": 14,
+      "Nuclear Chemistry": 7
+    },
+    "jsonPath": "/data/pyqs/chemistry/chemical-kinetics-and-nuclear-chemistry.json"
+  },
+  "surface-chemistry": {
+    "chapterSlug": "surface-chemistry",
+    "subject": "chemistry",
+    "title": "Surface Chemistry",
+    "totalQuestions": 105,
+    "totalQuestions2020Plus": 105,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "topics": {
+      "Adsorption": 38,
+      "Colloids": 62,
+      "Catalysis": 5
+    },
+    "jsonPath": "/data/pyqs/chemistry/surface-chemistry.json"
+  },
+  "alcohols-phenols-and-ethers": {
+    "chapterSlug": "alcohols-phenols-and-ethers",
+    "subject": "chemistry",
+    "title": "Alcohols Phenols And Ethers",
+    "totalQuestions": 150,
+    "totalQuestions2020Plus": 150,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Properties Preparation And Uses Of Alcohols": 58,
+      "Properties Preparation And Uses Of Phenols": 70,
+      "Properties Preparation And Uses Of Ethers": 22
+    },
+    "jsonPath": "/data/pyqs/chemistry/alcohols-phenols-and-ethers.json"
+  },
+  "practical-organic-chemistry": {
+    "chapterSlug": "practical-organic-chemistry",
+    "subject": "chemistry",
+    "title": "Practical Organic Chemistry",
+    "totalQuestions": 87,
+    "totalQuestions2020Plus": 87,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Detection Of Extra Elements And Functional Groups": 34,
+      "Qualitative Salt Analysis": 3,
+      "Chemistry Involved In Titrimetric Experiments": 12,
+      "Chemistry Involved In The Preparation Of Organic And Inorganic Compounds": 29,
+      "Experiments Involving Physical Chemistry": 9
+    },
+    "jsonPath": "/data/pyqs/chemistry/practical-organic-chemistry.json"
+  },
+  "redox-reactions": {
+    "chapterSlug": "redox-reactions",
+    "subject": "chemistry",
+    "title": "Redox Reactions",
+    "totalQuestions": 62,
+    "totalQuestions2020Plus": 62,
+    "years": [
+      2016,
+      2017,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Equivalence": 10,
+      "Oxidation And Reduction Reactions": 9,
+      "Redox Titration": 13,
+      "Oxidation Number": 15,
+      "Types Of Redox Reactions": 9,
+      "Balancing Of Redox Reactions": 6
+    },
+    "jsonPath": "/data/pyqs/chemistry/redox-reactions.json"
+  },
+  "p-block-elements": {
+    "chapterSlug": "p-block-elements",
+    "subject": "chemistry",
+    "title": "P Block Elements",
+    "totalQuestions": 220,
+    "totalQuestions2020Plus": 220,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Group 15 Elements Nitrogen Family": 67,
+      "Group 16 Elements Oxygen Family": 45,
+      "Group 14 Elements Carbon Family": 30,
+      "Group 17 Elements Halogen Family": 26,
+      "Group 18 Elements Inert Or Noble Gases": 9,
+      "Group 13 Elements Boron Family": 43
+    },
+    "jsonPath": "/data/pyqs/chemistry/p-block-elements.json"
+  },
+  "chemistry-in-everyday-life": {
+    "chapterSlug": "chemistry-in-everyday-life",
+    "subject": "chemistry",
+    "title": "Chemistry In Everyday Life",
+    "totalQuestions": 74,
+    "totalQuestions2020Plus": 74,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "topics": {
+      "Cleansing Agents": 13,
+      "Chemicals In Foods": 10,
+      "Chemicals In Medicines": 51
+    },
+    "jsonPath": "/data/pyqs/chemistry/chemistry-in-everyday-life.json"
+  },
+  "s-block-elements": {
+    "chapterSlug": "s-block-elements",
+    "subject": "chemistry",
+    "title": "S Block Elements",
+    "totalQuestions": 111,
+    "totalQuestions2020Plus": 111,
+    "years": [
+      2016,
+      2017,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "topics": {
+      "Physiochemical Trends In Alkali Metals": 28,
+      "Physiochemical Trends In Alkaline Earth Metals": 34,
+      "Compounds Of Alkaline Earth Metals": 29,
+      "Compounds Of Alkali Metals": 20
+    },
+    "jsonPath": "/data/pyqs/chemistry/s-block-elements.json"
+  },
+  "basics-of-organic-chemistry": {
+    "chapterSlug": "basics-of-organic-chemistry",
+    "subject": "chemistry",
+    "title": "Basics Of Organic Chemistry",
+    "totalQuestions": 227,
+    "totalQuestions2020Plus": 227,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Purification Of Organic Compounds": 41,
+      "Iupac Nomenclature": 34,
+      "Isomerism": 49,
+      "Aromaticity": 22,
+      "Electron Displacement Effect": 31,
+      "Acid And Base Strength": 30,
+      "Stability Of Intermediate": 20
+    },
+    "jsonPath": "/data/pyqs/chemistry/basics-of-organic-chemistry.json"
+  },
+  "thermodynamics": {
+    "chapterSlug": "thermodynamics",
+    "subject": "chemistry",
+    "title": "Thermodynamics",
+    "totalQuestions": 180,
+    "totalQuestions2020Plus": 180,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "First Law Of Thermodynamics": 42,
+      "Entropy Free Energy Change And Spontaneity": 46,
+      "Reactions Related To Enthalpies And Hesss Law": 67,
+      "Fundamentals Of Thermodynamics": 19,
+      "Second Law Of Thermodynamics": 6
+    },
+    "jsonPath": "/data/pyqs/chemistry/thermodynamics.json"
+  },
+  "salt-analysis": {
+    "chapterSlug": "salt-analysis",
+    "subject": "chemistry",
+    "title": "Salt Analysis",
+    "totalQuestions": 33,
+    "totalQuestions2020Plus": 33,
+    "years": [
+      2017,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Systematic Analysis Of Cations": 16,
+      "Chemical Principles": 5,
+      "Systematic Analysis Of Anions": 6,
+      "Flame And Charcoal Tests": 3,
+      "Preliminary Tests": 2,
+      "Introduction To Qualitative Analysis": 1
+    },
+    "jsonPath": "/data/pyqs/chemistry/salt-analysis.json"
+  },
+  "aldehydes-ketones-and-carboxylic-acids": {
+    "chapterSlug": "aldehydes-ketones-and-carboxylic-acids",
+    "subject": "chemistry",
+    "title": "Aldehydes Ketones And Carboxylic Acids",
+    "totalQuestions": 223,
+    "totalQuestions2020Plus": 223,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Reactions Involving Aldehydes": 13,
+      "Method Of Preparation For Aldehydes": 10,
+      "Chemical Reactions For Aldehydes And Ketones": 96,
+      "Preparation Methods For Both Aldehydes And Ketones": 22,
+      "Preparation Properties And Uses Of Carboxylic Acids": 60,
+      "Tests For Aldehyde And Ketones": 22
+    },
+    "jsonPath": "/data/pyqs/chemistry/aldehydes-ketones-and-carboxylic-acids.json"
+  },
+  "some-basic-concepts-of-chemistry": {
+    "chapterSlug": "some-basic-concepts-of-chemistry",
+    "subject": "chemistry",
+    "title": "Some Basic Concepts Of Chemistry",
+    "totalQuestions": 207,
+    "totalQuestions2020Plus": 207,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Mole Concept": 65,
+      "Concentration Terms": 76,
+      "Laws Of Chemical Combination": 12,
+      "Quantitative Measures In Chemical Equations": 50,
+      "Significant Figures": 4
+    },
+    "jsonPath": "/data/pyqs/chemistry/some-basic-concepts-of-chemistry.json"
+  },
+  "isolation-of-elements": {
+    "chapterSlug": "isolation-of-elements",
+    "subject": "chemistry",
+    "title": "Isolation Of Elements",
+    "totalQuestions": 105,
+    "totalQuestions2020Plus": 105,
+    "years": [
+      2016,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2025
+    ],
+    "topics": {
+      "Concentration Of Ore": 16,
+      "Extractions Of Metals": 34,
+      "Minerals And Ores": 23,
+      "Refining Or Purification Of Metal": 19,
+      "Ellingham Diagram": 13
+    },
+    "jsonPath": "/data/pyqs/chemistry/isolation-of-elements.json"
+  },
+  "solutions": {
+    "chapterSlug": "solutions",
+    "subject": "chemistry",
+    "title": "Solutions",
+    "totalQuestions": 145,
+    "totalQuestions2020Plus": 145,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Relative Lowering Of Vapour Pressure And Roults Law": 32,
+      "Abnormal Colligative Property And Vant Hoff Factor": 44,
+      "Henrys Law": 12,
+      "Osmotic Pressure": 17,
+      "Elevation In Boiling Point": 16,
+      "Depression In Freezing Point": 24
+    },
+    "jsonPath": "/data/pyqs/chemistry/solutions.json"
+  },
+  "chemical-equilibrium": {
+    "chapterSlug": "chemical-equilibrium",
+    "subject": "chemistry",
+    "title": "Chemical Equilibrium",
+    "totalQuestions": 89,
+    "totalQuestions2020Plus": 89,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Chemical Equilibrium Law Of Mass Action And Equilibrium Constant": 76,
+      "Le Chateliers Principle And Factors Affecting Chemical Equilibrium": 13
+    },
+    "jsonPath": "/data/pyqs/chemistry/chemical-equilibrium.json"
+  },
+  "environmental-chemistry": {
+    "chapterSlug": "environmental-chemistry",
+    "subject": "chemistry",
+    "title": "Environmental Chemistry",
+    "totalQuestions": 94,
+    "totalQuestions2020Plus": 94,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+    ],
+    "topics": {
+      "Water Pollution": 28,
+      "Environmental Pollution": 23,
+      "Air Pollution": 42,
+      "Soil Pollution": 1
+    },
+    "jsonPath": "/data/pyqs/chemistry/environmental-chemistry.json"
+  },
+  "compounds-containing-nitrogen": {
+    "chapterSlug": "compounds-containing-nitrogen",
+    "subject": "chemistry",
+    "title": "Compounds Containing Nitrogen",
+    "totalQuestions": 212,
+    "totalQuestions2020Plus": 212,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Aliphatic Amines": 60,
+      "Diazonium Salts And Other Nitrogen Containing Compounds": 83,
+      "Aromatic Amines": 69
+    },
+    "jsonPath": "/data/pyqs/chemistry/compounds-containing-nitrogen.json"
+  },
+  "electrochemistry": {
+    "chapterSlug": "electrochemistry",
+    "subject": "chemistry",
+    "title": "Electrochemistry",
+    "totalQuestions": 167,
+    "totalQuestions2020Plus": 167,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Electrochemical Series Cell And Their Emf": 88,
+      "Batteries Fuel Cells And Corrosion": 13,
+      "Conductance And Electrolysis": 66
+    },
+    "jsonPath": "/data/pyqs/chemistry/electrochemistry.json"
+  },
+  "polymers": {
+    "chapterSlug": "polymers",
+    "subject": "chemistry",
+    "title": "Polymers",
+    "totalQuestions": 69,
+    "totalQuestions2020Plus": 69,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+    ],
+    "topics": {
+      "Uses Of Polymers": 7,
+      "Classification Preparations And Properties Of Polymers": 62
+    },
+    "jsonPath": "/data/pyqs/chemistry/polymers.json"
+  },
+  "d-and-f-block-elements": {
+    "chapterSlug": "d-and-f-block-elements",
+    "subject": "chemistry",
+    "title": "D And F Block Elements",
+    "totalQuestions": 185,
+    "totalQuestions2020Plus": 185,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Properties Of Transition Elements": 84,
+      "Inner Transition Elements Lanthanoids And Actinoids": 40,
+      "Important Compounds Of Transition Elements": 61
+    },
+    "jsonPath": "/data/pyqs/chemistry/d-and-f-block-elements.json"
+  },
+  "chemical-bonding-and-molecular-structure": {
+    "chapterSlug": "chemical-bonding-and-molecular-structure",
+    "subject": "chemistry",
+    "title": "Chemical Bonding And Molecular Structure",
+    "totalQuestions": 209,
+    "totalQuestions2020Plus": 209,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Bond Parameters": 12,
+      "Hybridization And Vsepr Theory": 92,
+      "Molecular Orbital Theory": 51,
+      "Covalent And Co Ordinate Bond": 6,
+      "Hydrogen Bonding": 13,
+      "Valence Bond Theory": 2,
+      "Lewis Theory": 7,
+      "Ionic Bond": 5,
+      "Van Der Walls Forces": 1,
+      "Dipole Moment": 16,
+      "Hydrolysis": 2,
+      "Resonance": 2
+    },
+    "jsonPath": "/data/pyqs/chemistry/chemical-bonding-and-molecular-structure.json"
+  },
+  "biomolecules": {
+    "chapterSlug": "biomolecules",
+    "subject": "chemistry",
+    "title": "Biomolecules",
+    "totalQuestions": 161,
+    "totalQuestions2020Plus": 161,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "topics": {
+      "Proteins And Enzymes": 60,
+      "Carbohydrates": 67,
+      "Vitamins And Nucleic Acids": 34
+    },
+    "jsonPath": "/data/pyqs/chemistry/biomolecules.json"
+  }
+}

@@ -1,0 +1,987 @@
+[
+  {
+    "id": "pyq-m9dv121g",
+    "chapterId": "salt-analysis",
+    "chapterTitle": "Salt Analysis",
+    "subject": "chemistry",
+    "topicId": "preliminary-tests",
+    "topicName": "Preliminary Tests",
+    "type": "mcq",
+    "question": "Match the <b>LIST-I</b> with <b>LIST-II</b>\n<table><thead><tr><th>LIST-I (Reagent)</th><th>LIST-II (Functional Group detected)</th></tr></thead><tbody><tr><td>A. Sodium bicarbonate solution</td><td>I. double bond/unsaturation</td></tr><tr><td>B. Neutral ferric chloride</td><td>II. carboxylic acid</td></tr><tr><td>C. ceric ammonium nitrate</td><td>III. phenolic - OH</td></tr><tr><td>D. alkaline KMnO<sub>4</sub></td><td>IV. alcoholic - OH</td></tr></tbody></table>Choose the <i>correct</i> answer from the options given below:",
+    "options": [
+      "A-II, B-III, C-I, D-IV",
+      "A-II, B-IV, C-III, D-I",
+      "A-III, B-II, C-IV, D-I",
+      "A-II, B-III, C-IV, D-I"
+    ],
+    "correctOptionIndex": 3,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "(1) Carboxylic acid gives efferve scence with sodium bicarbonate solution\n\n(2) Phenolic-OH gives voilet coloured complex with Neutral $\\mathrm{FeCl}_3$.\n\n(3) Alcoholic-OH gives Red colour with cerric ammonium Nitrate.\n\n(4) When alkaline $\\mathrm{KMnO}_4$ reacts with an unsaturated compound (Alkene or alkyne) the purple colour of $\\mathrm{KMnO}_4$ solution disappears, indicating positive test for unsaturation.",
+    "keyConcept": "Application of Preliminary Tests",
+    "difficulty": "easy",
+    "exam": {
+      "year": 2025,
+      "session": "Session 2",
+      "date": "8th April 2025",
+      "shift": "Shift 2",
+      "formattedExam": "2025 • Session 2 (2025 8th April Evening Shift)"
+    }
+  },
+  {
+    "id": "pyq-m9e5j9lj",
+    "chapterId": "salt-analysis",
+    "chapterTitle": "Salt Analysis",
+    "subject": "chemistry",
+    "topicId": "systematic-analysis-of-anions",
+    "topicName": "Systematic Analysis Of Anions",
+    "type": "mcq",
+    "question": "Which of the following compounds is least likely to give effervescence of $\\mathrm{CO}_2$ in presence of aq. $\\mathrm{NaHCO}_3 ?$",
+    "options": [
+      "<img src=\"https://app-content.cdn.examgoal.net/image/jaoe38c1m9i6ygu9/2c5b75dd-e34a-4b45-9d38-d252802e2770/aafe2310-19cc-11f0-bbde-6f03a154ea38/file-jaoe38c1m9i6ygua.png\" data-orsrc=\"https://app-content.cdn.examgoal.net/image/jaoe38c1m9i6ygu9/2c5b75dd-e34a-4b45-9d38-d252802e2770/aafe2310-19cc-11f0-bbde-6f03a154ea38/file-jaoe38c1m9i6ygua.png\" loading=\"lazy\" style=\"max-width: 100%;height: auto;display: block;margin: 0 auto;max-height: 40vh;vertical-align: baseline\" alt=\"JEE Main 2025 (Online) 7th April Morning Shift Chemistry - Salt Analysis Question 4 English Option 1\">",
+      "<img src=\"https://app-content.cdn.examgoal.net/image/jaoe38c1m9i6zcwa/502eceeb-afb5-4c1d-b704-76e8d595b9ef/c3c166a0-19cc-11f0-bbde-6f03a154ea38/file-jaoe38c1m9i6zcwb.png\" data-orsrc=\"https://app-content.cdn.examgoal.net/image/jaoe38c1m9i6zcwa/502eceeb-afb5-4c1d-b704-76e8d595b9ef/c3c166a0-19cc-11f0-bbde-6f03a154ea38/file-jaoe38c1m9i6zcwb.png\" loading=\"lazy\" style=\"max-width: 100%;height: auto;display: block;margin: 0 auto;max-height: 40vh;vertical-align: baseline\" alt=\"JEE Main 2025 (Online) 7th April Morning Shift Chemistry - Salt Analysis Question 4 English Option 2\">",
+      "<img src=\"https://app-content.cdn.examgoal.net/image/jaoe38c1m9i703l9/a85b7b25-ccf4-439b-bb13-015174157754/d8602dd0-19cc-11f0-bbde-6f03a154ea38/file-jaoe38c1m9i703la.png\" data-orsrc=\"https://app-content.cdn.examgoal.net/image/jaoe38c1m9i703l9/a85b7b25-ccf4-439b-bb13-015174157754/d8602dd0-19cc-11f0-bbde-6f03a154ea38/file-jaoe38c1m9i703la.png\" loading=\"lazy\" style=\"max-width: 100%;height: auto;display: block;margin: 0 auto;max-height: 40vh;vertical-align: baseline\" alt=\"JEE Main 2025 (Online) 7th April Morning Shift Chemistry - Salt Analysis Question 4 English Option 3\">",
+      "<img src=\"https://app-content.cdn.examgoal.net/image/jaoe38c1m9i70z57/1fb10d35-e99a-4b1d-be43-371e7882ddc0/f0c01bb0-19cc-11f0-bbde-6f03a154ea38/file-jaoe38c1m9i70z58.png\" data-orsrc=\"https://app-content.cdn.examgoal.net/image/jaoe38c1m9i70z57/1fb10d35-e99a-4b1d-be43-371e7882ddc0/f0c01bb0-19cc-11f0-bbde-6f03a154ea38/file-jaoe38c1m9i70z58.png\" loading=\"lazy\" style=\"max-width: 100%;height: auto;display: block;margin: 0 auto;max-height: 40vh;vertical-align: baseline\" alt=\"JEE Main 2025 (Online) 7th April Morning Shift Chemistry - Salt Analysis Question 4 English Option 4\">"
+    ],
+    "correctOptionIndex": 3,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "Concept - Those compounds which are more acidic than $\\mathrm{H}_2 \\mathrm{CO}_3$ can gives effervescence of $\\mathrm{CO}_2$ with aq. $\\mathrm{NaHCO}_3$.\n\nRelease $\\mathrm{CO}_2 \\uparrow$ gas with aq. NaHCO3\n\n$$\\Rightarrow[\\text { A.S. }]_{\\text {Comp. }}>[\\text { A.S. }]_{\\mathrm{H}_2 \\mathrm{CO}_3}$$\n\n$\\rightarrow$ Option 1, 2 and 3 gives effervescence of $\\mathrm{CO}_2$ gas with $\\mathrm{NaHCO}_3$\n\n$\\rightarrow$ Option (4) Not gives $\\mathrm{CO}_2$ gas with $\\mathrm{NaHCO}_3$.",
+    "keyConcept": "Application of Systematic Analysis Of Anions",
+    "difficulty": "hard",
+    "exam": {
+      "year": 2025,
+      "session": "Session 2",
+      "date": "7th April 2025",
+      "shift": "Shift 1",
+      "formattedExam": "2025 • Session 2 (2025 7th April Morning Shift)"
+    }
+  },
+  {
+    "id": "pyq-m9e5ja52",
+    "chapterId": "salt-analysis",
+    "chapterTitle": "Salt Analysis",
+    "subject": "chemistry",
+    "topicId": "chemical-principles",
+    "topicName": "Chemical Principles",
+    "type": "mcq",
+    "question": "Given below are two statements :\n\n<b>Statement I :</b> Mohr's salt is composed of only three types of ions-ferrous, ammonium and sulfate.\n\n<b>Statement II :</b> If the molar conductance at infinite dilution for ferrous, ammonium and sulfate ions are $x_1, x_2$ and $x_3 \\mathrm{~S} \\mathrm{~cm}^2 \\mathrm{~mol}^{-1}$, respectively then the molar conductance for Mohr's salt solution at infinite dilution would be given by $x_1+x_2+2 x_3$\n\nIn the light of the given statements, choose the correct answer from the options given below :",
+    "options": [
+      "Both Statements I and Statement II are true",
+      "Statement I is true but Statement II are false",
+      "Both Statements I and Statement II are false",
+      "Statement I is false but Statement II is true"
+    ],
+    "correctOptionIndex": 1,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "Mohr's salt is chemically represented as $ \\mathrm{FeSO}_4 \\cdot\\left(\\mathrm{NH}_4\\right)_2 \\mathrm{SO}_4 \\cdot 6 \\mathrm{H}_2 \\mathrm{O} $.\n\nTo understand its composition, Mohr's salt dissociates into the following ions:\n\n\nFe$^ {2+} $ (ferrous ion)\n\n\n2 NH$_4^+ $ (ammonium ions)\n\n\n2 SO$_4^{2-} $ (sulfate ions)\n\n\n\nThus, Mohr's salt contains ferrous, ammonium, and sulfate ions, but also has water molecules that hydrate these ions.\n\nUsing Kohlrausch's Law of independent ionic mobility, the molar conductance at infinite dilution for an electrolyte is the sum of the ionic conductances of its constituent ions:\n\n$ \\lambda_{\\mathrm{m}}^{\\infty}(\\text{Mohr's salt}) = \\mathrm{x}_1 + 2\\mathrm{x}_2 + 2\\mathrm{x}_3 $\n\nHere: \n\n\n$ x_1 $ represents the molar conductance of the ferrous ion (Fe$^ {2+} $),\n\n\n$ x_2 $ represents the molar conductance of the ammonium ion (NH$_4^+$),\n\n\n$ x_3 $ represents the molar conductance of the sulfate ion (SO$_4^{2-}$).\n\n\n\nTherefore, statement II should include the correct expression $ x_1 + 2x_2 + 2x_3 $ to accurately describe the molar conductance for Mohr's salt.",
+    "keyConcept": "Application of Chemical Principles",
+    "difficulty": "medium",
+    "exam": {
+      "year": 2025,
+      "session": "Session 2",
+      "date": "7th April 2025",
+      "shift": "Shift 1",
+      "formattedExam": "2025 • Session 2 (2025 7th April Morning Shift)"
+    }
+  },
+  {
+    "id": "pyq-m9e5jahk",
+    "chapterId": "salt-analysis",
+    "chapterTitle": "Salt Analysis",
+    "subject": "chemistry",
+    "topicId": "systematic-analysis-of-cations",
+    "topicName": "Systematic Analysis Of Cations",
+    "type": "mcq",
+    "question": "When a salt is treated with sodium hydroxide solution it gives gas X . On passing gas X through reagent Y a brown coloured precipitate is formed. X and Y respectively, are",
+    "options": [
+      "$\\mathrm{X}=\\mathrm{NH}_3$ and $\\mathrm{Y}=\\mathrm{HgO}$",
+      "$\\mathrm{X}=\\mathrm{NH}_4 \\mathrm{Cl}$ and $\\mathrm{Y}=\\mathrm{KOH}$",
+      "$\\mathrm{X}=\\mathrm{NH}_3$ and $\\mathrm{Y}=\\mathrm{K}_2 \\mathrm{HgI}_4+\\mathrm{KOH}$",
+      "$\\mathrm{X}=\\mathrm{HCl}$ and $\\mathrm{Y}=\\mathrm{NH}_4 \\mathrm{Cl}$"
+    ],
+    "correctOptionIndex": 2,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "<img src=\"https://app-content.cdn.examgoal.net/image/jaoe38c1m9p2rgjr/dd78dab8-dcdf-41dd-97a5-48dfb281f877/c0222080-1d95-11f0-862a-09b5d9ec6f0c/file-jaoe38c1m9p2rgjs.png\" data-orsrc=\"https://app-content.cdn.examgoal.net/image/jaoe38c1m9p2rgjr/dd78dab8-dcdf-41dd-97a5-48dfb281f877/c0222080-1d95-11f0-862a-09b5d9ec6f0c/file-jaoe38c1m9p2rgjs.png\" loading=\"lazy\" style=\"max-width: 100%; height: auto; display: block; margin: 0 auto; max-height: 40vh; vertical-align: baseline\" alt=\"JEE Main 2025 (Online) 7th April Morning Shift Chemistry - Salt Analysis Question 2 English Explanation\">\n\n$\\mathrm{NH}_3$ is identify by $\\mathrm{K}_2\\left[\\mathrm{HgI}_4\\right]+\\mathrm{KOH}$",
+    "keyConcept": "Application of Systematic Analysis Of Cations",
+    "difficulty": "easy",
+    "exam": {
+      "year": 2025,
+      "session": "Session 2",
+      "date": "7th April 2025",
+      "shift": "Shift 1",
+      "formattedExam": "2025 • Session 2 (2025 7th April Morning Shift)"
+    }
+  },
+  {
+    "id": "pyq-m9gxge3s",
+    "chapterId": "salt-analysis",
+    "chapterTitle": "Salt Analysis",
+    "subject": "chemistry",
+    "topicId": "chemical-principles",
+    "topicName": "Chemical Principles",
+    "type": "mcq",
+    "question": "Compounds that should not be used as primary standards in titrimetric analysis are :\n\nA. $\\mathrm{Na}_2 \\mathrm{Cr}_2 \\mathrm{O}_7$\n\nB. Oxalic acid\n\nC. NaOH\n\nD. $\\mathrm{FeSO}_4 \\cdot 6 \\mathrm{H}_2 \\mathrm{O}$\n\nE. Sodium tetraborate\n\nChoose the most appropriate answer from the options given below:",
+    "options": [
+      "C, D and E Only",
+      "B and D Only",
+      "D and E Only",
+      "A, C and D Only"
+    ],
+    "correctOptionIndex": 3,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "The primary standard is a highly pure stable compound with a known exact composition that can be accurately weighed and dissolved to creat a solution of known concentration.\n\n$\\mathrm{NaOH}$ is hygroscopic and can't be used.\n\n$\\mathrm{FeSO}_4 \\cdot 6 \\mathrm{H}_2 \\mathrm{O}$ is unstable and can be easily oxidised.\n\n$\\mathrm{Na}_2 \\mathrm{Cr}_2 \\mathrm{O}_7$ is hygroscopic and can't be used.",
+    "keyConcept": "Application of Chemical Principles",
+    "difficulty": "medium",
+    "exam": {
+      "year": 2025,
+      "session": "Session 2",
+      "date": "3rd April 2025",
+      "shift": "Shift 2",
+      "formattedExam": "2025 • Session 2 (2025 3rd April Evening Shift)"
+    }
+  },
+  {
+    "id": "pyq-m9dunntt",
+    "chapterId": "salt-analysis",
+    "chapterTitle": "Salt Analysis",
+    "subject": "chemistry",
+    "topicId": "systematic-analysis-of-cations",
+    "topicName": "Systematic Analysis Of Cations",
+    "type": "mcq",
+    "question": "Choose the correct tests with respective observations.\n\n(A) $\\mathrm{CuSO}_4$ (acidified with acetic acid) $+\\mathrm{K}_4\\left[\\mathrm{Fe}(\\mathrm{CN})_6\\right] \\rightarrow$ Chocolate brown precipitate.\n\n(B) $\\mathrm{FeCl}_3+\\mathrm{K}_4\\left[\\mathrm{Fe}(\\mathrm{CN})_6\\right] \\rightarrow$ Prussian blue precipitate.\n\n(C) $\\mathrm{ZnCl}_2+\\mathrm{K}_4\\left[\\mathrm{Fe}(\\mathrm{CN})_6\\right]$, neutralised with $\\mathrm{NH}_4 \\mathrm{OH} \\rightarrow$ White or bluish white precipitate.\n\n(D) $\\mathrm{MgCl}_2+\\mathrm{K}_4\\left[\\mathrm{Fe}(\\mathrm{CN})_6\\right] \\rightarrow$ Blue precipitate.\n\n(E) $\\mathrm{BaCl}_2+\\mathrm{K}_4\\left[\\mathrm{Fe}(\\mathrm{CN})_6\\right]$, neutralised with $\\mathrm{NaOH} \\rightarrow$ White precipitate.\n\nChoose the correct answer from the options given below :",
+    "options": [
+      "A, D and E only",
+      "A, B and C only",
+      "B, D and E only",
+      "C, D and E only"
+    ],
+    "correctOptionIndex": 1,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "$2 \\mathrm{CuSO}_4+\\mathrm{K}_4\\left[\\mathrm{Fe}(\\mathrm{CN})_6\\right] \\xrightarrow{\\mathrm{CH}_3 \\mathrm{COOH}}\\begin{aligned}\n&\\mathrm{Cu}_2\\left[\\mathrm{Fe}(\\mathrm{CN})_6\\right]+2 \\mathrm{~K}_2 \\mathrm{SO}_4\\\\\n&\\text { (Chocolate brown ppt.) }\n\\end{aligned}$\n\n$4 \\mathrm{FeCl}_3+3 \\mathrm{~K}_4\\left[\\mathrm{Fe}(\\mathrm{CN})_6\\right] \\longrightarrow \\begin{aligned}\n&\\mathrm{Fe}_4\\left[\\mathrm{Fe}(\\mathrm{CN})_6\\right]_3+12 \\mathrm{KCl}\\\\\n&\\text { (Prussian Blue ppt.) }\n\\end{aligned}$\n\n$3 \\mathrm{ZnCl}_4+2 \\mathrm{~K}_4\\left[\\mathrm{Fe}(\\mathrm{CN})_6\\right] \\xrightarrow{\\mathrm{NH}_4 \\mathrm{OH}}\\underset{\\text { (White or bluish white ppt.) }}{\\mathrm{K}_2 \\mathrm{Zn}_3\\left[\\mathrm{Fe}(\\mathrm{CN})_6\\right]_2+6 \\mathrm{KCl}}$",
+    "keyConcept": "Application of Systematic Analysis Of Cations",
+    "difficulty": "medium",
+    "exam": {
+      "year": 2025,
+      "session": "Session 2",
+      "date": "2nd April 2025",
+      "shift": "Shift 1",
+      "formattedExam": "2025 • Session 2 (2025 2nd April Morning Shift)"
+    }
+  },
+  {
+    "id": "pyq-m9e5j4z6",
+    "chapterId": "salt-analysis",
+    "chapterTitle": "Salt Analysis",
+    "subject": "chemistry",
+    "topicId": "systematic-analysis-of-anions",
+    "topicName": "Systematic Analysis Of Anions",
+    "type": "mcq",
+    "question": "Formation of $\\mathrm{Na}_4\\left[\\mathrm{Fe}(\\mathrm{CN})_5 \\mathrm{NOS}\\right]$, a purple coloured complex formed by addition of sodium nitroprusside in sodium carbonate extract of salt indicates the presence of :",
+    "options": [
+      "Sulphide ion",
+      "Sulphite ion",
+      "Sulphate ion",
+      "Sodium ion"
+    ],
+    "correctOptionIndex": 0,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "$\\underset{\\substack{\\text { Sodium } \\\\ \\text { sulphide }}}{\\mathrm{Na}_2 \\mathrm{S}}+\\underset{\\substack{\\text { Sodium nitro } \\\\ \\text { Prusside }}}{\\mathrm{Na}_2\\left[\\mathrm{Fe}(\\mathrm{CN})_5 \\mathrm{NO}\\right]}\\rightarrow \\underset{\\substack{\\text { Violet Colour } \\\\ }}{\\mathrm{Na}_4\\left[\\mathrm{Fe}(\\mathrm{CN})_5 \\mathrm{NOS}\\right]}$",
+    "keyConcept": "Application of Systematic Analysis Of Anions",
+    "difficulty": "easy",
+    "exam": {
+      "year": 2025,
+      "session": "Session 2",
+      "date": "2nd April 2025",
+      "shift": "Shift 2",
+      "formattedExam": "2025 • Session 2 (2025 2nd April Evening Shift)"
+    }
+  },
+  {
+    "id": "pyq-m6rm5b73",
+    "chapterId": "salt-analysis",
+    "chapterTitle": "Salt Analysis",
+    "subject": "chemistry",
+    "topicId": "chemical-principles",
+    "topicName": "Chemical Principles",
+    "type": "mcq",
+    "question": "Identify the inorganic sulphides that are yellow in colour :\n(A) $(NH_4)_2S$\n(B) $PbS$\n(C) $CuS$\n(D) $As_2S_3$\n(E) $As_2S_5$\nChoose the <strong>correct</strong> answer from the options given below :",
+    "options": [
+      "(D) and (E) only",
+      "(A) and (B) only",
+      "(A), (D) and (E) only",
+      "(A) and (C) only"
+    ],
+    "correctOptionIndex": 0,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "We want to identify which among the listed sulfides are <strong>yellow</strong> in color:\n\n\n$\\mathbf{(NH_4)_2S}$  \n\n\n\nAmmonium sulfide is typically encountered as an <em>aqueous solution</em> that can be colorless to slightly yellowish in solution form. It is <em>not</em> known as a distinct “yellow sulfide” compound in the same sense as solid colored sulfides like orpiment (see below).  \n\n\n\n$\\mathbf{PbS}$ (lead(II) sulfide)  \n\n\n\n$ \\text{PbS} $ (Galena) is well-known to be <em>black</em> or grayish‐black in color.\n\n\n\n$\\mathbf{CuS}$ (copper(II) sulfide)  \n\n\n\n$ \\text{CuS} $ is <em>black</em> (covellite).\n\n\n\n$\\mathbf{As_2S_3}$ (arsenic(III) sulfide)  \n\n\n\n$ \\text{As}_2\\text{S}_3 $ (orpiment) is characteristically <strong>yellow</strong>.\n\n\n\n$\\mathbf{As_2S_5}$ (arsenic(V) sulfide)  \n\n\n\n$ \\text{As}_2\\text{S}_5 $ is also typically a <strong>yellow</strong> sulfide.\n\n\nHence, among the options given,\n\n\n$\\mathbf{(D)}\\;As_2S_3$ and\n\n\n$\\mathbf{(E)}\\;As_2S_5$\n\n\n\nare the two <strong>yellow</strong> inorganic sulfides.  \n\n<hr />\n<h3>Correct Choice</h3>\n$ \\boxed{\\text{(D) and (E) only.}} $",
+    "keyConcept": "Application of Chemical Principles",
+    "difficulty": "easy",
+    "exam": {
+      "year": 2025,
+      "session": "Session 1",
+      "date": "28th January 2025",
+      "shift": "Shift 2",
+      "formattedExam": "2025 • Session 1 (2025 28th January Evening Shift)"
+    }
+  },
+  {
+    "id": "pyq-m6ulvpob",
+    "chapterId": "salt-analysis",
+    "chapterTitle": "Salt Analysis",
+    "subject": "chemistry",
+    "topicId": "systematic-analysis-of-cations",
+    "topicName": "Systematic Analysis Of Cations",
+    "type": "numerical",
+    "question": "Among the following cations, the number of cations which will give characteristic precipitate in their identification tests with $\\mathrm{K}_4\\left[\\mathrm{Fe}(\\mathrm{CN})_6\\right]$ is ________.\n\n$$\\mathrm{Cu}^{2+}, \\mathrm{Fe}^{3+}, \\mathrm{Ba}^{2+}, \\mathrm{Ca}^{2+}, \\mathrm{NH}_4^{+}, \\mathrm{Mg}^{2+}, \\mathrm{Zn}^{2+}$$",
+    "options": null,
+    "correctOptionIndex": null,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "Only $\\mathrm{Cu}^{2+}, \\mathrm{Fe}^{3+}, \\mathrm{Ca}^{2+} \\& \\mathrm{Zn}^{2+}$ form precipitate with $\\mathrm{K}_4\\left[\\mathrm{Fe}(\\mathrm{CN})_6\\right]$",
+    "keyConcept": "Application of Systematic Analysis Of Cations",
+    "difficulty": "easy",
+    "exam": {
+      "year": 2025,
+      "session": "Session 1",
+      "date": "24th January 2025",
+      "shift": "Shift 1",
+      "formattedExam": "2025 • Session 1 (2025 24th January Morning Shift)"
+    }
+  },
+  {
+    "id": "pyq-m6v42tfk",
+    "chapterId": "salt-analysis",
+    "chapterTitle": "Salt Analysis",
+    "subject": "chemistry",
+    "topicId": "systematic-analysis-of-cations",
+    "topicName": "Systematic Analysis Of Cations",
+    "type": "mcq",
+    "question": "$$\n\\begin{aligned}\n&\\text { Find the compound ' } \\mathrm{A} \\text { ' from the following reaction sequences. }\\\\\n&\\mathrm{A} \\xrightarrow{\\text { aqua-regia }} \\mathrm{B} \\xrightarrow[\\text { (2) } \\mathrm{AcOH}]{\\text { (1) } \\mathrm{KNO}_2 \\mid \\mathrm{NH}_4 \\mathrm{OH}} \\text { yellow ppt }\n\\end{aligned}\n$$",
+    "options": [
+      "NiS",
+      "MnS",
+      "ZnS",
+      "CoS"
+    ],
+    "correctOptionIndex": 3,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "$\\mathrm{CoS} \\xrightarrow{\\text { Aquaregia }} \\mathrm{CoCl}_2 \\xrightarrow[2 \\cdot \\mathrm{AcOH}]{\\mathrm{1.KNO}_2 / \\mathrm{NH}_4 \\mathrm{OH}} \\mathrm{K}_3\\left[\\mathrm{Co}\\left(\\mathrm{NO}_2\\right)_6\\right] \\downarrow \\text { yellow }$",
+    "keyConcept": "Application of Systematic Analysis Of Cations",
+    "difficulty": "medium",
+    "exam": {
+      "year": 2025,
+      "session": "Session 1",
+      "date": "24th January 2025",
+      "shift": "Shift 2",
+      "formattedExam": "2025 • Session 1 (2025 24th January Evening Shift)"
+    }
+  },
+  {
+    "id": "pyq-m6t9yk09",
+    "chapterId": "salt-analysis",
+    "chapterTitle": "Salt Analysis",
+    "subject": "chemistry",
+    "topicId": "systematic-analysis-of-cations",
+    "topicName": "Systematic Analysis Of Cations",
+    "type": "mcq",
+    "question": "Identify A, B and C in the given below reaction sequence\n\n<img src=\"https://app-content.cdn.examgoal.net/image/jaoe38c1m6t2ego6/7bddf948-f551-43ac-99c1-271c1ef405cf/d32b6860-e462-11ef-9c7c-0b19d7feca81/file-jaoe38c1m6t2ego7.png\" data-orsrc=\"https://app-content.cdn.examgoal.net/image/jaoe38c1m6t2ego6/7bddf948-f551-43ac-99c1-271c1ef405cf/d32b6860-e462-11ef-9c7c-0b19d7feca81/file-jaoe38c1m6t2ego7.png\" loading=\"lazy\" style=\"max-width: 100%; height: auto; display: block; margin: 0 auto; max-height: 40vh; vertical-align: baseline\" alt=\"JEE Main 2025 (Online) 23rd January Evening Shift Chemistry - Salt Analysis Question 10 English\">",
+    "options": [
+      "$\\mathrm{PbCl}_2, \\mathrm{PbSO}_4, \\mathrm{PbCrO}_4$",
+      "$\\mathrm{PbS}, \\mathrm{PbSO}_4, \\mathrm{~Pb}\\left(\\mathrm{CH}_3 \\mathrm{COO}\\right)_2$",
+      "$\\mathrm{PbS}, \\mathrm{PbSO}_4, \\mathrm{PbCrO}_4$",
+      "$\\mathrm{PbCl}_2, \\mathrm{~Pb}\\left(\\mathrm{SO}_4\\right)_2, \\mathrm{PbCrO}_4$"
+    ],
+    "correctOptionIndex": 2,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "<img src=\"https://app-content.cdn.examgoal.net/image/jaoe38c1m7fx167j/235621c1-d07a-4869-bec7-1a8feb06e6de/dadc13f0-f0f3-11ef-b2b3-ebf21cc94d34/file-jaoe38c1m7fx167k.png\" data-orsrc=\"https://app-content.cdn.examgoal.net/image/jaoe38c1m7fx167j/235621c1-d07a-4869-bec7-1a8feb06e6de/dadc13f0-f0f3-11ef-b2b3-ebf21cc94d34/file-jaoe38c1m7fx167k.png\" loading=\"lazy\" style=\"max-width: 100%; height: auto; display: block; margin: 0 auto; max-height: 40vh; vertical-align: baseline\" alt=\"JEE Main 2025 (Online) 23rd January Evening Shift Chemistry - Salt Analysis Question 10 English Explanation\">",
+    "keyConcept": "Application of Systematic Analysis Of Cations",
+    "difficulty": "medium",
+    "exam": {
+      "year": 2025,
+      "session": "Session 1",
+      "date": "23rd January 2025",
+      "shift": "Shift 2",
+      "formattedExam": "2025 • Session 1 (2025 23rd January Evening Shift)"
+    }
+  },
+  {
+    "id": "pyq-m6rp65i4",
+    "chapterId": "salt-analysis",
+    "chapterTitle": "Salt Analysis",
+    "subject": "chemistry",
+    "topicId": "introduction-to-qualitative-analysis",
+    "topicName": "Introduction To Qualitative Analysis",
+    "type": "mcq",
+    "question": "Given below are two statements :\n\nStatement (I) : Nitrogen, sulphur, halogen and phosphorus present in an organic compound are detected by Lassaigne's Test.\n\nStatement (II) : The elements present in the compound are converted from covalent form into ionic form by fusing the compound with Magnesium in Lassaigne's test.\n\nIn the light of the above statements, choose the correct answer from the options given below :",
+    "options": [
+      "Both Statement I and Statement II are false",
+      "Statement I is true but Statement II is false",
+      "Statement I is false but Statement II is true",
+      "Both Statement I and Statement II are true"
+    ],
+    "correctOptionIndex": 1,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "Let’s analyze each statement in the context of the classical (and standard) Lassaigne’s test:\n\n<hr />\n<h2>Statement (I)</h2>\n<blockquote>\n  <strong>“Nitrogen, sulphur, halogen, and phosphorus present in an organic compound are detected by Lassaigne's Test.”</strong>\n\n</blockquote>\nThis is <strong>true</strong>.  \n\n\nThe Lassaigne’s test is used to detect <strong>N, S, X (halogens)</strong>, and can also be adapted for <strong>P</strong> in organic compounds.\n\n\n<hr />\n<h2>Statement (II)</h2>\n<blockquote>\n  <strong>“The elements present in the compound are converted from covalent form into ionic form by fusing the compound with <em>Magnesium</em> in Lassaigne's test.”</strong>\n\n</blockquote>\nThis is <strong>false</strong>, because:  \n\n\nIn the classical Lassaigne’s test, one fuses the organic compound with <strong>sodium metal (Na)</strong>, not magnesium.  \n\n\nThe purpose is indeed to convert elements from their covalent forms (e.g., C–N, C–S, C–X bonds) into their ionic forms (e.g., NaCN, Na₂S, NaX, etc.). But the metal used is <strong>sodium</strong>, not magnesium.\n\n\n\nHence, while the overall description of “converting covalent to ionic form” is correct, the statement incorrectly specifies “magnesium” instead of “sodium,” making it false as written.\n\n<hr />\n<h2>Conclusion</h2>\n\n<strong>Statement (I)</strong> is <strong>True</strong>.  \n\n\n<strong>Statement (II)</strong> is <strong>False</strong>.\n\n\n\nTherefore, the correct choice is:\n\n<blockquote>\n  <strong>(B) Statement I is true but Statement II is false.</strong>\n\n</blockquote>",
+    "keyConcept": "Application of Introduction To Qualitative Analysis",
+    "difficulty": "easy",
+    "exam": {
+      "year": 2025,
+      "session": "Session 1",
+      "date": "22nd January 2025",
+      "shift": "Shift 2",
+      "formattedExam": "2025 • Session 1 (2025 22nd January Evening Shift)"
+    }
+  },
+  {
+    "id": "pyq-lv5gt1uq",
+    "chapterId": "salt-analysis",
+    "chapterTitle": "Salt Analysis",
+    "subject": "chemistry",
+    "topicId": "flame-and-charcoal-tests",
+    "topicName": "Flame And Charcoal Tests",
+    "type": "mcq",
+    "question": "Match List I with List II\n\n\n<table class=\"tg\" style=\"undefined;table-layout: fixed; width: 776px\">\n<colgroup>\n<col style=\"width: 75px\">\n<col style=\"width: 252px\">\n<col style=\"width: 75px\">\n<col style=\"width: 374px\">\n</colgroup>\n<thead>\n  <tr>\n    <th class=\"tg-7btt\"></th>\n    <th class=\"tg-7btt\">LIST I\n(Name of the test)</th>\n    <th class=\"tg-7btt\"></th>\n    <th class=\"tg-7btt\">LIST II\n(Reaction sequence involved) [M is metal]</th>\n  </tr>\n</thead>\n<tbody>\n  <tr>\n    <td class=\"tg-c3ow\">A.</td>\n    <td class=\"tg-0pky\">Borax bead test</td>\n    <td class=\"tg-c3ow\">I.</td>\n    <td class=\"tg-0pky\">$$\\mathrm{MCO}_3 \\rightarrow \\mathrm{MO} \\xrightarrow[+\\Delta]{\\mathrm{Co}\\left(\\mathrm{NO}_3\\right)_2} \\mathrm{CoO} \\cdot \\mathrm{MO}$$</td>\n  </tr>\n  <tr>\n    <td class=\"tg-c3ow\">B.\t</td>\n    <td class=\"tg-0pky\">Charcoal cavity test</td>\n    <td class=\"tg-c3ow\">II.</td>\n    <td class=\"tg-0pky\">$$\\mathrm{MCO}_3 \\rightarrow \\mathrm{MCl}_2 \\rightarrow \\mathrm{M}^{2+}$$</td>\n  </tr>\n  <tr>\n    <td class=\"tg-c3ow\">C.</td>\n    <td class=\"tg-0pky\">Cobalt nitrate test</td>\n    <td class=\"tg-c3ow\">III.</td>\n    <td class=\"tg-0pky\">$$\\mathrm{MSO}_4 \\xrightarrow[\\Delta]{\\mathrm{Na}_2 \\mathrm{~B}_4 \\mathrm{O}_7} \\mathrm{M}\\left(\\mathrm{BO}_2\\right)_2 \\rightarrow \\mathrm{MBO}_2 \\rightarrow \\mathrm{M}$$</td>\n  </tr>\n  <tr>\n    <td class=\"tg-c3ow\">D.</td>\n    <td class=\"tg-0pky\">Flame test</td>\n    <td class=\"tg-c3ow\">IV.</td>\n    <td class=\"tg-0pky\">$$\\mathrm{MSO}_4 \\xrightarrow[\\Delta]{\\mathrm{Na}_2 \\mathrm{CO}_3} \\mathrm{MCO}_3 \\rightarrow \\mathrm{MO} \\rightarrow \\mathrm{M}$$</td>\n  </tr>\n</tbody>\n</table>\n\nChoose the correct answer from the options given below:",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-III, B-IV, C-I, D-II",
+      "A-III, B-II, C-IV, D-I",
+      "A-III, B-I, C-II, D-IV"
+    ],
+    "correctOptionIndex": 1,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "(A) Borax bead test\n\n$$\\mathrm{MSO}_4 \\xrightarrow[\\Delta]{\\mathrm{Na}_2 \\mathrm{~B}_4 \\mathrm{O}_7} \\mathrm{M}\\left(\\mathrm{BO}_2\\right)_2 \\rightarrow \\mathrm{MBO}_2 \\rightarrow \\mathrm{M}$$\n\n(B) Charcoal cavity test\n\n$$\\mathrm{MSO}_4 \\xrightarrow[\\Delta]{\\mathrm{Na}_2 \\mathrm{CO}_3} \\mathrm{MCO}_3 \\rightarrow \\mathrm{MO} \\rightarrow \\mathrm{M}$$\n\n(C) Cobalt nitrate test\n\n$$\\mathrm{MCO}_3 \\rightarrow \\mathrm{MO} \\xrightarrow[+\\Delta]{\\mathrm{CO}\\left(\\mathrm{NO}_3\\right)_2} \\mathrm{CoO} \\cdot \\mathrm{MO}$$\n\n(D) Flame test\n\n$$\\mathrm{MCO}_3 \\rightarrow \\mathrm{MCl}_2 \\rightarrow \\mathrm{M}^{2+}$$\n\nSo, $$\\mathrm{A} \\rightarrow$$ (III), $$\\mathrm{B} \\rightarrow$$ (IV), $$\\mathrm{C} \\rightarrow$$ (I), $$\\mathrm{D} \\rightarrow$$ (II).",
+    "keyConcept": "Application of Flame And Charcoal Tests",
+    "difficulty": "medium",
+    "exam": {
+      "year": 2024,
+      "session": "Session 2",
+      "date": "8th April 2024",
+      "shift": "Shift 1",
+      "formattedExam": "2024 • Session 2 (2024 8th April Morning Shift)"
+    }
+  },
+  {
+    "id": "pyq-lvb29j92",
+    "chapterId": "salt-analysis",
+    "chapterTitle": "Salt Analysis",
+    "subject": "chemistry",
+    "topicId": "systematic-analysis-of-anions",
+    "topicName": "Systematic Analysis Of Anions",
+    "type": "mcq",
+    "question": "During the detection of acidic radical present in a salt, a student gets a pale yellow precipitate soluble with difficulty in $$\\mathrm{NH}_4 \\mathrm{OH}$$ solution when sodium carbonate extract was first acidified with dil. $$\\mathrm{HNO}_3$$ and then $$\\mathrm{AgNO}_3$$ solution was added. This indicates presence of :",
+    "options": [
+      "$$\\mathrm{I}^{-}$$",
+      "$$\\mathrm{CO}_3{ }^{2-}$$",
+      "$$\\mathrm{Cl}^{-}$$",
+      "$$\\mathrm{Br}^{-}$$"
+    ],
+    "correctOptionIndex": 3,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "The $$\\mathrm{Br}^{-}$$ ion present in the salt gives pale yellow ppt. of $$\\mathrm{AgBr}$$ with $$\\mathrm{AgNO}_3$$, insoluble in dil $$\\mathrm{HNO}_3$$ but partially soluble in aq. $$\\mathrm{NH}_4 \\mathrm{OH}$$.\n\n$$\\mathrm{Br}^{-}+\\mathrm{AgNO}_3 \\rightarrow \\underset{\\text { Pale yellow }}{\\mathrm{AgBr} \\downarrow}+\\mathrm{NO}_3^{-}$$\n\n$$\\mathrm{AgBr}+2 \\mathrm{NH}_4 \\mathrm{OH} \\rightarrow \\underset{\\text { Partially soluble }}{\\left[\\mathrm{Ag}\\left(\\mathrm{NH}_3\\right)_2\\right] \\mathrm{Br}}+2 \\mathrm{H}_2 \\mathrm{O}$$",
+    "keyConcept": "Application of Systematic Analysis Of Anions",
+    "difficulty": "easy",
+    "exam": {
+      "year": 2024,
+      "session": "Session 2",
+      "date": "6th April 2024",
+      "shift": "Shift 2",
+      "formattedExam": "2024 • Session 2 (2024 6th April Evening Shift)"
+    }
+  },
+  {
+    "id": "pyq-lvc583co",
+    "chapterId": "salt-analysis",
+    "chapterTitle": "Salt Analysis",
+    "subject": "chemistry",
+    "topicId": "systematic-analysis-of-cations",
+    "topicName": "Systematic Analysis Of Cations",
+    "type": "mcq",
+    "question": "Match List I with List II\n\n\n<table class=\"tg\" style=\"undefined;table-layout: fixed; width: 690px\">\n<colgroup>\n<col style=\"width: 75px\">\n<col style=\"width: 239px\">\n<col style=\"width: 75px\">\n<col style=\"width: 301px\">\n</colgroup>\n<thead>\n  <tr>\n    <th class=\"tg-7btt\"></th>\n    <th class=\"tg-7btt\">LIST I\n(Precipitating reagent and conditions)</th>\n    <th class=\"tg-7btt\"></th>\n    <th class=\"tg-7btt\">LIST II\n(Cation)</th>\n  </tr>\n</thead>\n<tbody>\n  <tr>\n    <td class=\"tg-c3ow\">A.</td>\n    <td class=\"tg-0pky\">$$\n\\mathrm{NH}_4 \\mathrm{Cl}+\\mathrm{NH}_4 \\mathrm{OH}\n$$</td>\n    <td class=\"tg-c3ow\">I.</td>\n    <td class=\"tg-0pky\">$$\\mathrm{Mn^{2+}}$$</td>\n  </tr>\n  <tr>\n    <td class=\"tg-c3ow\">B.\t</td>\n    <td class=\"tg-0pky\">$$\n\\mathrm{NH}_4 \\mathrm{OH}+\\mathrm{Na}_2 \\mathrm{CO}_3\n$$</td>\n    <td class=\"tg-c3ow\">II.</td>\n    <td class=\"tg-0pky\">$$\\mathrm{Pb^{2+}}$$</td>\n  </tr>\n  <tr>\n    <td class=\"tg-c3ow\">C.</td>\n    <td class=\"tg-0pky\">$$\n\\mathrm{NH}_4 \\mathrm{OH}+\\mathrm{NH}_4 \\mathrm{Cl}+\\mathrm{H}_2 \\mathrm{~S} \\text { gas }\n$$</td>\n    <td class=\"tg-c3ow\">III.</td>\n    <td class=\"tg-0pky\">$$\\mathrm{Al^{3+}}$$</td>\n  </tr>\n  <tr>\n    <td class=\"tg-c3ow\">D.</td>\n    <td class=\"tg-0pky\">dilute $$\\mathrm{HCl}$$</td>\n    <td class=\"tg-c3ow\">IV.</td>\n    <td class=\"tg-0pky\">$$\\mathrm{Sr^{2+}}$$</td>\n  </tr>\n</tbody>\n</table>\n\nChoose the correct answer from the options given below:",
+    "options": [
+      "A-III, B-IV, C-I, D-II",
+      "A-III, B-IV, C-II, D-I",
+      "A-IV, B-III, C-II, D-I",
+      "A-IV, B-III, C-I, D-II"
+    ],
+    "correctOptionIndex": 0,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "$$\\begin{array}{lll}\n\\mathrm{A} & \\rightarrow \\mathrm{Al}^{3+}(\\mathrm{III}) \\\\\n\\mathrm{B} & \\rightarrow \\mathrm{Sr}^{2+}(\\mathrm{IV}) \\\\\n\\mathrm{C} & \\rightarrow \\mathrm{Mn}^{2+}(\\mathrm{I}) \\\\\n\\mathrm{D} & \\rightarrow \\mathrm{Pb}^{2+}(\\mathrm{II})\n\\end{array}$$",
+    "keyConcept": "Application of Systematic Analysis Of Cations",
+    "difficulty": "easy",
+    "exam": {
+      "year": 2024,
+      "session": "Session 2",
+      "date": "6th April 2024",
+      "shift": "Shift 1",
+      "formattedExam": "2024 • Session 2 (2024 6th April Morning Shift)"
+    }
+  },
+  {
+    "id": "pyq-lv0vycfc",
+    "chapterId": "salt-analysis",
+    "chapterTitle": "Salt Analysis",
+    "subject": "chemistry",
+    "topicId": "systematic-analysis-of-cations",
+    "topicName": "Systematic Analysis Of Cations",
+    "type": "mcq",
+    "question": "In the precipitation of the iron group (III) in qualitative analysis, ammonium chloride is added before adding ammonium hydroxide to :",
+    "options": [
+      "decrease concentration of $${ }^{-} \\mathrm{OH}$$ ions",
+      "increase concentration of $$\\mathrm{Cl}^{-}$$ ions",
+      "prevent interference by phosphate ions",
+      "increase concentration of $$\\mathrm{NH}_4{ }^{+}$$ ions"
+    ],
+    "correctOptionIndex": 0,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "In qualitative analysis, the precipitation of the iron group (III) requires careful control of conditions to ensure selective precipitation of the desired ions. Ammonium chloride is added before ammonium hydroxide to achieve this control effectively.\n\n\nLet's analyze the options to understand why ammonium chloride is used:\n\n\n<strong>Option A: decrease concentration of $$\\mathrm{OH}^{-}$$ ions</strong>\n\n\nThis option is correct. Adding ammonium chloride ($$\\mathrm{NH}_4\\mathrm{Cl}$$) introduces a common ion effect, where the concentration of $$\\mathrm{OH}^{-}$$ ions is reduced due to the formation of $$\\mathrm{NH}_4\\mathrm{OH}$$. This reaction can be represented as:\n\n\n$$\\mathrm{NH}_4^+ + \\mathrm{OH}^- \\leftrightarrow \\mathrm{NH}_4\\mathrm{OH}$$\n\n\nBy reducing the concentration of $$\\mathrm{OH}^{-}$$ ions, it prevents the premature precipitation of hydroxides of metals that might otherwise not selectively precipitate in the desired group.\n\n\n<strong>Option B: increase concentration of $$\\mathrm{Cl}^{-}$$ ions</strong>\n\n\nWhile it is true that ammonium chloride increases the concentration of $$\\mathrm{Cl}^{-}$$ ions, this is not the primary reason for its addition in this context. The focus is more on regulating $$\\mathrm{OH}^{-}$$ ion concentration.\n\n\n<strong>Option C: prevent interference by phosphate ions</strong>\n\n\nThis is not relevant in the context of adding ammonium chloride, as the main idea behind adding ammonium chloride is to control the $$\\mathrm{OH}^{-}$$ ion concentration rather than dealing directly with phosphate ions.\n\n\n<strong>Option D: increase concentration of $$\\mathrm{NH}_4^+$$ ions</strong>\n\n\nWhile ammonium chloride does increase the concentration of $$\\mathrm{NH}_4^+$$ ions, which in turn helps in maintaining the $$\\mathrm{OH}^{-}$$ concentration at a lower level, this is again a secondary consideration to the primary goal of controlling the $$\\mathrm{OH}^{-}$$ ion concentration to ensure selective precipitation.\n\n\nTherefore, the correct answer is:\n\n\n<strong>Option A: decrease concentration of $$\\mathrm{OH}^{-}$$ ions</strong>",
+    "keyConcept": "Application of Systematic Analysis Of Cations",
+    "difficulty": "easy",
+    "exam": {
+      "year": 2024,
+      "session": "Session 2",
+      "date": "4th April 2024",
+      "shift": "Shift 1",
+      "formattedExam": "2024 • Session 2 (2024 4th April Morning Shift)"
+    }
+  },
+  {
+    "id": "pyq-jaoe38c1lsfjwynb",
+    "chapterId": "salt-analysis",
+    "chapterTitle": "Salt Analysis",
+    "subject": "chemistry",
+    "topicId": "preliminary-tests",
+    "topicName": "Preliminary Tests",
+    "type": "mcq",
+    "question": "Appearance of blood red colour, on treatment of the sodium fusion extract of an organic compound with $$\\mathrm{FeSO}_4$$ in presence of concentrated $$\\mathrm{H}_2 \\mathrm{SO}_4$$ indicates the presence of element/s",
+    "options": [
+      "Br",
+      "S",
+      "N and S",
+      "N"
+    ],
+    "correctOptionIndex": 2,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "$$\\begin{aligned}\n& \\mathrm{Fe}^{2+} \\xrightarrow[\\text { Conc. } \\mathrm{H}_2 \\mathrm{SO}_4]{\\mathrm{H}^{+}} \\mathrm{Fe}^{+3} \\\\\n& \\mathrm{Fe}^{+3} \\xrightarrow{- \\text { SCN }} \\mathrm{Fe}(\\mathrm{SCN})_3 \\text { (blood red colour) }\n\\end{aligned}$$\n\nAppearance of blood red colour indicates presence of both nitrogen and sulphur.",
+    "keyConcept": "Application of Preliminary Tests",
+    "difficulty": "easy",
+    "exam": {
+      "year": 2024,
+      "session": "Session 1",
+      "date": "29th January 2024",
+      "shift": "Shift 1",
+      "formattedExam": "2024 • Session 1 (2024 29th January Morning Shift)"
+    }
+  },
+  {
+    "id": "pyq-1lh31sl33",
+    "chapterId": "salt-analysis",
+    "chapterTitle": "Salt Analysis",
+    "subject": "chemistry",
+    "topicId": "systematic-analysis-of-cations",
+    "topicName": "Systematic Analysis Of Cations",
+    "type": "mcq",
+    "question": "Formation of which complex, among the following, is not a confirmatory test of $$\\mathrm{Pb}^{2+}$$ ions :",
+    "options": [
+      "lead chromate",
+      "lead iodide",
+      "lead sulphate",
+      "lead nitrate"
+    ],
+    "correctOptionIndex": 3,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "A confirmatory test for $Pb^{2+}$ ions involves the formation of a specific compound that indicates the presence of lead ions in a solution.\n\nLet's go through the options:\n\nOption A: Lead chromate ($\\mathrm{PbCrO}_4$) forms a yellow precipitate, which is a confirmatory test for $Pb^{2+}$ ions.\n\nOption B: Lead iodide ($\\mathrm{PbI}_2$) forms a yellow precipitate, which is a confirmatory test for $Pb^{2+}$ ions.\n\nOption C: Lead sulfate ($\\mathrm{PbSO}_4$) forms a white precipitate, which is a confirmatory test for $Pb^{2+}$ ions.\n\nOption D: Lead nitrate ($\\mathrm{Pb(NO_3)_2}$) is soluble in water and does not form a precipitate under normal conditions. Thus, its formation is not used as a confirmatory test for $Pb^{2+}$ ions.\n\nSo, the correct answer is Option D: lead nitrate.",
+    "keyConcept": "Application of Systematic Analysis Of Cations",
+    "difficulty": "easy",
+    "exam": {
+      "year": 2023,
+      "session": "Session 2",
+      "date": "6th April 2023",
+      "shift": "Shift 2",
+      "formattedExam": "2023 • Session 2 (2023 6th April Evening Shift)"
+    }
+  },
+  {
+    "id": "pyq-1ldr3f16z",
+    "chapterId": "salt-analysis",
+    "chapterTitle": "Salt Analysis",
+    "subject": "chemistry",
+    "topicId": "systematic-analysis-of-cations",
+    "topicName": "Systematic Analysis Of Cations",
+    "type": "mcq",
+    "question": "In the wet tests for identification of various cations by precipitation, which transition element cation doesn't belong to group IV in qualitative inorganic analysis?",
+    "options": [
+      "Co<sup>2+</sup>",
+      "Ni<sup>2+</sup>",
+      "Zn<sup>2+</sup>",
+      "Fe<sup>3+</sup>"
+    ],
+    "correctOptionIndex": 3,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "In qualitative inorganic analysis, cations are divided into different groups based on their precipitation reactions. Group IV cations typically include those that form sulfides or hydroxides that are insoluble in water and dilute acids, but soluble in excess ammonia or sodium hydroxide.\n\n\n<strong>Co$^{2+}$</strong> (Cobalt)\n\n\n<strong>Ni$^{2+}$</strong> (Nickel)\n\n\n<strong>Zn$^{2+}$</strong> (Zinc)\n\n\n\nThese cations are generally placed in Group IV because they form precipitates with specific reagents used in the separation process.\n\n<strong>Fe$^{3+}$</strong> (Iron), on the other hand, is not typically included in Group IV. It belongs to Group III because it forms insoluble hydroxides that precipitate in the presence of ammonia. \n\nThus, the transition element cation that doesn't belong to Group IV is:\n\nOption D  \n\n<strong>Fe$^{3+}$</strong>",
+    "keyConcept": "Application of Systematic Analysis Of Cations",
+    "difficulty": "easy",
+    "exam": {
+      "year": 2023,
+      "session": "Session 1",
+      "date": "30th January 2023",
+      "shift": "Shift 1",
+      "formattedExam": "2023 • Session 1 (2023 30th January Morning Shift)"
+    }
+  },
+  {
+    "id": "pyq-1ldukk58a",
+    "chapterId": "salt-analysis",
+    "chapterTitle": "Salt Analysis",
+    "subject": "chemistry",
+    "topicId": "flame-and-charcoal-tests",
+    "topicName": "Flame And Charcoal Tests",
+    "type": "mcq",
+    "question": "Match List I with List II\n\n\n<table class=\"tg\" style=\"undefined;table-layout: fixed; width: 668px\">\n<colgroup>\n<col style=\"width: 50px\">\n<col style=\"width: 248px\">\n<col style=\"width: 45px\">\n<col style=\"width: 325px\">\n</colgroup>\n<thead>\n  <tr>\n    <th class=\"tg-7btt\"></th>\n    <th class=\"tg-7btt\">List I\nElements</th>\n    <th class=\"tg-7btt\"></th>\n    <th class=\"tg-7btt\">List II\nColour imparted to the flame</th>\n  </tr>\n</thead>\n<tbody>\n  <tr>\n    <td class=\"tg-c3ow\">A.</td>\n    <td class=\"tg-0pky\">K</td>\n    <td class=\"tg-c3ow\">I.</td>\n    <td class=\"tg-0pky\">Brick Red</td>\n  </tr>\n  <tr>\n    <td class=\"tg-c3ow\">B.</td>\n    <td class=\"tg-0pky\">Ca</td>\n    <td class=\"tg-c3ow\">II.</td>\n    <td class=\"tg-0pky\">Violet</td>\n  </tr>\n  <tr>\n    <td class=\"tg-c3ow\">C.</td>\n    <td class=\"tg-0pky\">Sr</td>\n    <td class=\"tg-c3ow\">III.</td>\n    <td class=\"tg-0pky\">Apple Green</td>\n  </tr>\n  <tr>\n    <td class=\"tg-c3ow\">D.</td>\n    <td class=\"tg-0pky\">Ba</td>\n    <td class=\"tg-c3ow\">IV.</td>\n    <td class=\"tg-0pky\">Crimson Red</td>\n  </tr>\n</tbody>\n</table>\n\nChoose the correct answer from the options given below :",
+    "options": [
+      "A-II, B-IV, C-I, D-III",
+      "A-II, B-I, C-IV, D-III",
+      "A-II, B-I, C-III, D-IV",
+      "A-IV, B-III, C-II, D-I"
+    ],
+    "correctOptionIndex": 1,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "<table class=\"tg\">\n<thead>\n  <tr>\n    <th class=\"tg-0pky\"></th>\n    <th class=\"tg-0pky\">Element</th>\n    <th class=\"tg-0pky\">$\\begin{aligned}  &  \\text { Colour imparted to } \\\\ &  \\text { the flame }\\end{aligned}$</th>\n  </tr>\n</thead>\n<tbody>\n  <tr>\n    <td class=\"tg-0pky\">(A)</td>\n    <td class=\"tg-0pky\">$\\mathrm{K}$</td>\n    <td class=\"tg-0pky\">Violet</td>\n  </tr>\n  <tr>\n    <td class=\"tg-0pky\">(B)</td>\n    <td class=\"tg-0pky\">$\\mathrm{Ca}$</td>\n    <td class=\"tg-0pky\">Brick red</td>\n  </tr>\n  <tr>\n    <td class=\"tg-0pky\">(C)</td>\n    <td class=\"tg-0pky\">$\\mathrm{Sr}$</td>\n    <td class=\"tg-0pky\">Crimson red</td>\n  </tr>\n  <tr>\n    <td class=\"tg-0pky\">(D)</td>\n    <td class=\"tg-0pky\">$\\mathrm{Ba}$</td>\n    <td class=\"tg-0pky\">Apple green</td>\n  </tr>\n</tbody>\n</table>",
+    "keyConcept": "Application of Flame And Charcoal Tests",
+    "difficulty": "easy",
+    "exam": {
+      "year": 2023,
+      "session": "Session 1",
+      "date": "25th January 2023",
+      "shift": "Shift 1",
+      "formattedExam": "2023 • Session 1 (2023 25th January Morning Shift)"
+    }
+  },
+  {
+    "id": "pyq-1ldul7hx4",
+    "chapterId": "salt-analysis",
+    "chapterTitle": "Salt Analysis",
+    "subject": "chemistry",
+    "topicId": "systematic-analysis-of-cations",
+    "topicName": "Systematic Analysis Of Cations",
+    "type": "mcq",
+    "question": "Match the List-I with List-II :\n\n\n<table class=\"tg\" style=\"undefined;table-layout: fixed; width: 668px\">\n<colgroup>\n<col style=\"width: 50px\">\n<col style=\"width: 248px\">\n<col style=\"width: 45px\">\n<col style=\"width: 325px\">\n</colgroup>\n<thead>\n  <tr>\n    <th class=\"tg-7btt\"></th>\n    <th class=\"tg-7btt\">List-I\nCations</th>\n    <th class=\"tg-7btt\"></th>\n    <th class=\"tg-7btt\">List-II\nGroup reagents</th>\n  </tr>\n</thead>\n<tbody>\n  <tr>\n    <td class=\"tg-c3ow\">A.</td>\n    <td class=\"tg-0pky\">$$\\mathrm{Pb^{2+},Cu^{2+}}$$</td>\n    <td class=\"tg-c3ow\">i)</td>\n    <td class=\"tg-0pky\">$$\\mathrm{H_2S}$$ gas in presence of dilute HCl</td>\n  </tr>\n  <tr>\n    <td class=\"tg-c3ow\">B.</td>\n    <td class=\"tg-0pky\">$$\\mathrm{Al^{3+},Fe^{3+}}$$</td>\n    <td class=\"tg-c3ow\">ii)</td>\n    <td class=\"tg-0pky\">$$\\mathrm{(NH_4)_2CO_3}$$ in presence of $$\\mathrm{NH_4OH}$$</td>\n  </tr>\n  <tr>\n    <td class=\"tg-c3ow\">C.</td>\n    <td class=\"tg-0pky\">$$\\mathrm{Co^{2+},Ni^{2+}}$$</td>\n    <td class=\"tg-c3ow\">iii)</td>\n    <td class=\"tg-0pky\">$$\\mathrm{NH_4OH}$$ in presence of $$\\mathrm{NH_4Cl}$$</td>\n  </tr>\n  <tr>\n    <td class=\"tg-c3ow\">D.</td>\n    <td class=\"tg-0pky\">$$\\mathrm{Ba^{2+},Ca^{2+}}$$</td>\n    <td class=\"tg-c3ow\">iv)</td>\n    <td class=\"tg-0pky\">H<sub>2</sub>S in presence of NH<sub>4</sub>OH</td>\n  </tr>\n</tbody>\n</table>\n\nCorrect match is -",
+    "options": [
+      "A $$\\to$$ i, B $$\\to$$ iii, C $$\\to$$ iv, D $$\\to$$ ii",
+      "A $$\\to$$ i, B $$\\to$$ iii, C $$\\to$$ ii, D $$\\to$$ iv",
+      "A $$\\to$$ iii, B $$\\to$$ i, C $$\\to$$ iv, D $$\\to$$ ii",
+      "A $$\\to$$ iv, B $$\\to$$ ii, C $$\\to$$ iii, D $$\\to$$ i"
+    ],
+    "correctOptionIndex": 0,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "<table class=\"tg\">\n<thead>\n  <tr>\n    <th class=\"tg-c3ow\"> Cations </th>\n    <th class=\"tg-0pky\">Group No.</th>\n    <th class=\"tg-0pky\">Group reagent</th>\n  </tr>\n</thead>\n<tbody>\n  <tr>\n    <td class=\"tg-0pky\">$\\mathrm{Pb}^{+2}, \\mathrm{Cu}^{+2}$</td>\n    <td class=\"tg-0pky\">II</td>\n    <td class=\"tg-0pky\">$\\mathrm{H}_2 \\mathrm{S}(\\mathrm{g}) \\text { in presence of } \\text { dil HCl }$</td>\n  </tr>\n  <tr>\n    <td class=\"tg-0pky\">$\\mathrm{Al}^{+3}, \\mathrm{Fe}^{+3}$</td>\n    <td class=\"tg-0pky\">III</td>\n    <td class=\"tg-0pky\">$\\begin{aligned}  &  \\mathrm{NH}_4 \\mathrm{OH} \\text { in presence of } \\\\ &  \\mathrm{NH}_4 \\mathrm{Cl}\\end{aligned}$</td>\n  </tr>\n  <tr>\n    <td class=\"tg-0pky\">$\\mathrm{CO}^{+2}, \\mathrm{Ni}^{+2}$</td>\n    <td class=\"tg-0pky\">$\\mathrm{IV}$</td>\n    <td class=\"tg-0pky\">$\\begin{aligned}  &  \\mathrm{H}_2 \\mathrm{~S} \\text { in presence of } \\\\ &  \\mathrm{NH}_4 \\mathrm{OH}\\end{aligned}$</td>\n  </tr>\n  <tr>\n    <td class=\"tg-0pky\">$\\mathrm{Ba}^{+2}, \\mathrm{Ca}^{+2}$</td>\n    <td class=\"tg-0pky\">$\\mathrm{~V}$</td>\n    <td class=\"tg-0pky\">$\\begin{aligned}  &  \\left(\\mathrm{NH}_4\\right)_2 \\mathrm{CO}_3 \\text { in presence } \\\\ &  \\text { of } \\mathrm{NH}_4 \\mathrm{OH}\\end{aligned}$</td>\n  </tr>\n</tbody>\n</table>",
+    "keyConcept": "Application of Systematic Analysis Of Cations",
+    "difficulty": "easy",
+    "exam": {
+      "year": 2023,
+      "session": "Session 1",
+      "date": "25th January 2023",
+      "shift": "Shift 1",
+      "formattedExam": "2023 • Session 1 (2023 25th January Morning Shift)"
+    }
+  },
+  {
+    "id": "pyq-1lgp2d0he",
+    "chapterId": "salt-analysis",
+    "chapterTitle": "Salt Analysis",
+    "subject": "chemistry",
+    "topicId": "systematic-analysis-of-cations",
+    "topicName": "Systematic Analysis Of Cations",
+    "type": "mcq",
+    "question": "In the wet tests for detection of various cations by precipitation, $$\\mathrm{Ba}^{2+}$$ cations are detected by obtaining precipitate of",
+    "options": [
+      "$$\\mathrm{BaSO}_{4}$$",
+      "$$\\mathrm{Ba}(\\mathrm{OAc})_{2}$$",
+      "$$\\mathrm{BaCO}_{3}$$",
+      "$$\\mathrm{Ba}(\\mathrm{ox})$$ : Barium oxalate"
+    ],
+    "correctOptionIndex": 2,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "In the wet test for detection of Group 5 cations, including Ba²⁺, Ca²⁺, and Sr²⁺, ammonium carbonate ((NH₄)₂CO₃) is used as a group reagent. The reaction with barium ions (Ba²⁺) can be written as :\n\n\n$$\\mathrm{Ba}^{2+} + \\left(\\mathrm{NH}_4\\right)_2\\mathrm{CO}_3 \\rightarrow \\underset{\\text{(white precipitate)}}{\\mathrm{BaCO}_3 \\downarrow} + 2\\mathrm{NH}_4^+$$\n\n\nUpon adding ammonium carbonate to the solution containing Ba²⁺ ions, a white precipitate of barium carbonate (BaCO₃) is formed, which can be used to identify the presence of barium ions in the sample.",
+    "keyConcept": "Application of Systematic Analysis Of Cations",
+    "difficulty": "easy",
+    "exam": {
+      "year": 2023,
+      "session": "Session 2",
+      "date": "13th April 2023",
+      "shift": "Shift 2",
+      "formattedExam": "2023 • Session 2 (2023 13th April Evening Shift)"
+    }
+  },
+  {
+    "id": "pyq-1lguzm6th",
+    "chapterId": "salt-analysis",
+    "chapterTitle": "Salt Analysis",
+    "subject": "chemistry",
+    "topicId": "systematic-analysis-of-anions",
+    "topicName": "Systematic Analysis Of Anions",
+    "type": "mcq",
+    "question": "When a solution of mixture having two inorganic salts was treated with freshly prepared ferrous sulphate in acidic medium, a dark brown ring was formed whereas on treatment with neutral $$\\mathrm{FeCl}_{3}$$, it gave deep red colour which disppeared on boiling and a brown red ppt was formed. The mixture contains :",
+    "options": [
+      "SO$$_3^{2-}$$ & C$$_2$$O$$_4^{2-}$$",
+      "$$\\mathrm{CH}_{3} \\mathrm{COO}^{-} \\& ~\\mathrm{NO}_{3}^{-}$$",
+      "$$\\mathrm{C}_{2} \\mathrm{O}_{4}{ }^{2-} \\& ~\\mathrm{NO}_{3}^{-}$$",
+      "$$\\mathrm{SO}_{3}^{2-} \\& ~\\mathrm{CH}_{3} \\mathrm{COO}^{-}$$"
+    ],
+    "correctOptionIndex": 1,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "The mixture of salts gives a dark brown ring when treated with ferrous sulphate in acidic medium. This is a characteristic reaction of nitrate ions (NO$_3^-$). The brown ring is due to the formation of a complex between NO and Fe$^{2+}$.\n\n\n\nAdditionally, the mixture gives a deep red color when treated with neutral ferric chloride (FeCl$_3$), which then disappears upon boiling to form a red-brown precipitate. This is a classic reaction of acetate ions (CH$_3$COO$^-$) with Fe$^{3+}$. Initially, the acetate ions form a complex with ferric ions, leading to the deep red color. Upon boiling, hydroxide ions displace some acetate ions in the complex, resulting in the red-brown precipitate.\n\n\n\nTherefore, the mixture contains acetate (CH$_3$COO$^-$) and nitrate (NO$_3^-$) ions.",
+    "keyConcept": "Application of Systematic Analysis Of Anions",
+    "difficulty": "easy",
+    "exam": {
+      "year": 2023,
+      "session": "Session 2",
+      "date": "11th April 2023",
+      "shift": "Shift 1",
+      "formattedExam": "2023 • Session 2 (2023 11th April Morning Shift)"
+    }
+  },
+  {
+    "id": "pyq-1l54yynco",
+    "chapterId": "salt-analysis",
+    "chapterTitle": "Salt Analysis",
+    "subject": "chemistry",
+    "topicId": "systematic-analysis-of-anions",
+    "topicName": "Systematic Analysis Of Anions",
+    "type": "mcq",
+    "question": "A white precipitate was formed when BaCl<sub>2</sub> was added to water extract of an inorganic salt. Further, a gas 'X' with characteristic odour was released when the formed white precipitate was dissolved in dilute HCl. The anion present in the inorganic salt is",
+    "options": [
+      "I<sup>$$-$$</sup>",
+      "SO<sub>3</sub><sup>2$$-$$</sup>",
+      "S<sup>2$$-$$</sup>",
+      "NO<sub>2</sub><sup>$$-$$</sup>"
+    ],
+    "correctOptionIndex": 1,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "Anion is $\\mathrm{SO}_{3}^{-2}$\n\n\n\n$$\n\\mathrm{BaSO}_{3} \\stackrel{\\text { dil } \\mathrm{HCl}}{\\longrightarrow} \\underset{x(\\text { gas })}{\\mathrm{SO}_{2} \\uparrow}\n$$\n\n\n\nGas is released with smell of burning sulphur.",
+    "keyConcept": "Application of Systematic Analysis Of Anions",
+    "difficulty": "medium",
+    "exam": {
+      "year": 2022,
+      "session": "Session 2",
+      "date": "29th June 2022",
+      "shift": "Shift 2",
+      "formattedExam": "2022 • Session 2 (2022 29th June Evening Shift)"
+    }
+  },
+  {
+    "id": "pyq-1l59r7vgr",
+    "chapterId": "salt-analysis",
+    "chapterTitle": "Salt Analysis",
+    "subject": "chemistry",
+    "topicId": "systematic-analysis-of-anions",
+    "topicName": "Systematic Analysis Of Anions",
+    "type": "mcq",
+    "question": "During halogen test, sodium fusion extract is boiled with concentrated HNO<sub>3</sub> to",
+    "options": [
+      "remove unreacted sodium",
+      "decompose cyanide or sulphide of sodium",
+      "extract halogen from organic compound",
+      "maintain the pH of extract."
+    ],
+    "correctOptionIndex": 1,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "During test for halogen, if nitrogen or sulphur is also\npresent in the compound, then sodium fusion\nextract is first boiled with concentrated nitric acid to\ndecompose cyanide or sulphide of sodium formed\nduring Lassaigne's test.",
+    "keyConcept": "Application of Systematic Analysis Of Anions",
+    "difficulty": "easy",
+    "exam": {
+      "year": 2022,
+      "session": "Session 2",
+      "date": "25th June 2022",
+      "shift": "Shift 2",
+      "formattedExam": "2022 • Session 2 (2022 25th June Evening Shift)"
+    }
+  },
+  {
+    "id": "pyq-1l5bdobmi",
+    "chapterId": "salt-analysis",
+    "chapterTitle": "Salt Analysis",
+    "subject": "chemistry",
+    "topicId": "flame-and-charcoal-tests",
+    "topicName": "Flame And Charcoal Tests",
+    "type": "mcq",
+    "question": "In the flame test of a mixture of salts, a green flame with blue centre was observed. Which one of the following cations may be present?",
+    "options": [
+      "Cu<sup>2+</sup>",
+      "Sr<sup>2+</sup>",
+      "Ba<sup>2+</sup>",
+      "Ca<sup>2+</sup>"
+    ],
+    "correctOptionIndex": 0,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "Cupric salts give green flame with blue centre. The colour of other salts are\n\n\n\n$\\begin{array}{ll}\\mathrm{Sr}^{2+} & \\text { Crimson red } \\\\ \\mathrm{Ca}^{2+} & \\text { Brick red } \\\\ \\mathrm{Ba}^{2+} & \\text { Green }\\end{array}$",
+    "keyConcept": "Application of Flame And Charcoal Tests",
+    "difficulty": "easy",
+    "exam": {
+      "year": 2022,
+      "session": "Session 2",
+      "date": "24th June 2022",
+      "shift": "Shift 2",
+      "formattedExam": "2022 • Session 2 (2022 24th June Evening Shift)"
+    }
+  },
+  {
+    "id": "pyq-1l5c6zbel",
+    "chapterId": "salt-analysis",
+    "chapterTitle": "Salt Analysis",
+    "subject": "chemistry",
+    "topicId": "systematic-analysis-of-cations",
+    "topicName": "Systematic Analysis Of Cations",
+    "type": "mcq",
+    "question": "During the qualitative analysis of salt with cation y<sup>2+</sup>, addition of a reagent (X) to alkaline solution of the salt gives a bright red precipitate. The reagent (X) and the cation (y<sup>2+</sup>) present respectively are :",
+    "options": [
+      "Dimethylglyoxime and Ni<sup>2+</sup>",
+      "Dimethylglyoxime and Co<sup>2+</sup>",
+      "Nessler's reagent and Hg<sup>2+</sup>",
+      "Nessler's reagent and Ni<sup>2+</sup>"
+    ],
+    "correctOptionIndex": 0,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "On addition of dimethylglyoxime to alkaline solution of $\\mathrm{Ni}^{+2}$, a bright red ppt. is obtained.\n\n\n\n$\\mathrm{Ni}^{+2}+2 \\mathrm{dmg} \\rightarrow\\left[\\mathrm{Ni}(\\mathrm{dmg})_{2}\\right]^{+2}$ (Bright red ppt)",
+    "keyConcept": "Application of Systematic Analysis Of Cations",
+    "difficulty": "easy",
+    "exam": {
+      "year": 2022,
+      "session": "Session 2",
+      "date": "24th June 2022",
+      "shift": "Shift 1",
+      "formattedExam": "2022 • Session 2 (2022 24th June Morning Shift)"
+    }
+  },
+  {
+    "id": "pyq-1ks1hv0hx",
+    "chapterId": "salt-analysis",
+    "chapterTitle": "Salt Analysis",
+    "subject": "chemistry",
+    "topicId": "systematic-analysis-of-cations",
+    "topicName": "Systematic Analysis Of Cations",
+    "type": "mcq",
+    "question": "To an aqueous solution containing ions such as Al<sup>3+</sup>, Zn<sup>2+</sup>, Ca<sup>2+</sup>, Fe<sup>3+</sup>, Ni<sup>2+</sup>, Ba<sup>2+</sup> and Cu<sup>2+</sup> was added conc. HCl, followed by H<sub>2</sub>S.\n\nThe total number of cations precipitated during this reaction is/are :",
+    "options": [
+      "1",
+      "3",
+      "4",
+      "2"
+    ],
+    "correctOptionIndex": 0,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "Al<sup>3+</sup> and Fe<sup>3+</sup> sulphides hydrolyse in water.\n\nNi<sup>2+</sup> and Zn<sup>2+</sup> require basic medium with H<sub>2</sub>S to form ppt\n\nCa<sup>2+</sup> and Ba<sup>2+</sup> sulphides are soluble\n\nhence, we will receive only CuS ppt.",
+    "keyConcept": "Application of Systematic Analysis Of Cations",
+    "difficulty": "easy",
+    "exam": {
+      "year": 2021,
+      "session": "Session 2",
+      "date": "27th July 2021",
+      "shift": "Shift 2",
+      "formattedExam": "2021 • Session 2 (2021 27th July Evening Shift)"
+    }
+  },
+  {
+    "id": "pyq-J5V2MxZKBw3M7JtYg81kltbjh7x",
+    "chapterId": "salt-analysis",
+    "chapterTitle": "Salt Analysis",
+    "subject": "chemistry",
+    "topicId": "systematic-analysis-of-cations",
+    "topicName": "Systematic Analysis Of Cations",
+    "type": "mcq",
+    "question": "Given below are two statements :\n\nStatement I : The identification of Ni<sup>2+</sup> is carried out by dimethyl glyoxime in the presence of NH<sub>4</sub>OH. \n\nStatement II : The dimethyl glyoxime is a bidentate neutral ligand.\n\nIn the light of the above statements, choose the correct answer from the options given below :",
+    "options": [
+      "Statement I is false but Statement II is true.",
+      "Statement I is true but Statement II is false.",
+      "Both Statement I and Statement II are false.",
+      "Both Statement I and Statement II are true."
+    ],
+    "correctOptionIndex": 3,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "<b>Statement I</b> is true. Dimethyl glyoxime (DMG) is a chelating reagent commonly used for the identification of Ni<sup>2+</sup> ions in aqueous solution. In the presence of ammonium hydroxide (NH<sub>4</sub>OH), Ni<sup>2+</sup> reacts with dimethyl glyoxime to form a deep red-colored complex, which can be used to confirm the presence of Ni<sup>2+</sup> ions.\n\n\n<b>Statement II</b> is also true. Dimethyl glyoxime is a neutral bidentate ligand, which means it has two donor atoms that can coordinate with a metal ion, and its overall charge is neutral.\n\n<img src=\"https://app-content.cdn.examgoal.net/image/1l3pepyf8/303589cb-2e0e-479b-8a91-9871db081a32/6df4fd30-de43-11ec-a44f-e3762c775e6c/file-1l3pepyf9.png\" data-orsrc=\"https://app-content.cdn.examgoal.net/image/1l3pepyf8/303589cb-2e0e-479b-8a91-9871db081a32/6df4fd30-de43-11ec-a44f-e3762c775e6c/file-1l3pepyf9.png\" loading=\"lazy\" style=\"max-width: 100%; height: auto; display: block; margin: 0px auto; max-height: 40vh;\" alt=\"JEE Main 2021 (Online) 25th February Evening Shift Chemistry - Salt Analysis Question 30 English Explanation\">",
+    "keyConcept": "Application of Systematic Analysis Of Cations",
+    "difficulty": "easy",
+    "exam": {
+      "year": 2021,
+      "session": "Session 1",
+      "date": "25th February 2021",
+      "shift": "Shift 2",
+      "formattedExam": "2021 • Session 1 (2021 25th February Evening Shift)"
+    }
+  },
+  {
+    "id": "pyq-1krrj1xj7",
+    "chapterId": "salt-analysis",
+    "chapterTitle": "Salt Analysis",
+    "subject": "chemistry",
+    "topicId": "systematic-analysis-of-cations",
+    "topicName": "Systematic Analysis Of Cations",
+    "type": "mcq",
+    "question": "Cu<sup>2+</sup> salt reacts with potassium iodide to give",
+    "options": [
+      "Cu<sub>2</sub>I<sub>2</sub>",
+      "Cu<sub>2</sub>I<sub>3</sub>",
+      "Cul",
+      "Cu(I<sub>3</sub>)<sub>2</sub>"
+    ],
+    "correctOptionIndex": 2,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "When a copper(II) salt (containing Cu²⁺) is treated with potassium iodide (KI), the cupric ions (Cu²⁺) are reduced to copper(I) (Cu⁺), and iodine (I₂) is released. The <strong>solid product</strong> formed in the reaction is <strong>copper(I) iodide</strong>, <strong>CuI</strong>.\n\nThe simplified reaction is:\n\n$ \\text{2 Cu}^{2+} + 4 \\text{I}^{-} \\;\\longrightarrow\\; 2 \\,\\text{CuI} \\!\\downarrow + \\text{I}_{2} $\n\nSo, the correct answer is:\n\n<strong>Option C: CuI</strong>.",
+    "keyConcept": "Application of Systematic Analysis Of Cations",
+    "difficulty": "easy",
+    "exam": {
+      "year": 2021,
+      "session": "Session 2",
+      "date": "20th July 2021",
+      "shift": "Shift 2",
+      "formattedExam": "2021 • Session 2 (2021 20th July Evening Shift)"
+    }
+  },
+  {
+    "id": "pyq-Mj4iu7R0msrjkrddr57k9k2k5dyy2ep",
+    "chapterId": "salt-analysis",
+    "chapterTitle": "Salt Analysis",
+    "subject": "chemistry",
+    "topicId": "chemical-principles",
+    "topicName": "Chemical Principles",
+    "type": "mcq",
+    "question": "A solution of m-chloronailimne, m-chlorophenol and m-chlorobenzoic acid in ethyal acetate was extracted initially with a saturated solution of NaHCO<sub>3</sub>\n to give fraction A. The left over organic phase\nwas extracted with dilute NaoH solution tio give fraction B. The final organiic layer was labelled as\nfraction C. Fractions A,B and C, contain respectively :",
+    "options": [
+      "m-chlorobenzoic acid, m-chloroaniline and m-chlorophenol.",
+      "m-chlorobenzoic acid, m-chlorophenol and m-chloroaniline.",
+      "m-chlorophenol, m-chlorobenzoic acid and m-chloronailine.",
+      "m-chloroaniline m-chlorobenzoic acid and m-chlorophenol."
+    ],
+    "correctOptionIndex": 1,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "m-chlorobenzoic acid dissolves in aq NaHCO<sub>3</sub>\nwhile m-chlorophenol dissolves in aq NaOH.",
+    "keyConcept": "Application of Chemical Principles",
+    "difficulty": "medium",
+    "exam": {
+      "year": 2020,
+      "session": "Session 1",
+      "date": "7th January 2020",
+      "shift": "Shift 1",
+      "formattedExam": "2020 • Session 1 (2020 7th January Morning Slot)"
+    }
+  },
+  {
+    "id": "pyq-Vs7hwvcmskHCHu42F9jgy2xukg4m6vst",
+    "chapterId": "salt-analysis",
+    "chapterTitle": "Salt Analysis",
+    "subject": "chemistry",
+    "topicId": "chemical-principles",
+    "topicName": "Chemical Principles",
+    "type": "mcq",
+    "question": "Match the following :\n\n\n\n<table class=\"tg\">\n<thead>\n  <tr>\n    <th class=\"tg-baqh\"><b>Test/Method</b></th>\n    <th class=\"tg-baqh\"><b>Reagent</b></th>\n  </tr>\n</thead>\n<tbody>\n  <tr>\n    <td class=\"tg-baqh\">(i) Lucas Test</td>\n    <td class=\"tg-baqh\">(a) C<sub>6</sub>H<sub>5</sub>SO<sub>2</sub>Cl/\naq. KOH</td>\n  </tr>\n  <tr>\n    <td class=\"tg-baqh\">(ii) Dumas method</td>\n    <td class=\"tg-baqh\">(b) HNO<sub>3</sub>/\nAgNO<sub>3</sub></td>\n  </tr>\n  <tr>\n    <td class=\"tg-baqh\">(iii) Kjeldahl’s method</td>\n    <td class=\"tg-baqh\">(c) CuO/CO<sub>2</sub></td>\n  </tr>\n  <tr>\n    <td class=\"tg-baqh\">(iv) Hinsberg test</td>\n    <td class=\"tg-baqh\">(d) Conc. HCl\nand ZnCl<sub>2</sub></td>\n  </tr>\n  <tr>\n    <td class=\"tg-baqh\" 11<=\"\" td=\"\">\n    </td><td class=\"tg-baqh\">(e) H<sub>2</sub>SO<sub>4</sub></td>\n  </tr>\n</tbody>\n</table>",
+    "options": [
+      "(i)-(b), (ii)-(d), (iii)-(e), (iv)-(a)",
+      "(i)-(d), (ii)-(c), (iii)-(e), (iv)-(a)",
+      "(i)-(b), (ii)-(a), (iii)-(c), (iv)-(d)",
+      "(i)-(d), (ii)-(c), (iii)-(b), (iv)-(e)"
+    ],
+    "correctOptionIndex": 1,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "Lucas reagent – Conc. HCl/ZnCl<sub>2</sub>\n\n\nDumas method – CuO/CO<sub>2</sub>\n\n\nKjeldahl’s method – H<sub>2</sub>SO<sub>4</sub>\n\n\nHinsberg test – C<sub>6</sub>H<sub>5</sub>SO<sub>2</sub>Cl/aq. KOH",
+    "keyConcept": "Application of Chemical Principles",
+    "difficulty": "easy",
+    "exam": {
+      "year": 2020,
+      "session": "Session 2",
+      "date": "6th September 2020",
+      "shift": "Shift 2",
+      "formattedExam": "2020 • Session 2 (2020 6th September Evening Slot)"
+    }
+  },
+  {
+    "id": "pyq-C3RKGJ2L0noPtzFd66Pjd",
+    "chapterId": "salt-analysis",
+    "chapterTitle": "Salt Analysis",
+    "subject": "chemistry",
+    "topicId": "systematic-analysis-of-cations",
+    "topicName": "Systematic Analysis Of Cations",
+    "type": "mcq",
+    "question": "A solution containing a group-IV cation gives a precipitate on passing H<sub>2</sub>S. A solution of this precipitate in dil.HCl produces a white precipitate with NaOH solution and bluish-white precipitate with basic potassium ferrocyanide. The cation is :",
+    "options": [
+      "Co<sup>2+</sup>",
+      "Ni<sup>2+</sup>",
+      "Mn<sup>2+</sup>",
+      "Zn<sup>2+</sup>"
+    ],
+    "correctOptionIndex": 3,
+    "numericalAnswer": null,
+    "numericalTolerance": 0.05,
+    "isBonus": false,
+    "explanation": "Solution containing Zn<sup>2+</sup> ions forms white precipitate on reaction with H<sub>2</sub>S gas.\n\n<img src=\"https://app-content.cdn.examgoal.net/image/1l3zxlles/4a58ef58-6e7f-4c0b-86cd-f80449522d60/189e0640-e40d-11ec-9cee-2ba40f085bf5/file-1l3zxllet.png\" data-orsrc=\"https://app-content.cdn.examgoal.net/image/1l3zxlles/4a58ef58-6e7f-4c0b-86cd-f80449522d60/189e0640-e40d-11ec-9cee-2ba40f085bf5/file-1l3zxllet.png\" loading=\"lazy\" style=\"max-width: 100%; height: auto; display: block; margin: 0px auto; max-height: 40vh;\" alt=\"JEE Main 2017 (Online) 8th April Morning Slot Chemistry - Salt Analysis Question 33 English Explanation\">",
+    "keyConcept": "Application of Systematic Analysis Of Cations",
+    "difficulty": "medium",
+    "exam": {
+      "year": 2017,
+      "session": "Session 2",
+      "date": "8th April 2017",
+      "shift": "Shift 1",
+      "formattedExam": "2017 • Session 2 (2017 8th April Morning Slot)"
+    }
+  }
+]
