@@ -37,6 +37,7 @@ import { MistakeNotebook } from '../components/MistakeNotebook';
 import { AnalyticsModal } from '../components/AnalyticsModal';
 import { FullMockModal } from '../components/FullMockModal';
 import { ExamAnalyserModal } from '../components/ExamAnalyserModal';
+import { QuestionStudioModal } from '../components/QuestionStudioModal';
 import { Sparkles, Layers, ArrowRight, Loader2, Database } from 'lucide-react';
 
 export default function Home() {
@@ -72,6 +73,7 @@ export default function Home() {
   const [showAnalytics, setShowAnalytics] = useState<boolean>(false);
   const [showFullMock, setShowFullMock] = useState<boolean>(false);
   const [showExamAnalyser, setShowExamAnalyser] = useState<boolean>(false);
+  const [showQuestionStudio, setShowQuestionStudio] = useState<boolean>(false);
 
   // Cross-chapter Mistake & Bookmark Cache
   const [extraQuestionsPool, setExtraQuestionsPool] = useState<PYQQuestion[]>([]);
@@ -533,7 +535,7 @@ export default function Home() {
   const allPopulatedQuestions = Array.from(allPopulatedQuestionsMap.values());
 
   return (
-    <div className="min-h-screen bg-slate-950 text-slate-100 flex flex-col font-sans">
+    <div className="min-h-screen w-full overflow-x-hidden bg-slate-950 text-slate-100 flex flex-col font-sans">
       {/* Top Navigation Bar */}
       <Navbar
         currentSubject={currentSubject}
@@ -550,6 +552,7 @@ export default function Home() {
         onOpenAnalytics={() => setShowAnalytics(true)}
         onOpenExamAnalyser={() => setShowExamAnalyser(true)}
         onOpenFullMock={() => setShowFullMock(true)}
+        onOpenQuestionStudio={() => setShowQuestionStudio(true)}
         onProgressImported={handleImportProgressToDb}
         onOpenDbSetup={() => setShowDbSetupModal(true)}
         onLogout={handleLogout}
@@ -807,6 +810,32 @@ export default function Home() {
             setCurrentTopicId(tId);
             window.scrollTo({ top: 0, behavior: 'smooth' });
           }}
+        />
+      )}
+
+      {/* 2-Mode Question Studio (Random Real PYQs + Gemini 2-Agent Expected Questions) */}
+      {showQuestionStudio && (
+        <QuestionStudioModal
+          initialSubject={currentSubject}
+          initialChapterId={currentChapterId}
+          initialTopicId={currentTopicId}
+          progressState={progressState}
+          onRecordAnswer={handleRecordAnswer}
+          onToggleBookmark={handleToggleBookmark}
+          onQuestionsLoaded={(loadedQs) => {
+            setExtraQuestionsPool((prev) => {
+              const seen = new Set(prev.map((q) => q.id));
+              const merged = [...prev];
+              for (const q of loadedQs) {
+                if (!seen.has(q.id)) {
+                  seen.add(q.id);
+                  merged.push(q);
+                }
+              }
+              return merged;
+            });
+          }}
+          onClose={() => setShowQuestionStudio(false)}
         />
       )}
 
